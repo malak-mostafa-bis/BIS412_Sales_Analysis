@@ -1,0 +1,1501 @@
+Order ID,Order Date,Customer City,Category,Product,Quantity,Unit Price (EGP),Discount,Sales (EGP),Cost (EGP),Profit (EGP),Payment Method,Sales Channel,Delivery Days,Customer Rating
+ORD-11138,2025-01-02,Mansoura,Electronics,Power Bank,2,619.84,0.2,991.74,1090.92,-99.18,Cash on Delivery,Facebook,7,3
+ORD-10739,2025-01-02,Alexandria,Fashion,T-Shirt,2,374.82,0.2,599.71,487.27,112.44,Cash on Delivery,Facebook,4,3
+ORD-11106,2025-01-02,Cairo,Books,Textbook,1,488.34,0.0,488.34,366.25,122.09,Cash on Delivery,Website,3,5
+ORD-10359,2025-01-04,Mansoura,Fashion,Jeans,1,899.98,0.2,719.98,584.99,134.99,Cash on Delivery,Mobile App,3,5
+ORD-10365,2025-01-04,Giza,Home,Bed Sheets,1,824.0,0.0,824.0,642.72,181.28,Mobile Wallet,Mobile App,1,5
+ORD-10725,2025-01-05,Cairo,Electronics,Power Bank,2,610.68,0.15,1038.16,1074.8,-36.64,Mobile Wallet,Website,3,3
+ORD-11248,2025-01-06,Alexandria,Home,Blender,4,1640.81,0.0,6563.24,5119.33,1443.91,Cash on Delivery,Mobile App,5,3
+ORD-10343,2025-01-07,Cairo,Electronics,Power Bank,1,599.58,0.0,599.58,527.63,71.95,InstaPay,Website,1,5
+ORD-11332,2025-01-07,Alexandria,Home,Bed Sheets,2,724.17,0.15,1231.09,1129.71,101.38,Mobile Wallet,Website,6,3
+ORD-11418,2025-01-07,Giza,Electronics,Smartphone,2,9101.26,0.0,18202.52,16018.22,2184.3,Cash on Delivery,Mobile App,1,4
+ORD-10576,2025-01-07,Mansoura,Home,Desk Lamp,2,462.36,0.2,739.78,721.28,18.5,InstaPay,Facebook,4,5
+ORD-10724,2025-01-07,Giza,Beauty,Perfume,1,1283.71,0.0,1283.71,770.23,513.48,Cash on Delivery,Mobile App,3,5
+ORD-10991,2025-01-07,Mansoura,Beauty,Makeup Kit,1,710.24,0.2,568.19,426.14,142.05,InstaPay,Website,3,4
+ORD-10357,2025-01-08,Alexandria,Electronics,Power Bank,2,629.93,0.0,1259.86,1108.68,151.18,Cash on Delivery,Mobile App,3,4
+ORD-11446,2025-01-08,Cairo,Fashion,Jeans,4,976.51,0.0,3906.04,2538.93,1367.11,Mobile Wallet,Website,2,4
+ORD-10798,2025-01-08,Cairo,Fashion,T-Shirt,1,379.72,0.0,379.72,246.82,132.9,Mobile Wallet,Mobile App,2,5
+ORD-11117,2025-01-08,Tanta,Beauty,Makeup Kit,1,649.62,0.0,649.62,389.77,259.85,Cash on Delivery,Facebook,3,5
+ORD-10332,2025-01-09,Cairo,Electronics,Headphones,1,1136.72,0.05,1079.88,1000.31,79.57,Credit Card,Instagram,1,4
+ORD-11145,2025-01-09,Giza,Home,Desk Lamp,1,441.86,0.2,353.49,344.65,8.84,InstaPay,Instagram,2,4
+ORD-10141,2025-01-10,Giza,Beauty,Makeup Kit,1,681.76,0.1,613.58,409.06,204.52,Cash on Delivery,Website,2,4
+ORD-11083,2025-01-10,Cairo,Home,Desk Lamp,1,461.05,0.0,461.05,359.62,101.43,Credit Card,Website,3,5
+ORD-10925,2025-01-10,Cairo,Home,Bed Sheets,1,734.62,0.1,661.16,573.0,88.16,InstaPay,Instagram,1,4
+ORD-11442,2025-01-10,Cairo,Fashion,T-Shirt,2,364.08,0.05,691.75,473.3,218.45,Cash on Delivery,Website,3,5
+ORD-11382,2025-01-11,Giza,Electronics,Smartphone,2,9392.56,0.0,18785.12,16530.91,2254.21,Cash on Delivery,Facebook,1,4
+ORD-10025,2025-01-11,Cairo,Electronics,Headphones,1,1216.28,0.0,1216.28,1070.33,145.95,Cash on Delivery,Mobile App,3,2
+ORD-10947,2025-01-11,Giza,Home,Blender,2,1377.93,0.1,2480.27,2149.57,330.7,Cash on Delivery,Website,3,3
+ORD-11228,2025-01-11,Tanta,Home,Bed Sheets,2,845.51,0.0,1691.02,1319.0,372.02,InstaPay,Website,5,3
+ORD-11183,2025-01-11,Cairo,Beauty,Makeup Kit,2,659.88,0.1,1187.78,791.86,395.92,Cash on Delivery,Mobile App,1,4
+ORD-10253,2025-01-12,Cairo,Beauty,Hair Dryer,1,1275.39,0.1,1147.85,765.23,382.62,Credit Card,Instagram,3,4
+ORD-10992,2025-01-12,Cairo,Home,Blender,2,1503.97,0.0,3007.94,2346.19,661.75,Cash on Delivery,Website,2,5
+ORD-11080,2025-01-12,Port Said,Beauty,Perfume,1,1343.38,0.05,1276.21,806.03,470.18,Credit Card,Website,6,4
+ORD-10093,2025-01-13,Alexandria,Fashion,Jeans,1,960.3,0.05,912.28,624.19,288.09,Cash on Delivery,Instagram,3,4
+ORD-11208,2025-01-13,Alexandria,Electronics,Smartwatch,4,2889.88,0.0,11559.52,10172.38,1387.14,Credit Card,Website,5,4
+ORD-11217,2025-01-13,Cairo,Books,Self-Help Book,1,233.77,0.0,233.77,175.33,58.44,Mobile Wallet,Instagram,3,4
+ORD-11203,2025-01-14,Alexandria,Beauty,Skincare Set,3,923.37,0.2,2216.09,1662.07,554.02,Mobile Wallet,Website,2,4
+ORD-10075,2025-01-14,Cairo,Fashion,T-Shirt,1,356.4,0.0,356.4,231.66,124.74,Credit Card,Mobile App,3,4
+ORD-11275,2025-01-14,Giza,Fashion,T-Shirt,1,362.58,0.0,362.58,235.68,126.9,Mobile Wallet,Website,2,4
+ORD-11148,2025-01-14,Alexandria,Fashion,Jeans,2,931.04,0.0,1862.08,1210.35,651.73,Cash on Delivery,Instagram,2,5
+ORD-11321,2025-01-14,Cairo,Books,Notebook Pack,1,112.73,0.0,112.73,84.55,28.18,Credit Card,Website,1,5
+ORD-11164,2025-01-15,Giza,Beauty,Hair Dryer,1,1317.5,0.2,1054.0,790.5,263.5,Cash on Delivery,Facebook,3,5
+ORD-10867,2025-01-15,Giza,Home,Bed Sheets,3,851.37,0.2,2043.29,1992.21,51.08,Credit Card,Facebook,2,5
+ORD-10706,2025-01-16,Cairo,Electronics,Power Bank,1,702.99,0.15,597.54,618.63,-21.09,Cash on Delivery,Facebook,3,5
+ORD-10342,2025-01-16,Tanta,Electronics,Smartwatch,2,2936.84,0.05,5580.0,5168.84,411.16,Cash on Delivery,Instagram,4,4
+ORD-10066,2025-01-16,Alexandria,Fashion,Hoodie,2,1098.64,0.0,2197.28,1428.23,769.05,Cash on Delivery,Mobile App,4,4
+ORD-11198,2025-01-17,Cairo,Fashion,Jeans,1,884.2,0.0,884.2,574.73,309.47,Credit Card,Website,3,3
+ORD-11297,2025-01-17,Mansoura,Fashion,Sneakers,2,1633.64,0.0,3267.28,2123.73,1143.55,Cash on Delivery,Instagram,4,3
+ORD-10281,2025-01-17,Cairo,Beauty,Skincare Set,2,948.02,0.0,1896.04,1137.62,758.42,Cash on Delivery,Instagram,2,4
+ORD-10458,2025-01-17,Alexandria,Home,Desk Lamp,1,443.0,0.0,443.0,345.54,97.46,Mobile Wallet,Mobile App,5,5
+ORD-10601,2025-01-18,Cairo,Home,Coffee Maker,3,2515.58,0.2,6037.39,5886.46,150.93,Mobile Wallet,Website,3,4
+ORD-10563,2025-01-18,Port Said,Fashion,Jeans,1,972.94,0.0,972.94,632.41,340.53,Cash on Delivery,Website,6,4
+ORD-10220,2025-01-18,Giza,Fashion,Jeans,1,932.32,0.05,885.7,606.01,279.69,Credit Card,Mobile App,2,3
+ORD-11494,2025-01-19,Giza,Home,Blender,2,1478.19,0.05,2808.56,2305.98,502.58,Mobile Wallet,Website,2,3
+ORD-11020,2025-01-19,Alexandria,Beauty,Skincare Set,1,934.48,0.1,841.03,560.69,280.34,Cash on Delivery,Website,7,4
+ORD-10055,2025-01-19,Port Said,Home,Coffee Maker,1,2670.83,0.2,2136.66,2083.25,53.41,Credit Card,Website,2,5
+ORD-10059,2025-01-20,Alexandria,Fashion,T-Shirt,1,322.1,0.15,273.79,209.37,64.42,Credit Card,Website,6,5
+ORD-10164,2025-01-20,Cairo,Books,Notebook Pack,1,117.59,0.0,117.59,88.19,29.4,Cash on Delivery,Facebook,2,4
+ORD-10593,2025-01-21,Cairo,Beauty,Hair Dryer,1,1208.52,0.0,1208.52,725.11,483.41,InstaPay,Website,2,4
+ORD-10255,2025-01-21,Alexandria,Electronics,Smartwatch,1,3109.6,0.2,2487.68,2736.45,-248.77,Credit Card,Instagram,4,4
+ORD-10474,2025-01-21,Giza,Fashion,T-Shirt,1,357.93,0.0,357.93,232.65,125.28,Mobile Wallet,Website,1,5
+ORD-10837,2025-01-21,Alexandria,Books,Notebook Pack,1,113.86,0.0,113.86,85.39,28.47,Mobile Wallet,Mobile App,3,5
+ORD-11036,2025-01-21,Port Said,Home,Desk Lamp,1,476.09,0.0,476.09,371.35,104.74,InstaPay,Facebook,5,4
+ORD-10859,2025-01-22,Alexandria,Electronics,Power Bank,4,608.17,0.0,2432.68,2140.76,291.92,Cash on Delivery,Website,2,4
+ORD-11184,2025-01-22,Giza,Electronics,Smartwatch,1,2930.05,0.0,2930.05,2578.44,351.61,Credit Card,Website,2,5
+ORD-10413,2025-01-22,Cairo,Books,Self-Help Book,2,234.33,0.15,398.36,351.5,46.86,Mobile Wallet,Mobile App,3,4
+ORD-10585,2025-01-22,Cairo,Fashion,Hoodie,1,1185.48,0.0,1185.48,770.56,414.92,Cash on Delivery,Website,3,4
+ORD-10976,2025-01-22,Giza,Home,Desk Lamp,3,428.5,0.15,1092.67,1002.69,89.98,Cash on Delivery,Website,2,4
+ORD-10326,2025-01-22,Cairo,Fashion,T-Shirt,4,383.95,0.0,1535.8,998.27,537.53,Cash on Delivery,Facebook,3,4
+ORD-11351,2025-01-24,Giza,Home,Bed Sheets,1,796.26,0.1,716.63,621.08,95.55,Cash on Delivery,Mobile App,1,5
+ORD-11087,2025-01-24,Cairo,Beauty,Makeup Kit,4,719.43,0.2,2302.18,1726.63,575.55,Cash on Delivery,Mobile App,1,4
+ORD-10091,2025-01-24,Giza,Electronics,Power Bank,1,602.45,0.15,512.08,530.16,-18.08,Mobile Wallet,Instagram,2,4
+ORD-10780,2025-01-24,Cairo,Fashion,T-Shirt,1,344.91,0.0,344.91,224.19,120.72,Mobile Wallet,Mobile App,3,4
+ORD-11384,2025-01-24,Alexandria,Electronics,Smartwatch,3,3479.03,0.05,9915.24,9184.64,730.6,InstaPay,Instagram,6,3
+ORD-10137,2025-01-24,Tanta,Beauty,Perfume,1,1328.11,0.0,1328.11,796.87,531.24,Credit Card,Mobile App,2,5
+ORD-10128,2025-01-24,Port Said,Electronics,Headphones,4,1130.61,0.15,3844.07,3979.75,-135.68,Mobile Wallet,Website,2,3
+ORD-10743,2025-01-25,Tanta,Books,Notebook Pack,2,126.21,0.15,214.56,189.31,25.25,Cash on Delivery,Instagram,2,3
+ORD-10863,2025-01-25,Giza,Fashion,Sneakers,4,1862.16,0.05,7076.21,4841.62,2234.59,Cash on Delivery,Website,3,5
+ORD-11244,2025-01-25,Giza,Fashion,Jeans,2,983.02,0.0,1966.04,1277.93,688.11,Credit Card,Instagram,2,5
+ORD-11207,2025-01-26,Cairo,Electronics,Smartphone,2,9411.03,0.2,15057.65,16563.41,-1505.76,Credit Card,Website,3,4
+ORD-10533,2025-01-26,Giza,Books,Notebook Pack,1,128.29,0.1,115.46,96.22,19.24,Credit Card,Instagram,1,3
+ORD-11406,2025-01-26,Alexandria,Fashion,Hoodie,2,1112.53,0.05,2113.81,1446.29,667.52,Mobile Wallet,Mobile App,4,3
+ORD-10355,2025-01-26,Port Said,Home,Desk Lamp,2,419.09,0.2,670.54,653.78,16.76,Cash on Delivery,Mobile App,5,3
+ORD-10257,2025-01-26,Alexandria,Home,Blender,1,1583.73,0.0,1583.73,1235.31,348.42,Cash on Delivery,Instagram,6,4
+ORD-10550,2025-01-26,Alexandria,Home,Desk Lamp,2,455.58,0.0,911.16,710.7,200.46,InstaPay,Instagram,5,4
+ORD-11037,2025-01-26,Giza,Beauty,Skincare Set,2,1002.9,0.0,2005.8,1203.48,802.32,Cash on Delivery,Website,3,4
+ORD-10841,2025-01-27,Cairo,Fashion,T-Shirt,4,340.1,0.05,1292.38,884.26,408.12,Credit Card,Website,3,5
+ORD-11487,2025-01-27,Cairo,Fashion,Jeans,2,820.54,0.0,1641.08,1066.7,574.38,InstaPay,Instagram,2,4
+ORD-10860,2025-01-27,Giza,Beauty,Skincare Set,1,883.84,0.0,883.84,530.3,353.54,Credit Card,Facebook,2,3
+ORD-10783,2025-01-27,Alexandria,Home,Desk Lamp,1,443.33,0.05,421.16,345.8,75.36,InstaPay,Facebook,5,3
+ORD-10796,2025-01-27,Cairo,Fashion,Jeans,1,857.26,0.0,857.26,557.22,300.04,InstaPay,Mobile App,2,4
+ORD-10721,2025-01-27,Port Said,Electronics,Smartphone,1,8748.93,0.0,8748.93,7699.06,1049.87,Credit Card,Instagram,3,5
+ORD-10967,2025-01-28,Giza,Home,Desk Lamp,4,439.62,0.0,1758.48,1371.61,386.87,Cash on Delivery,Mobile App,3,4
+ORD-10134,2025-01-28,Port Said,Home,Desk Lamp,1,425.48,0.1,382.93,331.87,51.06,Cash on Delivery,Facebook,7,5
+ORD-10302,2025-01-28,Port Said,Electronics,Smartphone,1,9637.66,0.2,7710.13,8481.14,-771.01,Cash on Delivery,Mobile App,2,4
+ORD-11165,2025-02-01,Cairo,Home,Bed Sheets,4,816.15,0.05,3101.37,2546.39,554.98,Cash on Delivery,Website,2,4
+ORD-10457,2025-02-02,Cairo,Fashion,Hoodie,1,1197.98,0.15,1018.28,778.69,239.59,Cash on Delivery,Mobile App,1,5
+ORD-10939,2025-02-02,Mansoura,Fashion,Jeans,1,818.52,0.15,695.74,532.04,163.7,Cash on Delivery,Website,3,3
+ORD-11340,2025-02-02,Alexandria,Home,Blender,2,1645.79,0.15,2797.84,2567.43,230.41,Mobile Wallet,Instagram,3,4
+ORD-10785,2025-02-02,Cairo,Electronics,Power Bank,3,652.24,0.0,1956.72,1721.91,234.81,Cash on Delivery,Website,3,5
+ORD-11239,2025-02-03,Giza,Home,Blender,1,1399.1,0.2,1119.28,1091.3,27.98,Credit Card,Instagram,3,4
+ORD-10603,2025-02-04,Asyut,Home,Bed Sheets,1,866.52,0.0,866.52,675.89,190.63,Mobile Wallet,Mobile App,7,3
+ORD-11069,2025-02-05,Tanta,Electronics,Smartphone,2,9160.51,0.15,15572.87,16122.5,-549.63,Cash on Delivery,Instagram,2,4
+ORD-10275,2025-02-05,Cairo,Books,Textbook,4,418.93,0.0,1675.72,1256.79,418.93,Cash on Delivery,Instagram,3,5
+ORD-11136,2025-02-05,Cairo,Beauty,Hair Dryer,1,1415.4,0.0,1415.4,849.24,566.16,Credit Card,Website,3,4
+ORD-10519,2025-02-06,Giza,Books,Notebook Pack,2,108.05,0.15,183.69,162.07,21.62,Cash on Delivery,Website,1,5
+ORD-10888,2025-02-06,Giza,Home,Desk Lamp,1,431.05,0.0,431.05,336.22,94.83,InstaPay,Mobile App,2,4
+ORD-10849,2025-02-07,Alexandria,Fashion,Sneakers,1,1678.32,0.0,1678.32,1090.91,587.41,Cash on Delivery,Website,4,4
+ORD-10931,2025-02-07,Alexandria,Electronics,Power Bank,4,632.17,0.0,2528.68,2225.24,303.44,Credit Card,Website,5,4
+ORD-10129,2025-02-08,Tanta,Home,Blender,1,1528.52,0.0,1528.52,1192.25,336.27,Cash on Delivery,Website,7,5
+ORD-11191,2025-02-08,Alexandria,Fashion,T-Shirt,1,355.15,0.2,284.12,230.85,53.27,Mobile Wallet,Facebook,3,4
+ORD-10813,2025-02-08,Tanta,Electronics,Smartwatch,1,3030.1,0.0,3030.1,2666.49,363.61,Mobile Wallet,Website,5,4
+ORD-11235,2025-02-09,Cairo,Books,Textbook,3,421.11,0.1,1137.0,947.5,189.5,Cash on Delivery,Mobile App,2,4
+ORD-10030,2025-02-09,Cairo,Electronics,Headphones,4,1286.15,0.1,4630.14,4527.25,102.89,InstaPay,Mobile App,3,3
+ORD-11127,2025-02-10,Giza,Beauty,Hair Dryer,2,1183.1,0.05,2247.89,1419.72,828.17,Cash on Delivery,Mobile App,3,4
+ORD-10666,2025-02-10,Cairo,Books,Novel,1,168.41,0.05,159.99,126.31,33.68,Credit Card,Instagram,3,4
+ORD-10625,2025-02-10,Alexandria,Home,Bed Sheets,1,875.36,0.15,744.06,682.78,61.28,Cash on Delivery,Facebook,2,5
+ORD-10081,2025-02-10,Cairo,Electronics,Smartphone,2,10086.16,0.1,18155.09,17751.64,403.45,Cash on Delivery,Instagram,3,4
+ORD-10761,2025-02-11,Cairo,Beauty,Skincare Set,2,954.98,0.2,1527.97,1145.98,381.99,Cash on Delivery,Website,3,3
+ORD-10286,2025-02-11,Tanta,Home,Blender,1,1450.57,0.15,1232.98,1131.44,101.54,Credit Card,Mobile App,4,5
+ORD-11338,2025-02-11,Cairo,Fashion,Jeans,2,979.06,0.1,1762.31,1272.78,489.53,Cash on Delivery,Instagram,2,5
+ORD-11465,2025-02-12,Cairo,Electronics,Headphones,1,1175.98,0.0,1175.98,1034.86,141.12,Credit Card,Instagram,2,4
+ORD-11383,2025-02-12,Tanta,Beauty,Skincare Set,2,996.45,0.0,1992.9,1195.74,797.16,Mobile Wallet,Mobile App,7,4
+ORD-10521,2025-02-12,Cairo,Beauty,Makeup Kit,3,703.52,0.15,1793.98,1266.34,527.64,Credit Card,Mobile App,2,5
+ORD-10240,2025-02-12,Mansoura,Fashion,T-Shirt,1,349.98,0.0,349.98,227.49,122.49,Credit Card,Website,6,3
+ORD-10227,2025-02-12,Cairo,Home,Desk Lamp,2,465.61,0.0,931.22,726.35,204.87,Cash on Delivery,Mobile App,3,4
+ORD-11450,2025-02-12,Cairo,Books,Self-Help Book,2,213.61,0.2,341.78,320.42,21.36,Cash on Delivery,Facebook,2,5
+ORD-10053,2025-02-13,Cairo,Books,Textbook,1,432.04,0.1,388.84,324.03,64.81,Cash on Delivery,Facebook,2,5
+ORD-10424,2025-02-14,Alexandria,Electronics,Headphones,1,1118.39,0.1,1006.55,984.18,22.37,Mobile Wallet,Mobile App,5,4
+ORD-10767,2025-02-14,Giza,Fashion,Sneakers,1,1908.64,0.2,1526.91,1240.62,286.29,Cash on Delivery,Instagram,3,5
+ORD-10178,2025-02-15,Giza,Fashion,T-Shirt,3,342.08,0.0,1026.24,667.06,359.18,Credit Card,Mobile App,3,4
+ORD-10489,2025-02-15,Cairo,Fashion,Jeans,1,858.66,0.0,858.66,558.13,300.53,Credit Card,Mobile App,2,3
+ORD-11160,2025-02-15,Cairo,Electronics,Smartwatch,3,3391.71,0.05,9666.37,8954.11,712.26,Cash on Delivery,Instagram,2,5
+ORD-11500,2025-02-15,Giza,Home,Blender,1,1551.01,0.05,1473.46,1209.79,263.67,Credit Card,Instagram,1,3
+ORD-10741,2025-02-16,Giza,Home,Bed Sheets,3,800.35,0.0,2401.05,1872.82,528.23,Cash on Delivery,Mobile App,1,5
+ORD-10723,2025-02-16,Cairo,Fashion,Sneakers,1,1657.74,0.0,1657.74,1077.53,580.21,Cash on Delivery,Mobile App,1,4
+ORD-10210,2025-02-16,Cairo,Home,Desk Lamp,4,425.69,0.1,1532.48,1328.15,204.33,Credit Card,Instagram,3,5
+ORD-10043,2025-02-17,Giza,Beauty,Skincare Set,3,891.69,0.0,2675.07,1605.04,1070.03,Credit Card,Mobile App,1,5
+ORD-11401,2025-02-17,Alexandria,Fashion,Hoodie,1,1112.92,0.15,945.98,723.4,222.58,InstaPay,Instagram,2,4
+ORD-10379,2025-02-17,Cairo,Fashion,T-Shirt,2,318.15,0.0,636.3,413.59,222.71,Mobile Wallet,Mobile App,1,5
+ORD-11470,2025-02-18,Giza,Home,Bed Sheets,1,844.61,0.2,675.69,658.8,16.89,Credit Card,Mobile App,1,4
+ORD-10893,2025-02-19,Cairo,Fashion,Hoodie,1,1141.89,0.15,970.61,742.23,228.38,Cash on Delivery,Mobile App,2,4
+ORD-10236,2025-02-19,Cairo,Fashion,Hoodie,3,1016.51,0.15,2592.1,1982.19,609.91,Cash on Delivery,Mobile App,1,5
+ORD-11149,2025-02-19,Cairo,Electronics,Headphones,1,1105.01,0.15,939.26,972.41,-33.15,Cash on Delivery,Mobile App,3,4
+ORD-10858,2025-02-19,Alexandria,Books,Notebook Pack,1,111.32,0.0,111.32,83.49,27.83,Cash on Delivery,Instagram,6,3
+ORD-11151,2025-02-21,Cairo,Fashion,Sneakers,2,1902.03,0.2,3043.25,2472.64,570.61,Credit Card,Instagram,1,4
+ORD-10256,2025-02-21,Tanta,Home,Desk Lamp,1,428.09,0.1,385.28,333.91,51.37,InstaPay,Facebook,4,4
+ORD-11416,2025-02-21,Alexandria,Books,Notebook Pack,1,111.6,0.0,111.6,83.7,27.9,InstaPay,Website,2,5
+ORD-10996,2025-02-22,Cairo,Fashion,Hoodie,4,1019.58,0.05,3874.4,2650.91,1223.49,Mobile Wallet,Website,3,4
+ORD-10337,2025-02-22,Alexandria,Beauty,Hair Dryer,4,1232.58,0.2,3944.26,2958.19,986.07,Cash on Delivery,Facebook,7,3
+ORD-10537,2025-02-22,Tanta,Electronics,Smartwatch,1,3395.08,0.2,2716.06,2987.67,-271.61,Cash on Delivery,Website,7,3
+ORD-10805,2025-02-23,Mansoura,Fashion,Jeans,2,979.81,0.05,1861.64,1273.75,587.89,Cash on Delivery,Facebook,7,5
+ORD-10435,2025-02-23,Port Said,Books,Textbook,4,422.27,0.0,1689.08,1266.81,422.27,Credit Card,Instagram,3,5
+ORD-10191,2025-02-23,Cairo,Books,Textbook,1,467.97,0.15,397.77,350.98,46.79,Credit Card,Instagram,1,4
+ORD-11428,2025-02-23,Port Said,Books,Textbook,4,468.43,0.0,1873.72,1405.29,468.43,Credit Card,Instagram,6,4
+ORD-11324,2025-02-23,Tanta,Home,Blender,1,1442.94,0.0,1442.94,1125.49,317.45,Cash on Delivery,Website,2,5
+ORD-10477,2025-02-24,Tanta,Books,Self-Help Book,2,228.28,0.0,456.56,342.42,114.14,Cash on Delivery,Facebook,3,5
+ORD-10387,2025-02-24,Port Said,Fashion,Sneakers,4,1839.99,0.2,5887.97,4783.97,1104.0,Credit Card,Mobile App,7,2
+ORD-11134,2025-02-24,Cairo,Home,Coffee Maker,1,2504.73,0.0,2504.73,1953.69,551.04,Mobile Wallet,Website,1,5
+ORD-10762,2025-02-24,Mansoura,Fashion,Sneakers,1,1870.31,0.0,1870.31,1215.7,654.61,InstaPay,Website,5,4
+ORD-10204,2025-02-24,Tanta,Books,Novel,1,183.28,0.1,164.95,137.46,27.49,Cash on Delivery,Mobile App,2,3
+ORD-10847,2025-02-24,Cairo,Home,Bed Sheets,4,815.23,0.0,3260.92,2543.52,717.4,Cash on Delivery,Facebook,2,5
+ORD-10005,2025-02-24,Alexandria,Home,Blender,2,1441.04,0.0,2882.08,2248.02,634.06,Credit Card,Instagram,6,4
+ORD-10271,2025-02-26,Giza,Beauty,Hair Dryer,4,1418.18,0.05,5389.08,3403.63,1985.45,InstaPay,Website,1,5
+ORD-10308,2025-02-26,Cairo,Books,Novel,2,196.79,0.05,373.9,295.19,78.71,Cash on Delivery,Website,1,4
+ORD-11146,2025-02-26,Alexandria,Beauty,Makeup Kit,1,696.53,0.0,696.53,417.92,278.61,Credit Card,Website,4,3
+ORD-10072,2025-02-27,Asyut,Beauty,Hair Dryer,1,1324.86,0.0,1324.86,794.92,529.94,InstaPay,Mobile App,2,4
+ORD-10582,2025-02-27,Cairo,Books,Self-Help Book,2,214.89,0.2,343.82,322.33,21.49,Cash on Delivery,Instagram,1,5
+ORD-10218,2025-02-27,Giza,Beauty,Makeup Kit,1,741.43,0.05,704.36,444.86,259.5,Cash on Delivery,Instagram,2,5
+ORD-11060,2025-02-28,Giza,Electronics,Smartphone,4,8881.09,0.05,33748.14,31261.44,2486.7,Cash on Delivery,Website,1,5
+ORD-10254,2025-02-28,Port Said,Electronics,Smartwatch,1,3258.44,0.1,2932.6,2867.43,65.17,Cash on Delivery,Website,2,4
+ORD-10905,2025-02-28,Mansoura,Home,Bed Sheets,1,805.34,0.1,724.81,628.17,96.64,Credit Card,Mobile App,4,3
+ORD-10334,2025-02-28,Mansoura,Home,Coffee Maker,2,2443.76,0.0,4887.52,3812.27,1075.25,Mobile Wallet,Instagram,3,4
+ORD-10590,2025-03-01,Asyut,Fashion,Hoodie,4,1148.31,0.0,4593.24,2985.61,1607.63,Credit Card,Instagram,3,5
+ORD-10637,2025-03-01,Port Said,Books,Notebook Pack,3,120.22,0.05,342.63,270.5,72.13,Cash on Delivery,Instagram,3,5
+ORD-10812,2025-03-01,Tanta,Electronics,Smartwatch,2,3432.52,0.0,6865.04,6041.24,823.8,Cash on Delivery,Mobile App,2,3
+ORD-10546,2025-03-01,Cairo,Fashion,Jeans,1,917.21,0.05,871.35,596.19,275.16,Cash on Delivery,Instagram,2,4
+ORD-11168,2025-03-02,Giza,Fashion,Jeans,2,842.5,0.15,1432.25,1095.25,337.0,Cash on Delivery,Website,3,5
+ORD-10919,2025-03-02,Cairo,Electronics,Power Bank,1,620.96,0.1,558.86,546.44,12.42,Cash on Delivery,Instagram,1,4
+ORD-11463,2025-03-02,Giza,Electronics,Headphones,1,1286.08,0.15,1093.17,1131.75,-38.58,Cash on Delivery,Instagram,2,3
+ORD-10676,2025-03-02,Port Said,Fashion,Jeans,2,887.76,0.2,1420.42,1154.09,266.33,Credit Card,Website,5,5
+ORD-10974,2025-03-02,Mansoura,Home,Blender,2,1357.63,0.0,2715.26,2117.9,597.36,Credit Card,Website,6,4
+ORD-10843,2025-03-03,Alexandria,Fashion,Hoodie,4,1092.09,0.05,4149.94,2839.43,1310.51,Mobile Wallet,Facebook,4,3
+ORD-10416,2025-03-03,Cairo,Fashion,Hoodie,2,1045.36,0.15,1777.11,1358.97,418.14,Cash on Delivery,Facebook,3,5
+ORD-10021,2025-03-03,Alexandria,Books,Textbook,1,438.65,0.0,438.65,328.99,109.66,Cash on Delivery,Mobile App,6,4
+ORD-10979,2025-03-04,Cairo,Beauty,Makeup Kit,1,685.87,0.0,685.87,411.52,274.35,Cash on Delivery,Website,2,5
+ORD-10102,2025-03-04,Mansoura,Home,Coffee Maker,1,2850.73,0.05,2708.19,2223.57,484.62,Mobile Wallet,Mobile App,4,4
+ORD-11132,2025-03-04,Alexandria,Home,Desk Lamp,1,491.66,0.05,467.08,383.49,83.59,Credit Card,Mobile App,2,4
+ORD-10321,2025-03-05,Alexandria,Electronics,Smartphone,4,9027.41,0.05,34304.16,31776.48,2527.68,Cash on Delivery,Mobile App,3,4
+ORD-11071,2025-03-05,Giza,Fashion,Sneakers,2,1844.58,0.1,3320.24,2397.95,922.29,Credit Card,Mobile App,1,5
+ORD-11116,2025-03-05,Cairo,Home,Blender,1,1373.25,0.1,1235.92,1071.13,164.79,InstaPay,Mobile App,2,5
+ORD-10052,2025-03-05,Cairo,Electronics,Headphones,1,1082.19,0.0,1082.19,952.33,129.86,Cash on Delivery,Mobile App,3,4
+ORD-11055,2025-03-06,Mansoura,Fashion,T-Shirt,2,345.43,0.05,656.32,449.06,207.26,Cash on Delivery,Mobile App,6,3
+ORD-10465,2025-03-06,Alexandria,Electronics,Smartwatch,2,3030.02,0.05,5757.04,5332.84,424.2,Credit Card,Mobile App,7,4
+ORD-11403,2025-03-07,Cairo,Books,Textbook,3,463.94,0.0,1391.82,1043.87,347.95,Cash on Delivery,Website,1,5
+ORD-10112,2025-03-07,Cairo,Fashion,T-Shirt,1,348.56,0.05,331.13,226.56,104.57,Cash on Delivery,Website,2,4
+ORD-11005,2025-03-07,Giza,Beauty,Skincare Set,1,1031.5,0.0,1031.5,618.9,412.6,InstaPay,Mobile App,3,3
+ORD-10024,2025-03-07,Cairo,Electronics,Headphones,4,1317.59,0.15,4479.81,4637.92,-158.11,Cash on Delivery,Facebook,3,4
+ORD-11058,2025-03-07,Cairo,Home,Bed Sheets,4,784.13,0.0,3136.52,2446.49,690.03,Cash on Delivery,Instagram,2,5
+ORD-11360,2025-03-07,Giza,Home,Coffee Maker,2,2763.31,0.1,4973.96,4310.76,663.2,Mobile Wallet,Website,3,5
+ORD-10566,2025-03-07,Port Said,Electronics,Headphones,1,1146.61,0.2,917.29,1009.02,-91.73,Mobile Wallet,Instagram,5,4
+ORD-11456,2025-03-08,Cairo,Books,Self-Help Book,4,210.27,0.15,714.92,630.81,84.11,Cash on Delivery,Mobile App,1,5
+ORD-11205,2025-03-08,Tanta,Home,Coffee Maker,1,2687.41,0.05,2553.04,2096.18,456.86,Mobile Wallet,Mobile App,7,4
+ORD-10660,2025-03-08,Cairo,Electronics,Smartwatch,1,3321.13,0.0,3321.13,2922.59,398.54,Cash on Delivery,Website,2,4
+ORD-10649,2025-03-08,Giza,Electronics,Power Bank,3,628.49,0.0,1885.47,1659.21,226.26,Mobile Wallet,Website,1,5
+ORD-10184,2025-03-08,Asyut,Fashion,T-Shirt,2,316.89,0.0,633.78,411.96,221.82,InstaPay,Mobile App,6,5
+ORD-11002,2025-03-08,Alexandria,Beauty,Perfume,1,1494.78,0.1,1345.3,896.87,448.43,Mobile Wallet,Facebook,3,5
+ORD-11368,2025-03-09,Giza,Beauty,Perfume,4,1434.45,0.05,5450.91,3442.68,2008.23,Mobile Wallet,Mobile App,1,4
+ORD-10040,2025-03-09,Cairo,Books,Textbook,1,408.23,0.05,387.82,306.17,81.65,Mobile Wallet,Website,2,4
+ORD-11241,2025-03-09,Mansoura,Electronics,Smartwatch,1,3467.93,0.05,3294.53,3051.78,242.75,Credit Card,Mobile App,4,4
+ORD-10527,2025-03-09,Giza,Electronics,Headphones,1,1116.31,0.1,1004.68,982.35,22.33,Mobile Wallet,Website,2,3
+ORD-10495,2025-03-10,Asyut,Beauty,Makeup Kit,2,695.79,0.0,1391.58,834.95,556.63,Cash on Delivery,Website,2,4
+ORD-10467,2025-03-10,Alexandria,Books,Novel,4,171.96,0.2,550.27,515.88,34.39,Cash on Delivery,Instagram,3,5
+ORD-10258,2025-03-10,Mansoura,Home,Blender,2,1409.0,0.0,2818.0,2198.04,619.96,Cash on Delivery,Website,4,4
+ORD-10636,2025-03-10,Cairo,Fashion,Jeans,4,915.2,0.1,3294.72,2379.52,915.2,Mobile Wallet,Website,1,4
+ORD-10201,2025-03-10,Cairo,Fashion,Hoodie,1,1121.51,0.0,1121.51,728.98,392.53,Cash on Delivery,Instagram,3,4
+ORD-10263,2025-03-10,Cairo,Books,Novel,1,185.89,0.05,176.6,139.42,37.18,InstaPay,Website,3,4
+ORD-11142,2025-03-10,Giza,Electronics,Smartphone,3,9762.6,0.0,29287.8,25773.26,3514.54,Cash on Delivery,Facebook,3,5
+ORD-10890,2025-03-11,Asyut,Books,Self-Help Book,2,222.33,0.05,422.43,333.5,88.93,Cash on Delivery,Instagram,5,5
+ORD-11307,2025-03-11,Giza,Books,Self-Help Book,1,208.17,0.15,176.94,156.13,20.81,Cash on Delivery,Mobile App,1,4
+ORD-10120,2025-03-11,Cairo,Electronics,Smartphone,4,9451.5,0.05,35915.7,33269.28,2646.42,Cash on Delivery,Facebook,1,4
+ORD-10125,2025-03-11,Cairo,Electronics,Smartphone,1,8766.52,0.15,7451.54,7714.54,-263.0,Cash on Delivery,Mobile App,1,4
+ORD-10686,2025-03-11,Mansoura,Home,Coffee Maker,2,2561.34,0.05,4866.55,3995.69,870.86,Credit Card,Website,7,3
+ORD-10282,2025-03-11,Tanta,Home,Desk Lamp,3,490.73,0.05,1398.58,1148.31,250.27,Mobile Wallet,Facebook,7,4
+ORD-11498,2025-03-11,Giza,Fashion,Sneakers,2,1967.96,0.2,3148.74,2558.35,590.39,Mobile Wallet,Mobile App,2,4
+ORD-10577,2025-03-11,Mansoura,Electronics,Smartphone,1,9723.73,0.05,9237.54,8556.88,680.66,Cash on Delivery,Website,4,5
+ORD-10656,2025-03-11,Cairo,Beauty,Makeup Kit,2,730.15,0.1,1314.27,876.18,438.09,Cash on Delivery,Mobile App,2,5
+ORD-11029,2025-03-12,Alexandria,Beauty,Hair Dryer,1,1410.95,0.0,1410.95,846.57,564.38,Cash on Delivery,Facebook,3,5
+ORD-11453,2025-03-12,Asyut,Books,Notebook Pack,2,125.72,0.0,251.44,188.58,62.86,Cash on Delivery,Website,4,4
+ORD-10028,2025-03-13,Alexandria,Electronics,Headphones,2,1179.21,0.15,2004.66,2075.41,-70.75,Credit Card,Mobile App,3,5
+ORD-10217,2025-03-13,Giza,Beauty,Perfume,4,1483.21,0.2,4746.27,3559.7,1186.57,Credit Card,Website,3,4
+ORD-11474,2025-03-13,Mansoura,Electronics,Power Bank,1,635.9,0.05,604.1,559.59,44.51,Cash on Delivery,Mobile App,3,5
+ORD-10671,2025-03-13,Mansoura,Home,Coffee Maker,2,2807.31,0.05,5333.89,4379.4,954.49,InstaPay,Instagram,4,5
+ORD-11210,2025-03-13,Tanta,Fashion,T-Shirt,1,335.03,0.1,301.53,217.77,83.76,InstaPay,Facebook,7,4
+ORD-11070,2025-03-14,Alexandria,Beauty,Skincare Set,2,861.84,0.05,1637.5,1034.21,603.29,Cash on Delivery,Mobile App,2,4
+ORD-10304,2025-03-14,Alexandria,Fashion,Hoodie,1,1121.27,0.0,1121.27,728.83,392.44,Cash on Delivery,Facebook,7,4
+ORD-10133,2025-03-14,Tanta,Electronics,Smartphone,1,8912.09,0.05,8466.49,7842.64,623.85,InstaPay,Instagram,6,4
+ORD-10880,2025-03-14,Alexandria,Beauty,Perfume,1,1407.62,0.05,1337.24,844.57,492.67,Cash on Delivery,Facebook,5,5
+ORD-11333,2025-03-14,Cairo,Electronics,Smartphone,4,8675.75,0.0,34703.0,30538.64,4164.36,Cash on Delivery,Mobile App,1,4
+ORD-10299,2025-03-14,Giza,Books,Notebook Pack,1,114.16,0.1,102.74,85.62,17.12,Cash on Delivery,Mobile App,1,4
+ORD-10354,2025-03-15,Port Said,Beauty,Perfume,3,1384.12,0.05,3944.74,2491.42,1453.32,Credit Card,Facebook,6,5
+ORD-11133,2025-03-15,Cairo,Home,Bed Sheets,2,726.21,0.0,1452.42,1132.89,319.53,Cash on Delivery,Mobile App,3,4
+ORD-11475,2025-03-15,Giza,Fashion,Hoodie,3,1049.51,0.0,3148.53,2046.54,1101.99,Mobile Wallet,Instagram,3,4
+ORD-10747,2025-03-15,Cairo,Fashion,T-Shirt,1,342.52,0.0,342.52,222.64,119.88,Cash on Delivery,Website,1,4
+ORD-11397,2025-03-16,Cairo,Home,Bed Sheets,3,745.12,0.0,2235.36,1743.58,491.78,Cash on Delivery,Facebook,2,5
+ORD-11098,2025-03-16,Mansoura,Electronics,Headphones,3,1209.72,0.05,3447.7,3193.66,254.04,Cash on Delivery,Mobile App,6,4
+ORD-10807,2025-03-16,Port Said,Beauty,Hair Dryer,4,1360.58,0.1,4898.09,3265.39,1632.7,Credit Card,Mobile App,3,4
+ORD-11035,2025-03-16,Alexandria,Beauty,Makeup Kit,4,749.73,0.0,2998.92,1799.35,1199.57,Cash on Delivery,Mobile App,4,4
+ORD-11171,2025-03-16,Giza,Books,Textbook,1,466.84,0.1,420.16,350.13,70.03,Credit Card,Mobile App,1,5
+ORD-11434,2025-03-16,Giza,Books,Textbook,2,442.54,0.15,752.32,663.81,88.51,Credit Card,Website,1,5
+ORD-10375,2025-03-17,Cairo,Electronics,Headphones,3,1299.79,0.1,3509.43,3431.45,77.98,InstaPay,Instagram,3,5
+ORD-11057,2025-03-17,Giza,Home,Blender,3,1551.71,0.0,4655.13,3631.0,1024.13,Credit Card,Website,2,5
+ORD-11459,2025-03-17,Alexandria,Fashion,Hoodie,1,1206.36,0.15,1025.41,784.13,241.28,Credit Card,Facebook,6,4
+ORD-10970,2025-03-17,Cairo,Fashion,T-Shirt,3,325.99,0.15,831.27,635.68,195.59,InstaPay,Instagram,2,5
+ORD-10770,2025-03-17,Cairo,Books,Notebook Pack,3,114.13,0.2,273.91,256.79,17.12,InstaPay,Instagram,1,5
+ORD-10516,2025-03-18,Cairo,Electronics,Power Bank,1,665.62,0.0,665.62,585.75,79.87,Mobile Wallet,Facebook,1,5
+ORD-10515,2025-03-18,Giza,Books,Self-Help Book,2,201.79,0.0,403.58,302.69,100.89,Cash on Delivery,Website,3,4
+ORD-11283,2025-03-18,Cairo,Electronics,Headphones,1,1204.25,0.2,963.4,1059.74,-96.34,Cash on Delivery,Facebook,2,4
+ORD-10565,2025-03-18,Tanta,Beauty,Makeup Kit,3,717.94,0.05,2046.13,1292.29,753.84,Credit Card,Mobile App,2,5
+ORD-11395,2025-03-18,Tanta,Electronics,Power Bank,1,677.36,0.0,677.36,596.08,81.28,Mobile Wallet,Mobile App,2,4
+ORD-11196,2025-03-19,Mansoura,Fashion,T-Shirt,1,374.23,0.0,374.23,243.25,130.98,Cash on Delivery,Website,6,3
+ORD-10014,2025-03-19,Asyut,Books,Textbook,1,413.16,0.05,392.5,309.87,82.63,Cash on Delivery,Website,6,5
+ORD-10997,2025-03-19,Cairo,Fashion,T-Shirt,2,324.07,0.05,615.73,421.29,194.44,Cash on Delivery,Instagram,2,5
+ORD-10529,2025-03-19,Alexandria,Books,Textbook,1,457.98,0.0,457.98,343.49,114.49,Credit Card,Website,3,5
+ORD-11125,2025-03-19,Cairo,Fashion,Jeans,3,824.03,0.0,2472.09,1606.86,865.23,Cash on Delivery,Mobile App,3,5
+ORD-10047,2025-03-20,Cairo,Beauty,Makeup Kit,1,666.99,0.0,666.99,400.19,266.8,Cash on Delivery,Facebook,2,4
+ORD-10448,2025-03-20,Giza,Beauty,Skincare Set,1,1001.18,0.15,851.0,600.71,250.29,Credit Card,Mobile App,3,5
+ORD-10522,2025-03-20,Alexandria,Electronics,Power Bank,2,592.11,0.0,1184.22,1042.11,142.11,Credit Card,Instagram,7,4
+ORD-10371,2025-03-20,Mansoura,Fashion,Hoodie,1,1120.94,0.15,952.8,728.61,224.19,InstaPay,Facebook,6,4
+ORD-10920,2025-03-20,Giza,Home,Coffee Maker,1,2383.36,0.0,2383.36,1859.02,524.34,InstaPay,Website,1,4
+ORD-10238,2025-03-20,Cairo,Home,Bed Sheets,3,811.88,0.2,1948.51,1899.8,48.71,InstaPay,Mobile App,3,3
+ORD-11329,2025-03-21,Alexandria,Fashion,Sneakers,2,1955.26,0.0,3910.52,2541.84,1368.68,InstaPay,Website,3,4
+ORD-11427,2025-03-21,Giza,Books,Textbook,3,407.15,0.1,1099.3,916.09,183.21,Cash on Delivery,Instagram,1,5
+ORD-10985,2025-03-21,Cairo,Beauty,Hair Dryer,1,1415.12,0.1,1273.61,849.07,424.54,Cash on Delivery,Website,3,5
+ORD-11033,2025-03-21,Asyut,Fashion,Sneakers,1,1918.31,0.0,1918.31,1246.9,671.41,Mobile Wallet,Mobile App,2,5
+ORD-11322,2025-03-21,Cairo,Beauty,Hair Dryer,2,1231.78,0.2,1970.85,1478.14,492.71,Credit Card,Instagram,2,4
+ORD-10740,2025-03-21,Giza,Fashion,Jeans,2,836.45,0.0,1672.9,1087.38,585.52,Cash on Delivery,Mobile App,3,3
+ORD-11135,2025-03-21,Alexandria,Electronics,Smartphone,2,10170.9,0.1,18307.62,17900.78,406.84,InstaPay,Website,3,5
+ORD-10952,2025-03-22,Giza,Fashion,Jeans,1,868.28,0.15,738.04,564.38,173.66,Mobile Wallet,Mobile App,1,5
+ORD-10051,2025-03-22,Tanta,Electronics,Smartwatch,2,3216.76,0.05,6111.84,5661.5,450.34,Cash on Delivery,Website,4,5
+ORD-10313,2025-03-22,Port Said,Beauty,Hair Dryer,1,1362.42,0.15,1158.06,817.45,340.61,Cash on Delivery,Mobile App,2,4
+ORD-10369,2025-03-22,Alexandria,Books,Self-Help Book,2,207.14,0.05,393.57,310.71,82.86,Cash on Delivery,Mobile App,6,5
+ORD-10557,2025-03-22,Alexandria,Electronics,Smartwatch,1,3032.17,0.15,2577.34,2668.31,-90.97,Credit Card,Mobile App,5,5
+ORD-10434,2025-03-22,Port Said,Home,Desk Lamp,1,478.55,0.1,430.69,373.27,57.42,InstaPay,Facebook,2,5
+ORD-10502,2025-03-23,Mansoura,Books,Notebook Pack,1,110.07,0.15,93.56,82.55,11.01,Cash on Delivery,Instagram,2,4
+ORD-10347,2025-03-23,Tanta,Home,Coffee Maker,1,2687.69,0.05,2553.31,2096.4,456.91,Cash on Delivery,Website,7,4
+ORD-10463,2025-03-23,Cairo,Electronics,Smartwatch,2,3173.98,0.2,5078.37,5586.2,-507.83,Cash on Delivery,Instagram,3,4
+ORD-10872,2025-03-23,Cairo,Electronics,Headphones,1,1257.88,0.0,1257.88,1106.93,150.95,Mobile Wallet,Mobile App,1,5
+ORD-10364,2025-03-23,Cairo,Home,Bed Sheets,3,809.74,0.05,2307.76,1894.79,412.97,Mobile Wallet,Website,2,3
+ORD-10466,2025-03-23,Giza,Home,Desk Lamp,3,437.56,0.05,1247.05,1023.89,223.16,Cash on Delivery,Mobile App,2,4
+ORD-10393,2025-03-23,Cairo,Fashion,T-Shirt,1,349.0,0.15,296.65,226.85,69.8,Mobile Wallet,Facebook,1,5
+ORD-10862,2025-03-24,Port Said,Home,Desk Lamp,1,446.09,0.2,356.87,347.95,8.92,Cash on Delivery,Facebook,3,5
+ORD-11479,2025-03-24,Cairo,Electronics,Smartphone,1,9677.86,0.15,8226.18,8516.52,-290.34,Credit Card,Mobile App,3,4
+ORD-10949,2025-03-24,Giza,Home,Coffee Maker,2,2598.21,0.0,5196.42,4053.21,1143.21,Credit Card,Website,2,4
+ORD-11252,2025-03-24,Giza,Books,Textbook,2,445.48,0.0,890.96,668.22,222.74,Credit Card,Mobile App,3,5
+ORD-10177,2025-03-24,Mansoura,Fashion,Jeans,1,818.89,0.0,818.89,532.28,286.61,Cash on Delivery,Mobile App,7,4
+ORD-11326,2025-03-24,Tanta,Home,Desk Lamp,1,427.52,0.05,406.14,333.47,72.67,Credit Card,Website,3,4
+ORD-11285,2025-03-24,Cairo,Home,Coffee Maker,3,2856.36,0.0,8569.08,6683.88,1885.2,Credit Card,Mobile App,3,5
+ORD-11300,2025-03-24,Cairo,Home,Bed Sheets,2,726.96,0.0,1453.92,1134.06,319.86,Cash on Delivery,Website,3,5
+ORD-10273,2025-03-24,Cairo,Books,Textbook,4,410.65,0.0,1642.6,1231.95,410.65,Mobile Wallet,Instagram,2,4
+ORD-10756,2025-03-24,Giza,Beauty,Hair Dryer,1,1198.85,0.0,1198.85,719.31,479.54,Credit Card,Mobile App,1,5
+ORD-10368,2025-03-24,Cairo,Books,Textbook,2,456.31,0.1,821.36,684.47,136.89,InstaPay,Instagram,2,4
+ORD-10651,2025-03-25,Giza,Beauty,Hair Dryer,1,1379.85,0.0,1379.85,827.91,551.94,Cash on Delivery,Instagram,3,4
+ORD-11319,2025-03-25,Giza,Fashion,T-Shirt,1,360.6,0.15,306.51,234.39,72.12,Credit Card,Website,2,4
+ORD-10638,2025-03-26,Cairo,Home,Desk Lamp,1,450.85,0.0,450.85,351.66,99.19,Cash on Delivery,Website,2,4
+ORD-10874,2025-03-26,Giza,Beauty,Perfume,1,1407.68,0.0,1407.68,844.61,563.07,Credit Card,Instagram,1,5
+ORD-10678,2025-03-26,Port Said,Home,Blender,2,1509.45,0.0,3018.9,2354.74,664.16,Cash on Delivery,Instagram,4,3
+ORD-11023,2025-03-26,Giza,Beauty,Hair Dryer,1,1344.05,0.15,1142.44,806.43,336.01,Cash on Delivery,Website,1,4
+ORD-11180,2025-03-26,Tanta,Beauty,Perfume,1,1504.53,0.0,1504.53,902.72,601.81,InstaPay,Mobile App,4,4
+ORD-11452,2025-03-26,Mansoura,Electronics,Smartwatch,1,3435.04,0.05,3263.29,3022.84,240.45,Cash on Delivery,Mobile App,3,4
+ORD-10089,2025-03-26,Asyut,Fashion,Jeans,1,903.22,0.2,722.58,587.09,135.49,Credit Card,Website,7,4
+ORD-11317,2025-03-27,Mansoura,Home,Coffee Maker,3,2814.93,0.0,8444.79,6586.94,1857.85,Cash on Delivery,Instagram,3,4
+ORD-11089,2025-03-27,Port Said,Electronics,Smartwatch,1,2896.47,0.2,2317.18,2548.89,-231.71,InstaPay,Mobile App,3,4
+ORD-10779,2025-03-27,Port Said,Electronics,Smartwatch,1,3091.25,0.0,3091.25,2720.3,370.95,Cash on Delivery,Mobile App,2,4
+ORD-10101,2025-03-28,Port Said,Fashion,Sneakers,1,1709.3,0.1,1538.37,1111.05,427.32,Cash on Delivery,Website,4,4
+ORD-10775,2025-03-28,Alexandria,Home,Desk Lamp,1,406.0,0.0,406.0,316.68,89.32,Cash on Delivery,Website,4,5
+ORD-10818,2025-03-28,Alexandria,Electronics,Smartwatch,2,2896.82,0.2,4634.91,5098.4,-463.49,Credit Card,Website,4,4
+ORD-10048,2025-03-28,Giza,Fashion,Hoodie,1,1032.03,0.0,1032.03,670.82,361.21,Mobile Wallet,Mobile App,2,4
+ORD-10087,2025-04-01,Tanta,Books,Self-Help Book,4,229.27,0.0,917.08,687.81,229.27,Credit Card,Facebook,5,4
+ORD-11346,2025-04-01,Mansoura,Books,Novel,2,178.11,0.0,356.22,267.17,89.05,Credit Card,Mobile App,5,4
+ORD-10981,2025-04-01,Mansoura,Fashion,Hoodie,1,1059.5,0.0,1059.5,688.68,370.82,Cash on Delivery,Mobile App,7,5
+ORD-10381,2025-04-01,Cairo,Home,Coffee Maker,3,2809.15,0.1,7584.71,6573.41,1011.3,Credit Card,Instagram,1,5
+ORD-10788,2025-04-02,Cairo,Home,Blender,1,1540.35,0.0,1540.35,1201.47,338.88,Credit Card,Website,2,5
+ORD-10745,2025-04-02,Cairo,Fashion,Sneakers,1,1665.66,0.0,1665.66,1082.68,582.98,Cash on Delivery,Mobile App,1,5
+ORD-11328,2025-04-03,Alexandria,Fashion,Hoodie,3,1198.25,0.05,3415.01,2336.59,1078.42,Credit Card,Instagram,6,4
+ORD-10171,2025-04-03,Alexandria,Fashion,T-Shirt,3,325.23,0.2,780.55,634.2,146.35,Credit Card,Mobile App,6,4
+ORD-11274,2025-04-03,Alexandria,Fashion,T-Shirt,2,325.32,0.0,650.64,422.92,227.72,InstaPay,Website,3,5
+ORD-10735,2025-04-03,Cairo,Electronics,Smartphone,1,9456.91,0.0,9456.91,8322.08,1134.83,InstaPay,Mobile App,3,3
+ORD-10192,2025-04-03,Alexandria,Electronics,Power Bank,3,617.75,0.1,1667.92,1630.86,37.06,Cash on Delivery,Mobile App,2,5
+ORD-11499,2025-04-04,Mansoura,Home,Bed Sheets,2,792.53,0.05,1505.81,1236.35,269.46,Cash on Delivery,Website,7,5
+ORD-10352,2025-04-04,Port Said,Home,Blender,2,1560.1,0.0,3120.2,2433.76,686.44,Cash on Delivery,Website,4,4
+ORD-11415,2025-04-04,Cairo,Home,Coffee Maker,1,2597.67,0.15,2208.02,2026.18,181.84,Cash on Delivery,Mobile App,2,5
+ORD-10986,2025-04-05,Giza,Fashion,T-Shirt,2,381.84,0.05,725.5,496.39,229.11,Mobile Wallet,Website,3,4
+ORD-10234,2025-04-05,Giza,Electronics,Smartwatch,2,2962.04,0.2,4739.26,5213.19,-473.93,InstaPay,Mobile App,2,4
+ORD-11429,2025-04-05,Cairo,Beauty,Hair Dryer,1,1258.95,0.2,1007.16,755.37,251.79,Credit Card,Mobile App,3,3
+ORD-11153,2025-04-05,Mansoura,Fashion,Sneakers,2,1962.01,0.0,3924.02,2550.61,1373.41,Mobile Wallet,Facebook,2,4
+ORD-10480,2025-04-05,Giza,Home,Desk Lamp,1,471.11,0.0,471.11,367.47,103.64,Credit Card,Facebook,3,5
+ORD-11303,2025-04-05,Mansoura,Electronics,Headphones,1,1219.81,0.0,1219.81,1073.43,146.38,Credit Card,Instagram,2,3
+ORD-11305,2025-04-05,Giza,Beauty,Skincare Set,2,906.43,0.0,1812.86,1087.72,725.14,Cash on Delivery,Instagram,1,5
+ORD-11224,2025-04-06,Giza,Fashion,T-Shirt,3,352.89,0.05,1005.74,688.14,317.6,Mobile Wallet,Website,1,4
+ORD-10268,2025-04-06,Cairo,Home,Bed Sheets,1,869.32,0.0,869.32,678.07,191.25,Cash on Delivery,Website,2,4
+ORD-10512,2025-04-07,Cairo,Fashion,Sneakers,1,1798.57,0.0,1798.57,1169.07,629.5,Cash on Delivery,Instagram,1,5
+ORD-10449,2025-04-07,Tanta,Fashion,T-Shirt,1,335.38,0.1,301.84,218.0,83.84,Cash on Delivery,Mobile App,3,3
+ORD-10159,2025-04-07,Alexandria,Electronics,Smartphone,1,9240.52,0.05,8778.49,8131.66,646.83,Credit Card,Mobile App,4,5
+ORD-11436,2025-04-07,Giza,Fashion,Hoodie,2,1100.66,0.1,1981.19,1430.86,550.33,Cash on Delivery,Website,3,5
+ORD-11466,2025-04-08,Cairo,Fashion,Jeans,1,878.88,0.0,878.88,571.27,307.61,Cash on Delivery,Mobile App,1,5
+ORD-10113,2025-04-08,Giza,Fashion,Sneakers,1,1668.31,0.15,1418.06,1084.4,333.66,Cash on Delivery,Website,1,5
+ORD-11126,2025-04-08,Alexandria,Fashion,Hoodie,2,1133.71,0.0,2267.42,1473.82,793.6,Credit Card,Website,2,4
+ORD-10692,2025-04-08,Giza,Beauty,Makeup Kit,2,729.86,0.05,1386.73,875.83,510.9,Credit Card,Facebook,3,5
+ORD-10276,2025-04-08,Giza,Electronics,Smartwatch,2,3146.06,0.0,6292.12,5537.07,755.05,Cash on Delivery,Website,3,4
+ORD-10328,2025-04-08,Mansoura,Fashion,Hoodie,1,1084.23,0.15,921.6,704.75,216.85,Cash on Delivery,Mobile App,5,5
+ORD-10366,2025-04-09,Alexandria,Home,Bed Sheets,3,869.12,0.0,2607.36,2033.74,573.62,Cash on Delivery,Mobile App,4,4
+ORD-10845,2025-04-09,Port Said,Home,Coffee Maker,2,2587.28,0.0,5174.56,4036.16,1138.4,Cash on Delivery,Instagram,5,5
+ORD-10543,2025-04-09,Giza,Electronics,Headphones,3,1263.21,0.0,3789.63,3334.87,454.76,Cash on Delivery,Mobile App,2,5
+ORD-11218,2025-04-09,Cairo,Home,Desk Lamp,2,472.3,0.0,944.6,736.79,207.81,Cash on Delivery,Mobile App,3,5
+ORD-10659,2025-04-09,Mansoura,Fashion,T-Shirt,3,340.06,0.05,969.17,663.12,306.05,Mobile Wallet,Instagram,5,5
+ORD-10868,2025-04-09,Giza,Home,Blender,4,1615.02,0.1,5814.07,5038.86,775.21,Cash on Delivery,Mobile App,2,4
+ORD-10696,2025-04-10,Giza,Books,Self-Help Book,1,225.68,0.1,203.11,169.26,33.85,Credit Card,Mobile App,3,4
+ORD-10570,2025-04-10,Mansoura,Home,Coffee Maker,3,2653.45,0.0,7960.35,6209.07,1751.28,Cash on Delivery,Facebook,5,4
+ORD-10635,2025-04-10,Port Said,Electronics,Power Bank,2,675.58,0.05,1283.6,1189.02,94.58,Cash on Delivery,Mobile App,6,4
+ORD-11215,2025-04-10,Cairo,Beauty,Perfume,1,1450.67,0.0,1450.67,870.4,580.27,Cash on Delivery,Website,2,5
+ORD-11156,2025-04-11,Mansoura,Fashion,Hoodie,4,1169.45,0.0,4677.8,3040.57,1637.23,Mobile Wallet,Instagram,5,4
+ORD-10626,2025-04-11,Giza,Electronics,Smartphone,1,10243.02,0.2,8194.42,9013.86,-819.44,Credit Card,Facebook,2,3
+ORD-11431,2025-04-11,Giza,Electronics,Smartwatch,4,2938.71,0.0,11754.84,10344.26,1410.58,InstaPay,Mobile App,1,4
+ORD-11387,2025-04-11,Mansoura,Books,Novel,4,168.81,0.0,675.24,506.43,168.81,Cash on Delivery,Facebook,7,4
+ORD-11066,2025-04-11,Cairo,Electronics,Headphones,3,1302.79,0.05,3712.95,3439.37,273.58,Cash on Delivery,Instagram,2,4
+ORD-10329,2025-04-11,Cairo,Electronics,Power Bank,2,626.11,0.05,1189.61,1101.95,87.66,Cash on Delivery,Website,2,5
+ORD-11025,2025-04-11,Mansoura,Electronics,Smartwatch,1,3429.04,0.15,2914.68,3017.56,-102.88,Mobile Wallet,Mobile App,4,4
+ORD-11273,2025-04-12,Alexandria,Beauty,Perfume,1,1376.89,0.2,1101.51,826.13,275.38,Cash on Delivery,Mobile App,2,4
+ORD-10581,2025-04-12,Alexandria,Books,Self-Help Book,3,210.83,0.15,537.62,474.37,63.25,InstaPay,Mobile App,3,3
+ORD-10914,2025-04-12,Giza,Electronics,Smartwatch,4,3362.88,0.15,11433.79,11837.34,-403.55,Cash on Delivery,Facebook,1,5
+ORD-10839,2025-04-12,Cairo,Fashion,Hoodie,1,1113.84,0.1,1002.46,724.0,278.46,Mobile Wallet,Website,2,4
+ORD-10648,2025-04-13,Giza,Fashion,T-Shirt,1,320.9,0.05,304.85,208.58,96.27,Cash on Delivery,Instagram,1,4
+ORD-10504,2025-04-13,Cairo,Fashion,Jeans,3,891.45,0.1,2406.92,1738.33,668.59,Credit Card,Mobile App,3,4
+ORD-11114,2025-04-13,Asyut,Fashion,Sneakers,1,1818.2,0.1,1636.38,1181.83,454.55,Mobile Wallet,Facebook,6,4
+ORD-10373,2025-04-13,Giza,Fashion,Sneakers,1,1630.1,0.1,1467.09,1059.57,407.52,Credit Card,Website,2,4
+ORD-10850,2025-04-13,Giza,Electronics,Headphones,2,1318.93,0.0,2637.86,2321.32,316.54,Cash on Delivery,Instagram,2,5
+ORD-10016,2025-04-13,Giza,Home,Bed Sheets,1,868.57,0.2,694.86,677.48,17.38,Mobile Wallet,Mobile App,2,4
+ORD-10193,2025-04-13,Cairo,Fashion,Jeans,1,896.57,0.2,717.26,582.77,134.49,InstaPay,Mobile App,2,3
+ORD-10915,2025-04-13,Mansoura,Electronics,Smartwatch,1,3375.49,0.1,3037.94,2970.43,67.51,Mobile Wallet,Instagram,5,3
+ORD-10444,2025-04-14,Cairo,Fashion,T-Shirt,1,318.26,0.15,270.52,206.87,63.65,Credit Card,Mobile App,2,4
+ORD-10123,2025-04-14,Cairo,Beauty,Hair Dryer,1,1285.59,0.0,1285.59,771.35,514.24,Cash on Delivery,Instagram,2,5
+ORD-10733,2025-04-15,Giza,Fashion,T-Shirt,1,327.55,0.05,311.17,212.91,98.26,Credit Card,Website,2,4
+ORD-10456,2025-04-15,Cairo,Beauty,Perfume,1,1531.39,0.1,1378.25,918.83,459.42,Mobile Wallet,Mobile App,2,5
+ORD-10754,2025-04-15,Port Said,Fashion,Jeans,2,817.41,0.0,1634.82,1062.63,572.19,Credit Card,Website,3,4
+ORD-10085,2025-04-16,Cairo,Electronics,Headphones,4,1316.53,0.0,5266.12,4634.19,631.93,Mobile Wallet,Instagram,3,4
+ORD-10427,2025-04-16,Cairo,Fashion,T-Shirt,2,329.36,0.0,658.72,428.17,230.55,Credit Card,Facebook,2,4
+ORD-10752,2025-04-16,Cairo,Fashion,Jeans,2,937.05,0.0,1874.1,1218.16,655.94,Cash on Delivery,Website,2,5
+ORD-11375,2025-04-16,Cairo,Electronics,Smartwatch,2,3190.94,0.05,6062.79,5616.05,446.74,Cash on Delivery,Website,3,5
+ORD-10679,2025-04-17,Asyut,Fashion,Sneakers,1,1834.04,0.1,1650.64,1192.13,458.51,Credit Card,Website,6,4
+ORD-10578,2025-04-17,Giza,Home,Bed Sheets,3,773.69,0.1,2088.96,1810.43,278.53,Credit Card,Website,2,4
+ORD-10493,2025-04-17,Tanta,Beauty,Skincare Set,2,1005.07,0.0,2010.14,1206.08,804.06,Credit Card,Website,3,4
+ORD-10117,2025-04-17,Mansoura,Beauty,Hair Dryer,2,1287.12,0.15,2188.1,1544.54,643.56,Cash on Delivery,Mobile App,4,4
+ORD-11347,2025-04-17,Mansoura,Home,Coffee Maker,1,2829.94,0.1,2546.95,2207.35,339.6,Mobile Wallet,Mobile App,6,5
+ORD-10147,2025-04-17,Alexandria,Electronics,Headphones,2,1127.15,0.0,2254.3,1983.78,270.52,Cash on Delivery,Mobile App,3,5
+ORD-10690,2025-04-17,Cairo,Beauty,Perfume,1,1394.85,0.05,1325.11,836.91,488.2,Cash on Delivery,Mobile App,3,5
+ORD-10397,2025-04-18,Alexandria,Home,Bed Sheets,1,875.04,0.05,831.29,682.53,148.76,Cash on Delivery,Mobile App,7,5
+ORD-10720,2025-04-18,Giza,Fashion,Jeans,3,960.76,0.05,2738.17,1873.48,864.69,Mobile Wallet,Website,2,4
+ORD-11209,2025-04-18,Cairo,Electronics,Headphones,4,1173.72,0.2,3755.9,4131.49,-375.59,Cash on Delivery,Mobile App,2,5
+ORD-10310,2025-04-18,Giza,Fashion,Jeans,2,832.04,0.0,1664.08,1081.65,582.43,Credit Card,Website,2,4
+ORD-11440,2025-04-18,Giza,Beauty,Perfume,2,1363.08,0.2,2180.93,1635.7,545.23,Cash on Delivery,Mobile App,3,5
+ORD-10534,2025-04-18,Giza,Fashion,Hoodie,1,1091.8,0.05,1037.21,709.67,327.54,Cash on Delivery,Mobile App,2,3
+ORD-10643,2025-04-18,Giza,Fashion,Sneakers,3,1637.78,0.2,3930.67,3193.67,737.0,Mobile Wallet,Mobile App,2,4
+ORD-10552,2025-04-18,Mansoura,Beauty,Skincare Set,1,904.0,0.0,904.0,542.4,361.6,Credit Card,Website,3,5
+ORD-11053,2025-04-18,Alexandria,Electronics,Smartwatch,1,3386.99,0.2,2709.59,2980.55,-270.96,InstaPay,Mobile App,4,5
+ORD-11277,2025-04-19,Alexandria,Fashion,Jeans,4,896.77,0.05,3407.73,2331.6,1076.13,InstaPay,Instagram,6,4
+ORD-10399,2025-04-19,Asyut,Electronics,Smartphone,3,9851.04,0.2,23642.5,26006.75,-2364.25,Credit Card,Facebook,2,4
+ORD-10190,2025-04-19,Cairo,Fashion,Sneakers,1,1956.5,0.15,1663.02,1271.73,391.29,Mobile Wallet,Facebook,2,5
+ORD-11280,2025-04-20,Giza,Home,Bed Sheets,1,867.63,0.15,737.49,676.75,60.74,Credit Card,Website,3,5
+ORD-10786,2025-04-20,Alexandria,Electronics,Power Bank,1,596.13,0.2,476.9,524.59,-47.69,Cash on Delivery,Instagram,3,4
+ORD-10317,2025-04-20,Tanta,Beauty,Skincare Set,2,957.23,0.2,1531.57,1148.68,382.89,Cash on Delivery,Instagram,2,5
+ORD-11001,2025-04-20,Alexandria,Fashion,Hoodie,1,1107.63,0.05,1052.25,719.96,332.29,Cash on Delivery,Website,7,3
+ORD-10993,2025-04-21,Mansoura,Home,Blender,4,1555.88,0.0,6223.52,4854.35,1369.17,Cash on Delivery,Mobile App,5,5
+ORD-11323,2025-04-21,Cairo,Beauty,Skincare Set,1,1010.42,0.05,959.9,606.25,353.65,Credit Card,Mobile App,2,5
+ORD-10361,2025-04-21,Cairo,Home,Desk Lamp,1,468.57,0.0,468.57,365.48,103.09,Mobile Wallet,Website,2,5
+ORD-11256,2025-04-21,Tanta,Fashion,Hoodie,1,1010.06,0.0,1010.06,656.54,353.52,Cash on Delivery,Mobile App,3,4
+ORD-10729,2025-04-22,Alexandria,Beauty,Perfume,4,1530.78,0.2,4898.5,3673.87,1224.63,Cash on Delivery,Mobile App,4,4
+ORD-10988,2025-04-22,Cairo,Electronics,Smartwatch,4,3373.85,0.0,13495.4,11875.95,1619.45,Cash on Delivery,Instagram,3,4
+ORD-10561,2025-04-23,Giza,Beauty,Perfume,3,1476.28,0.0,4428.84,2657.3,1771.54,Cash on Delivery,Mobile App,2,5
+ORD-10212,2025-04-23,Cairo,Electronics,Headphones,3,1157.22,0.0,3471.66,3055.06,416.6,Cash on Delivery,Mobile App,2,5
+ORD-11059,2025-04-23,Cairo,Beauty,Perfume,1,1514.41,0.15,1287.25,908.65,378.6,Mobile Wallet,Instagram,3,5
+ORD-10211,2025-04-23,Giza,Electronics,Headphones,2,1213.71,0.0,2427.42,2136.13,291.29,Cash on Delivery,Mobile App,2,5
+ORD-10037,2025-04-23,Port Said,Beauty,Skincare Set,1,960.07,0.0,960.07,576.04,384.03,Mobile Wallet,Website,5,4
+ORD-10401,2025-04-23,Giza,Electronics,Smartphone,1,9475.07,0.05,9001.32,8338.06,663.26,Cash on Delivery,Mobile App,1,4
+ORD-10135,2025-04-24,Asyut,Electronics,Smartphone,2,10121.2,0.2,16193.92,17813.31,-1619.39,Mobile Wallet,Facebook,5,3
+ORD-10864,2025-04-24,Giza,Books,Self-Help Book,1,206.11,0.0,206.11,154.58,51.53,InstaPay,Website,1,5
+ORD-11085,2025-04-24,Cairo,Electronics,Smartphone,2,9852.63,0.0,19705.26,17340.63,2364.63,Cash on Delivery,Instagram,3,4
+ORD-10233,2025-04-24,Cairo,Beauty,Perfume,1,1438.53,0.0,1438.53,863.12,575.41,Cash on Delivery,Mobile App,3,4
+ORD-10146,2025-04-24,Cairo,Fashion,T-Shirt,4,331.94,0.0,1327.76,863.04,464.72,InstaPay,Mobile App,2,4
+ORD-10606,2025-04-24,Giza,Fashion,Sneakers,1,1958.3,0.0,1958.3,1272.89,685.41,Mobile Wallet,Instagram,3,4
+ORD-10476,2025-04-25,Tanta,Home,Blender,2,1499.67,0.15,2549.44,2339.49,209.95,Credit Card,Mobile App,2,4
+ORD-10726,2025-04-25,Cairo,Beauty,Makeup Kit,3,675.84,0.0,2027.52,1216.51,811.01,Mobile Wallet,Instagram,1,4
+ORD-11081,2025-04-25,Cairo,Electronics,Power Bank,2,642.01,0.0,1284.02,1129.94,154.08,Cash on Delivery,Instagram,2,4
+ORD-10429,2025-04-25,Port Said,Home,Bed Sheets,1,853.3,0.0,853.3,665.57,187.73,Mobile Wallet,Instagram,2,3
+ORD-11410,2025-04-25,Giza,Electronics,Smartwatch,1,3200.18,0.15,2720.15,2816.16,-96.01,InstaPay,Instagram,1,5
+ORD-11011,2025-04-25,Alexandria,Fashion,Sneakers,1,1967.17,0.15,1672.09,1278.66,393.43,Credit Card,Website,5,3
+ORD-10531,2025-04-26,Mansoura,Beauty,Perfume,4,1401.92,0.05,5327.3,3364.61,1962.69,Cash on Delivery,Facebook,3,4
+ORD-10038,2025-04-26,Alexandria,Electronics,Smartphone,3,9896.13,0.0,29688.39,26125.78,3562.61,Cash on Delivery,Website,7,3
+ORD-10109,2025-04-27,Alexandria,Beauty,Perfume,1,1314.96,0.15,1117.72,788.98,328.74,Credit Card,Mobile App,4,4
+ORD-11400,2025-04-27,Mansoura,Books,Textbook,1,409.64,0.05,389.16,307.23,81.93,Cash on Delivery,Mobile App,3,5
+ORD-10669,2025-04-27,Cairo,Beauty,Makeup Kit,1,727.95,0.0,727.95,436.77,291.18,Credit Card,Mobile App,3,5
+ORD-10417,2025-04-27,Tanta,Books,Notebook Pack,1,124.86,0.0,124.86,93.64,31.22,Cash on Delivery,Facebook,3,5
+ORD-10459,2025-04-27,Cairo,Fashion,Hoodie,2,1132.72,0.05,2152.17,1472.54,679.63,Cash on Delivery,Mobile App,1,5
+ORD-10792,2025-04-28,Giza,Fashion,Jeans,2,951.26,0.05,1807.39,1236.64,570.75,Cash on Delivery,Mobile App,2,4
+ORD-10248,2025-05-01,Giza,Electronics,Power Bank,2,672.55,0.1,1210.59,1183.69,26.9,InstaPay,Facebook,2,5
+ORD-11201,2025-05-01,Cairo,Fashion,Jeans,1,851.95,0.2,681.56,553.77,127.79,Mobile Wallet,Website,2,3
+ORD-10198,2025-05-01,Giza,Electronics,Headphones,1,1152.6,0.05,1094.97,1014.29,80.68,Mobile Wallet,Mobile App,1,4
+ORD-10946,2025-05-01,Cairo,Books,Self-Help Book,1,236.5,0.0,236.5,177.38,59.12,Mobile Wallet,Facebook,1,4
+ORD-11028,2025-05-01,Alexandria,Beauty,Makeup Kit,1,720.86,0.0,720.86,432.52,288.34,Cash on Delivery,Instagram,6,5
+ORD-10503,2025-05-02,Tanta,Home,Blender,2,1461.96,0.0,2923.92,2280.66,643.26,Cash on Delivery,Instagram,4,3
+ORD-11067,2025-05-02,Alexandria,Books,Notebook Pack,4,131.72,0.1,474.19,395.16,79.03,Credit Card,Instagram,5,4
+ORD-10411,2025-05-02,Giza,Books,Textbook,2,483.93,0.0,967.86,725.89,241.97,Cash on Delivery,Website,3,5
+ORD-10782,2025-05-02,Giza,Books,Self-Help Book,1,235.19,0.1,211.67,176.39,35.28,Cash on Delivery,Website,1,5
+ORD-10518,2025-05-02,Alexandria,Fashion,Jeans,3,945.33,0.05,2694.19,1843.39,850.8,Credit Card,Website,4,4
+ORD-10685,2025-05-03,Mansoura,Home,Bed Sheets,3,730.67,0.05,2082.41,1709.77,372.64,InstaPay,Mobile App,5,5
+ORD-11259,2025-05-03,Cairo,Fashion,Sneakers,1,1787.58,0.2,1430.06,1161.93,268.13,Cash on Delivery,Mobile App,2,4
+ORD-10951,2025-05-03,Giza,Fashion,Sneakers,1,1747.33,0.0,1747.33,1135.76,611.57,Credit Card,Instagram,2,5
+ORD-10438,2025-05-03,Cairo,Beauty,Hair Dryer,1,1311.56,0.2,1049.25,786.94,262.31,Cash on Delivery,Mobile App,2,4
+ORD-10965,2025-05-04,Cairo,Home,Blender,2,1571.8,0.0,3143.6,2452.01,691.59,Mobile Wallet,Mobile App,3,4
+ORD-10251,2025-05-04,Cairo,Beauty,Makeup Kit,1,671.8,0.0,671.8,403.08,268.72,Cash on Delivery,Mobile App,2,4
+ORD-10673,2025-05-04,Asyut,Electronics,Smartwatch,1,3503.26,0.1,3152.93,3082.87,70.06,Mobile Wallet,Facebook,6,4
+ORD-11243,2025-05-05,Alexandria,Home,Coffee Maker,2,2430.56,0.0,4861.12,3791.67,1069.45,Cash on Delivery,Mobile App,3,4
+ORD-10707,2025-05-05,Giza,Beauty,Skincare Set,1,1008.23,0.1,907.41,604.94,302.47,Cash on Delivery,Mobile App,2,4
+ORD-11163,2025-05-06,Cairo,Fashion,Jeans,1,877.96,0.2,702.37,570.67,131.7,InstaPay,Website,3,4
+ORD-11040,2025-05-06,Cairo,Electronics,Smartphone,3,8729.72,0.0,26189.16,23046.46,3142.7,Credit Card,Mobile App,3,5
+ORD-10143,2025-05-06,Cairo,Books,Novel,1,175.16,0.15,148.89,131.37,17.52,Cash on Delivery,Website,3,3
+ORD-10703,2025-05-06,Alexandria,Electronics,Headphones,1,1191.62,0.0,1191.62,1048.63,142.99,Mobile Wallet,Instagram,2,4
+ORD-11482,2025-05-07,Mansoura,Home,Desk Lamp,2,408.81,0.0,817.62,637.74,179.88,Cash on Delivery,Mobile App,4,5
+ORD-10306,2025-05-07,Tanta,Electronics,Smartphone,1,10102.41,0.2,8081.93,8890.12,-808.19,Mobile Wallet,Instagram,3,5
+ORD-11093,2025-05-07,Alexandria,Fashion,Jeans,3,982.27,0.0,2946.81,1915.43,1031.38,Cash on Delivery,Mobile App,2,4
+ORD-11202,2025-05-08,Tanta,Electronics,Smartphone,1,9711.87,0.0,9711.87,8546.45,1165.42,Cash on Delivery,Mobile App,4,4
+ORD-10641,2025-05-08,Tanta,Home,Blender,2,1446.76,0.0,2893.52,2256.95,636.57,Credit Card,Instagram,5,4
+ORD-11320,2025-05-08,Cairo,Books,Self-Help Book,2,240.95,0.0,481.9,361.42,120.48,InstaPay,Facebook,3,4
+ORD-10277,2025-05-08,Alexandria,Electronics,Smartwatch,2,3085.31,0.0,6170.62,5430.15,740.47,Cash on Delivery,Website,5,5
+ORD-11330,2025-05-08,Port Said,Electronics,Headphones,2,1126.88,0.0,2253.76,1983.31,270.45,InstaPay,Mobile App,5,4
+ORD-11044,2025-05-09,Alexandria,Beauty,Skincare Set,1,953.58,0.05,905.9,572.15,333.75,Mobile Wallet,Website,4,4
+ORD-10443,2025-05-09,Giza,Fashion,T-Shirt,3,345.3,0.2,828.72,673.34,155.38,InstaPay,Instagram,1,4
+ORD-10390,2025-05-10,Mansoura,Fashion,T-Shirt,2,378.16,0.1,680.69,491.61,189.08,Mobile Wallet,Mobile App,6,3
+ORD-10380,2025-05-10,Asyut,Beauty,Perfume,1,1375.52,0.0,1375.52,825.31,550.21,Cash on Delivery,Website,2,5
+ORD-10950,2025-05-10,Cairo,Books,Notebook Pack,4,114.79,0.0,459.16,344.37,114.79,Credit Card,Mobile App,3,5
+ORD-10794,2025-05-10,Tanta,Fashion,T-Shirt,1,331.73,0.15,281.97,215.62,66.35,Mobile Wallet,Instagram,6,5
+ORD-11088,2025-05-11,Asyut,Beauty,Makeup Kit,4,734.68,0.0,2938.72,1763.23,1175.49,InstaPay,Mobile App,7,3
+ORD-10600,2025-05-11,Alexandria,Electronics,Smartwatch,1,3271.15,0.0,3271.15,2878.61,392.54,Cash on Delivery,Website,4,3
+ORD-11195,2025-05-11,Cairo,Home,Blender,3,1440.98,0.05,4106.79,3371.89,734.9,Cash on Delivery,Mobile App,2,5
+ORD-11473,2025-05-11,Alexandria,Home,Coffee Maker,1,2349.7,0.0,2349.7,1832.77,516.93,Credit Card,Mobile App,2,4
+ORD-10121,2025-05-11,Cairo,Books,Textbook,1,418.6,0.1,376.74,313.95,62.79,InstaPay,Instagram,3,4
+ORD-11176,2025-05-12,Tanta,Beauty,Skincare Set,1,879.05,0.0,879.05,527.43,351.62,Credit Card,Instagram,5,3
+ORD-11004,2025-05-12,Giza,Books,Self-Help Book,1,236.53,0.15,201.05,177.4,23.65,Mobile Wallet,Mobile App,2,4
+ORD-11451,2025-05-12,Cairo,Fashion,Hoodie,1,1041.13,0.0,1041.13,676.73,364.4,InstaPay,Website,1,5
+ORD-10181,2025-05-12,Cairo,Books,Notebook Pack,4,108.45,0.0,433.8,325.35,108.45,Cash on Delivery,Website,1,5
+ORD-10174,2025-05-12,Mansoura,Books,Textbook,4,450.22,0.0,1800.88,1350.66,450.22,Cash on Delivery,Mobile App,5,4
+ORD-10994,2025-05-13,Asyut,Beauty,Hair Dryer,1,1352.0,0.2,1081.6,811.2,270.4,Cash on Delivery,Mobile App,3,4
+ORD-11289,2025-05-13,Cairo,Fashion,Hoodie,1,1005.41,0.2,804.33,653.52,150.81,Credit Card,Website,3,5
+ORD-11007,2025-05-13,Cairo,Fashion,Sneakers,1,1942.56,0.15,1651.18,1262.66,388.52,Credit Card,Mobile App,1,5
+ORD-10774,2025-05-13,Cairo,Beauty,Perfume,2,1360.12,0.0,2720.24,1632.14,1088.1,InstaPay,Website,3,5
+ORD-11006,2025-05-14,Cairo,Home,Coffee Maker,3,2611.75,0.05,7443.49,6111.49,1332.0,Credit Card,Facebook,3,5
+ORD-10611,2025-05-14,Mansoura,Fashion,Jeans,4,810.45,0.15,2755.53,2107.17,648.36,Cash on Delivery,Instagram,2,4
+ORD-11430,2025-05-14,Cairo,Home,Desk Lamp,1,465.52,0.0,465.52,363.11,102.41,InstaPay,Mobile App,3,5
+ORD-11480,2025-05-14,Giza,Fashion,Hoodie,3,1117.52,0.0,3352.56,2179.16,1173.4,Cash on Delivery,Facebook,2,4
+ORD-10934,2025-05-14,Mansoura,Home,Coffee Maker,2,2460.12,0.0,4920.24,3837.79,1082.45,Credit Card,Instagram,4,5
+ORD-11077,2025-05-14,Giza,Fashion,T-Shirt,4,361.33,0.0,1445.32,939.46,505.86,Credit Card,Facebook,1,5
+ORD-11405,2025-05-14,Port Said,Beauty,Perfume,2,1507.46,0.0,3014.92,1808.95,1205.97,Cash on Delivery,Website,5,3
+ORD-10926,2025-05-15,Cairo,Fashion,Hoodie,4,1183.43,0.2,3786.98,3076.92,710.06,InstaPay,Instagram,1,5
+ORD-10500,2025-05-15,Giza,Fashion,Sneakers,3,1907.56,0.0,5722.68,3719.74,2002.94,Credit Card,Facebook,3,5
+ORD-10027,2025-05-15,Giza,Electronics,Headphones,1,1242.17,0.0,1242.17,1093.11,149.06,Credit Card,Website,3,5
+ORD-10618,2025-05-16,Cairo,Electronics,Power Bank,1,618.73,0.05,587.79,544.48,43.31,Credit Card,Instagram,3,5
+ORD-11345,2025-05-17,Tanta,Fashion,Jeans,1,989.41,0.0,989.41,643.12,346.29,Credit Card,Mobile App,4,5
+ORD-11460,2025-05-17,Giza,Books,Self-Help Book,4,238.62,0.0,954.48,715.86,238.62,Mobile Wallet,Mobile App,2,4
+ORD-11486,2025-05-17,Cairo,Fashion,Sneakers,3,1831.79,0.15,4671.06,3571.99,1099.07,InstaPay,Facebook,3,4
+ORD-11188,2025-05-17,Giza,Books,Self-Help Book,1,201.91,0.15,171.62,151.43,20.19,Mobile Wallet,Instagram,3,5
+ORD-10462,2025-05-17,Cairo,Electronics,Power Bank,1,646.79,0.15,549.77,569.18,-19.41,Cash on Delivery,Mobile App,2,3
+ORD-10932,2025-05-18,Alexandria,Books,Textbook,3,468.1,0.0,1404.3,1053.23,351.07,InstaPay,Website,5,5
+ORD-10667,2025-05-18,Cairo,Fashion,Hoodie,2,1131.06,0.0,2262.12,1470.38,791.74,Cash on Delivery,Facebook,2,5
+ORD-10325,2025-05-18,Tanta,Electronics,Smartwatch,1,3257.8,0.0,3257.8,2866.86,390.94,Mobile Wallet,Instagram,2,5
+ORD-10560,2025-05-19,Giza,Electronics,Power Bank,2,659.95,0.2,1055.92,1161.51,-105.59,InstaPay,Website,1,3
+ORD-11276,2025-05-20,Port Said,Fashion,Jeans,3,827.96,0.0,2483.88,1614.52,869.36,InstaPay,Instagram,7,4
+ORD-10175,2025-05-20,Mansoura,Beauty,Makeup Kit,1,677.19,0.05,643.33,406.31,237.02,Mobile Wallet,Mobile App,7,4
+ORD-10617,2025-05-21,Cairo,Fashion,Sneakers,1,1914.98,0.1,1723.48,1244.74,478.74,Cash on Delivery,Website,1,5
+ORD-11190,2025-05-21,Cairo,Beauty,Perfume,4,1331.45,0.2,4260.64,3195.48,1065.16,InstaPay,Website,2,5
+ORD-10215,2025-05-21,Giza,Fashion,Jeans,1,916.2,0.15,778.77,595.53,183.24,InstaPay,Mobile App,3,4
+ORD-11225,2025-05-22,Cairo,Fashion,Jeans,3,844.28,0.0,2532.84,1646.35,886.49,Credit Card,Website,3,3
+ORD-10182,2025-05-22,Cairo,Home,Desk Lamp,4,450.61,0.0,1802.44,1405.9,396.54,Cash on Delivery,Instagram,1,5
+ORD-11192,2025-05-22,Cairo,Home,Bed Sheets,1,799.33,0.05,759.36,623.48,135.88,Cash on Delivery,Instagram,1,4
+ORD-11377,2025-05-23,Port Said,Fashion,T-Shirt,2,350.42,0.2,560.67,455.55,105.12,Cash on Delivery,Website,2,4
+ORD-11013,2025-05-23,Cairo,Home,Desk Lamp,2,468.81,0.0,937.62,731.34,206.28,Credit Card,Facebook,3,5
+ORD-11212,2025-05-23,Alexandria,Electronics,Power Bank,1,622.8,0.0,622.8,548.06,74.74,Cash on Delivery,Mobile App,2,4
+ORD-10748,2025-05-23,Cairo,Books,Notebook Pack,3,118.52,0.2,284.45,266.67,17.78,Credit Card,Facebook,3,4
+ORD-11221,2025-05-23,Mansoura,Fashion,Sneakers,1,1771.28,0.15,1505.59,1151.33,354.26,InstaPay,Website,5,4
+ORD-10808,2025-05-24,Cairo,Fashion,Sneakers,2,1889.71,0.2,3023.54,2456.62,566.92,Cash on Delivery,Mobile App,2,5
+ORD-11389,2025-05-24,Asyut,Fashion,Hoodie,1,1049.55,0.05,997.07,682.21,314.86,Credit Card,Mobile App,6,4
+ORD-11197,2025-05-24,Mansoura,Electronics,Smartphone,1,10439.37,0.05,9917.4,9186.65,730.75,Cash on Delivery,Facebook,7,3
+ORD-10195,2025-05-24,Asyut,Fashion,T-Shirt,1,315.64,0.0,315.64,205.17,110.47,Cash on Delivery,Instagram,3,4
+ORD-11254,2025-05-24,Cairo,Home,Bed Sheets,1,860.38,0.0,860.38,671.1,189.28,Cash on Delivery,Website,3,4
+ORD-11097,2025-05-24,Asyut,Home,Desk Lamp,4,468.97,0.05,1782.09,1463.19,318.9,Cash on Delivery,Mobile App,5,5
+ORD-11306,2025-05-24,Giza,Fashion,Sneakers,4,1673.31,0.0,6693.24,4350.61,2342.63,Mobile Wallet,Website,2,5
+ORD-10208,2025-05-25,Giza,Fashion,Sneakers,1,1769.21,0.05,1680.75,1149.99,530.76,Mobile Wallet,Facebook,1,4
+ORD-10814,2025-05-25,Asyut,Home,Blender,1,1400.84,0.0,1400.84,1092.66,308.18,Cash on Delivery,Website,6,4
+ORD-10781,2025-05-26,Alexandria,Home,Coffee Maker,1,2360.77,0.05,2242.73,1841.4,401.33,Cash on Delivery,Mobile App,3,4
+ORD-10631,2025-05-26,Cairo,Fashion,Hoodie,4,999.56,0.0,3998.24,2598.86,1399.38,Cash on Delivery,Website,1,4
+ORD-10948,2025-05-26,Tanta,Electronics,Smartwatch,2,3129.69,0.1,5633.44,5508.25,125.19,Cash on Delivery,Website,4,4
+ORD-10003,2025-05-26,Alexandria,Home,Bed Sheets,1,842.17,0.0,842.17,656.89,185.28,Cash on Delivery,Website,6,3
+ORD-10018,2025-05-26,Giza,Beauty,Makeup Kit,4,665.2,0.0,2660.8,1596.48,1064.32,Credit Card,Mobile App,3,5
+ORD-11398,2025-05-26,Tanta,Electronics,Smartwatch,4,3019.78,0.2,9663.3,10629.63,-966.33,Credit Card,Mobile App,7,4
+ORD-11253,2025-05-27,Giza,Home,Bed Sheets,4,808.84,0.0,3235.36,2523.58,711.78,Mobile Wallet,Website,3,5
+ORD-10886,2025-05-28,Giza,Beauty,Perfume,2,1507.81,0.0,3015.62,1809.37,1206.25,Mobile Wallet,Website,3,5
+ORD-11372,2025-06-01,Giza,Home,Bed Sheets,2,809.69,0.0,1619.38,1263.12,356.26,Cash on Delivery,Instagram,1,4
+ORD-11170,2025-06-01,Alexandria,Books,Novel,4,186.55,0.05,708.89,559.65,149.24,Credit Card,Mobile App,4,4
+ORD-10244,2025-06-01,Port Said,Electronics,Smartwatch,2,3094.05,0.05,5878.69,5445.53,433.16,Credit Card,Website,2,4
+ORD-10004,2025-06-02,Mansoura,Fashion,T-Shirt,3,318.09,0.05,906.56,620.28,286.28,Cash on Delivery,Website,5,4
+ORD-10899,2025-06-02,Cairo,Fashion,T-Shirt,1,384.33,0.05,365.11,249.81,115.3,Cash on Delivery,Facebook,1,3
+ORD-10272,2025-06-02,Cairo,Fashion,Jeans,3,867.29,0.0,2601.87,1691.22,910.65,Cash on Delivery,Mobile App,1,3
+ORD-10057,2025-06-02,Giza,Electronics,Power Bank,4,625.5,0.05,2376.9,2201.76,175.14,InstaPay,Instagram,2,5
+ORD-11457,2025-06-02,Cairo,Fashion,T-Shirt,4,359.88,0.05,1367.54,935.69,431.85,Cash on Delivery,Mobile App,2,5
+ORD-11496,2025-06-03,Giza,Electronics,Smartwatch,3,3330.66,0.0,9991.98,8792.94,1199.04,InstaPay,Mobile App,3,4
+ORD-10694,2025-06-03,Alexandria,Beauty,Skincare Set,2,995.87,0.0,1991.74,1195.04,796.7,Mobile Wallet,Website,4,4
+ORD-10136,2025-06-03,Cairo,Fashion,Jeans,3,983.91,0.0,2951.73,1918.62,1033.11,Cash on Delivery,Mobile App,1,4
+ORD-10768,2025-06-04,Tanta,Home,Coffee Maker,2,2768.1,0.0,5536.2,4318.24,1217.96,Credit Card,Mobile App,6,4
+ORD-10280,2025-06-04,Giza,Fashion,Hoodie,2,1014.58,0.0,2029.16,1318.95,710.21,Cash on Delivery,Mobile App,2,5
+ORD-10356,2025-06-04,Mansoura,Home,Bed Sheets,2,854.14,0.0,1708.28,1332.46,375.82,Cash on Delivery,Website,6,4
+ORD-10336,2025-06-05,Tanta,Fashion,Hoodie,1,1072.61,0.2,858.09,697.2,160.89,Mobile Wallet,Instagram,4,4
+ORD-11356,2025-06-05,Cairo,Beauty,Skincare Set,2,884.88,0.1,1592.78,1061.86,530.92,Mobile Wallet,Mobile App,1,4
+ORD-10604,2025-06-06,Alexandria,Fashion,Sneakers,3,1731.09,0.0,5193.27,3375.63,1817.64,Mobile Wallet,Facebook,5,3
+ORD-10153,2025-06-06,Cairo,Beauty,Hair Dryer,2,1192.94,0.2,1908.7,1431.53,477.17,Cash on Delivery,Facebook,2,5
+ORD-11454,2025-06-07,Alexandria,Home,Coffee Maker,1,2401.4,0.0,2401.4,1873.09,528.31,Cash on Delivery,Facebook,7,5
+ORD-11018,2025-06-07,Asyut,Home,Coffee Maker,2,2631.39,0.0,5262.78,4104.97,1157.81,Credit Card,Mobile App,3,5
+ORD-11079,2025-06-07,Port Said,Fashion,Jeans,2,976.34,0.2,1562.14,1269.24,292.9,Credit Card,Website,3,3
+ORD-10267,2025-06-07,Port Said,Home,Coffee Maker,1,2855.91,0.0,2855.91,2227.61,628.3,Credit Card,Website,6,4
+ORD-10103,2025-06-07,Cairo,Fashion,Hoodie,1,1079.09,0.0,1079.09,701.41,377.68,Cash on Delivery,Facebook,3,5
+ORD-10547,2025-06-07,Giza,Home,Coffee Maker,2,2655.77,0.2,4249.23,4143.0,106.23,Mobile Wallet,Instagram,2,5
+ORD-10097,2025-06-07,Cairo,Books,Self-Help Book,3,216.07,0.1,583.39,486.16,97.23,Credit Card,Facebook,3,3
+ORD-11314,2025-06-08,Asyut,Electronics,Smartphone,4,8681.73,0.0,34726.92,30559.69,4167.23,Cash on Delivery,Website,5,4
+ORD-11413,2025-06-08,Tanta,Home,Desk Lamp,1,479.13,0.0,479.13,373.72,105.41,Cash on Delivery,Instagram,6,4
+ORD-10594,2025-06-09,Mansoura,Electronics,Power Bank,1,660.01,0.1,594.01,580.81,13.2,Cash on Delivery,Instagram,3,5
+ORD-10842,2025-06-10,Giza,Home,Desk Lamp,1,479.13,0.0,479.13,373.72,105.41,Mobile Wallet,Instagram,3,4
+ORD-10367,2025-06-10,Cairo,Electronics,Smartwatch,2,3254.46,0.15,5532.58,5727.85,-195.27,Credit Card,Website,3,4
+ORD-11124,2025-06-10,Mansoura,Electronics,Headphones,4,1101.32,0.2,3524.22,3876.65,-352.43,InstaPay,Website,6,3
+ORD-10327,2025-06-10,Alexandria,Books,Novel,2,187.29,0.0,374.58,280.94,93.64,Mobile Wallet,Instagram,7,4
+ORD-11222,2025-06-10,Tanta,Beauty,Skincare Set,3,954.98,0.0,2864.94,1718.96,1145.98,InstaPay,Mobile App,4,5
+ORD-11084,2025-06-11,Cairo,Electronics,Headphones,1,1280.51,0.15,1088.43,1126.85,-38.42,Mobile Wallet,Website,2,4
+ORD-10562,2025-06-11,Tanta,Fashion,Jeans,4,849.29,0.05,3227.3,2208.15,1019.15,InstaPay,Mobile App,7,5
+ORD-11154,2025-06-11,Cairo,Beauty,Skincare Set,1,861.18,0.0,861.18,516.71,344.47,Cash on Delivery,Mobile App,3,5
+ORD-10490,2025-06-11,Cairo,Electronics,Headphones,3,1304.72,0.1,3522.74,3444.46,78.28,InstaPay,Mobile App,1,5
+ORD-11229,2025-06-12,Cairo,Home,Bed Sheets,3,760.43,0.0,2281.29,1779.41,501.88,Credit Card,Facebook,1,5
+ORD-11308,2025-06-12,Cairo,Electronics,Headphones,2,1307.16,0.15,2222.17,2300.6,-78.43,Cash on Delivery,Website,3,4
+ORD-10722,2025-06-12,Asyut,Beauty,Hair Dryer,1,1333.93,0.0,1333.93,800.36,533.57,Cash on Delivery,Instagram,5,5
+ORD-10652,2025-06-12,Cairo,Beauty,Skincare Set,1,951.25,0.15,808.56,570.75,237.81,Cash on Delivery,Instagram,3,5
+ORD-10455,2025-06-12,Cairo,Electronics,Smartphone,1,8983.8,0.15,7636.23,7905.74,-269.51,Cash on Delivery,Instagram,2,5
+ORD-11159,2025-06-13,Cairo,Electronics,Smartphone,1,9901.9,0.0,9901.9,8713.67,1188.23,Mobile Wallet,Mobile App,1,4
+ORD-11226,2025-06-13,Tanta,Electronics,Power Bank,4,683.86,0.05,2598.67,2407.19,191.48,Cash on Delivery,Website,4,4
+ORD-11157,2025-06-13,Tanta,Fashion,Jeans,1,989.43,0.0,989.43,643.13,346.3,Cash on Delivery,Mobile App,2,5
+ORD-11052,2025-06-13,Mansoura,Home,Desk Lamp,2,423.84,0.2,678.14,661.19,16.95,Cash on Delivery,Website,7,4
+ORD-10846,2025-06-14,Mansoura,Fashion,Jeans,3,988.29,0.05,2816.63,1927.17,889.46,Cash on Delivery,Mobile App,4,4
+ORD-10990,2025-06-14,Alexandria,Fashion,Jeans,2,826.62,0.0,1653.24,1074.61,578.63,Mobile Wallet,Instagram,2,4
+ORD-10090,2025-06-15,Mansoura,Beauty,Makeup Kit,3,755.24,0.1,2039.15,1359.43,679.72,InstaPay,Instagram,5,3
+ORD-10349,2025-06-15,Cairo,Home,Desk Lamp,2,420.87,0.05,799.65,656.56,143.09,Cash on Delivery,Website,1,4
+ORD-10973,2025-06-15,Alexandria,Home,Bed Sheets,1,720.91,0.15,612.77,562.31,50.46,Credit Card,Mobile App,3,4
+ORD-10264,2025-06-16,Cairo,Electronics,Smartphone,1,10269.05,0.0,10269.05,9036.76,1232.29,Mobile Wallet,Mobile App,3,4
+ORD-11027,2025-06-16,Port Said,Beauty,Skincare Set,2,855.73,0.05,1625.89,1026.88,599.01,Cash on Delivery,Facebook,7,3
+ORD-10763,2025-06-17,Mansoura,Fashion,T-Shirt,4,352.71,0.05,1340.3,917.05,423.25,Credit Card,Instagram,4,4
+ORD-10229,2025-06-17,Alexandria,Electronics,Smartwatch,3,2995.28,0.0,8985.84,7907.54,1078.3,Cash on Delivery,Facebook,4,4
+ORD-10536,2025-06-17,Cairo,Home,Blender,4,1604.79,0.05,6098.2,5006.94,1091.26,Cash on Delivery,Mobile App,2,5
+ORD-10587,2025-06-17,Cairo,Books,Self-Help Book,1,208.52,0.15,177.24,156.39,20.85,Mobile Wallet,Facebook,3,4
+ORD-10524,2025-06-17,Cairo,Electronics,Smartwatch,3,3176.77,0.15,8100.76,8386.67,-285.91,Mobile Wallet,Instagram,1,5
+ORD-10216,2025-06-17,Alexandria,Beauty,Perfume,4,1449.65,0.15,4928.81,3479.16,1449.65,Credit Card,Instagram,5,4
+ORD-11078,2025-06-17,Alexandria,Beauty,Makeup Kit,1,666.53,0.2,533.22,399.92,133.3,Credit Card,Facebook,2,4
+ORD-10049,2025-06-18,Alexandria,Beauty,Hair Dryer,3,1405.26,0.0,4215.78,2529.47,1686.31,Credit Card,Facebook,4,4
+ORD-11177,2025-06-18,Cairo,Home,Coffee Maker,2,2355.48,0.1,4239.86,3674.55,565.31,Credit Card,Mobile App,1,3
+ORD-11492,2025-06-18,Alexandria,Home,Coffee Maker,2,2847.39,0.1,5125.3,4441.93,683.37,Cash on Delivery,Website,4,4
+ORD-10331,2025-06-19,Giza,Electronics,Headphones,3,1104.74,0.0,3314.22,2916.51,397.71,Mobile Wallet,Facebook,2,5
+ORD-10107,2025-06-19,Port Said,Home,Coffee Maker,2,2577.42,0.0,5154.84,4020.78,1134.06,Cash on Delivery,Mobile App,2,4
+ORD-10580,2025-06-19,Cairo,Beauty,Makeup Kit,2,721.08,0.15,1225.84,865.3,360.54,Cash on Delivery,Mobile App,3,4
+ORD-10250,2025-06-20,Cairo,Beauty,Skincare Set,4,897.84,0.1,3232.22,2154.82,1077.4,Cash on Delivery,Website,2,5
+ORD-10200,2025-06-20,Mansoura,Home,Desk Lamp,3,432.89,0.1,1168.8,1012.96,155.84,Cash on Delivery,Website,3,5
+ORD-10288,2025-06-20,Asyut,Home,Blender,1,1622.96,0.15,1379.52,1265.91,113.61,Cash on Delivery,Website,5,4
+ORD-11373,2025-06-20,Giza,Beauty,Hair Dryer,3,1345.71,0.05,3835.27,2422.28,1412.99,Mobile Wallet,Facebook,2,4
+ORD-11233,2025-06-20,Cairo,Beauty,Perfume,1,1506.31,0.15,1280.36,903.79,376.57,Credit Card,Mobile App,2,4
+ORD-10610,2025-06-21,Port Said,Electronics,Smartwatch,3,3126.11,0.0,9378.33,8252.93,1125.4,InstaPay,Instagram,7,3
+ORD-10013,2025-06-21,Giza,Electronics,Power Bank,1,664.38,0.0,664.38,584.65,79.73,Mobile Wallet,Instagram,3,3
+ORD-11010,2025-06-22,Alexandria,Beauty,Perfume,1,1438.01,0.2,1150.41,862.81,287.6,InstaPay,Instagram,3,4
+ORD-10322,2025-06-22,Asyut,Fashion,Hoodie,1,990.66,0.0,990.66,643.93,346.73,Credit Card,Facebook,2,4
+ORD-11110,2025-06-22,Giza,Fashion,Jeans,3,873.87,0.1,2359.45,1704.05,655.4,Cash on Delivery,Facebook,3,4
+ORD-10362,2025-06-22,Cairo,Books,Notebook Pack,2,110.92,0.1,199.66,166.38,33.28,Mobile Wallet,Website,1,5
+ORD-11012,2025-06-23,Giza,Beauty,Makeup Kit,2,646.93,0.0,1293.86,776.32,517.54,Cash on Delivery,Mobile App,3,5
+ORD-11100,2025-06-23,Tanta,Beauty,Makeup Kit,4,743.58,0.15,2528.17,1784.59,743.58,Mobile Wallet,Facebook,5,4
+ORD-11178,2025-06-23,Alexandria,Beauty,Perfume,1,1530.15,0.15,1300.63,918.09,382.54,Mobile Wallet,Instagram,2,4
+ORD-10376,2025-06-23,Giza,Beauty,Skincare Set,2,985.47,0.0,1970.94,1182.56,788.38,Credit Card,Website,2,5
+ORD-10468,2025-06-23,Giza,Books,Notebook Pack,1,119.82,0.15,101.85,89.86,11.99,Credit Card,Facebook,2,5
+ORD-10944,2025-06-24,Mansoura,Electronics,Smartphone,1,9513.88,0.0,9513.88,8372.21,1141.67,Credit Card,Website,7,4
+ORD-10684,2025-06-24,Alexandria,Books,Notebook Pack,1,124.33,0.15,105.68,93.25,12.43,Mobile Wallet,Instagram,4,4
+ORD-10226,2025-06-24,Alexandria,Fashion,Sneakers,2,1739.54,0.15,2957.22,2261.4,695.82,Cash on Delivery,Facebook,4,5
+ORD-10077,2025-06-24,Giza,Home,Bed Sheets,1,724.29,0.0,724.29,564.95,159.34,Cash on Delivery,Mobile App,1,5
+ORD-11096,2025-06-25,Cairo,Electronics,Smartwatch,4,3160.48,0.1,11377.73,11124.89,252.84,Credit Card,Instagram,1,4
+ORD-11039,2025-06-25,Tanta,Beauty,Perfume,1,1315.04,0.05,1249.29,789.02,460.27,Cash on Delivery,Facebook,7,3
+ORD-10231,2025-06-25,Giza,Books,Novel,1,166.89,0.0,166.89,125.17,41.72,Cash on Delivery,Facebook,3,3
+ORD-10032,2025-06-25,Cairo,Home,Bed Sheets,1,814.46,0.0,814.46,635.28,179.18,Cash on Delivery,Instagram,2,4
+ORD-10621,2025-06-25,Cairo,Fashion,T-Shirt,2,376.02,0.15,639.23,488.83,150.4,Credit Card,Mobile App,3,5
+ORD-11123,2025-06-25,Tanta,Home,Bed Sheets,3,857.53,0.1,2315.33,2006.62,308.71,Mobile Wallet,Instagram,4,5
+ORD-11121,2025-06-26,Cairo,Fashion,Hoodie,3,1089.83,0.05,3106.02,2125.17,980.85,Cash on Delivery,Instagram,2,4
+ORD-10732,2025-06-26,Port Said,Electronics,Smartphone,4,9180.45,0.15,31213.53,32315.18,-1101.65,Credit Card,Mobile App,7,3
+ORD-10525,2025-06-26,Cairo,Home,Coffee Maker,1,2529.84,0.05,2403.35,1973.28,430.07,Credit Card,Mobile App,2,3
+ORD-10131,2025-06-26,Cairo,Fashion,T-Shirt,1,326.94,0.15,277.9,212.51,65.39,Credit Card,Website,3,5
+ORD-10169,2025-06-26,Tanta,Home,Desk Lamp,1,442.21,0.15,375.88,344.92,30.96,Cash on Delivery,Mobile App,6,4
+ORD-10583,2025-06-26,Cairo,Electronics,Headphones,2,1174.56,0.1,2114.21,2067.23,46.98,Mobile Wallet,Website,2,4
+ORD-10139,2025-06-27,Cairo,Electronics,Smartphone,2,9234.13,0.1,16621.43,16252.07,369.36,Cash on Delivery,Facebook,2,4
+ORD-11472,2025-06-27,Mansoura,Fashion,T-Shirt,1,343.75,0.2,275.0,223.44,51.56,InstaPay,Mobile App,6,3
+ORD-11230,2025-06-27,Cairo,Home,Blender,1,1487.76,0.05,1413.37,1160.45,252.92,Credit Card,Mobile App,1,5
+ORD-10042,2025-06-27,Giza,Electronics,Smartwatch,2,2921.07,0.15,4965.82,5141.08,-175.26,Credit Card,Mobile App,3,5
+ORD-10924,2025-06-28,Mansoura,Home,Blender,3,1466.32,0.1,3959.06,3431.19,527.87,Cash on Delivery,Website,2,4
+ORD-10405,2025-06-28,Mansoura,Home,Desk Lamp,1,415.62,0.0,415.62,324.18,91.44,Cash on Delivery,Website,4,3
+ORD-10836,2025-06-28,Cairo,Beauty,Skincare Set,1,958.37,0.15,814.61,575.02,239.59,Mobile Wallet,Facebook,3,5
+ORD-11468,2025-06-28,Cairo,Home,Coffee Maker,2,2585.36,0.0,5170.72,4033.16,1137.56,Credit Card,Website,1,5
+ORD-10142,2025-06-28,Cairo,Electronics,Smartphone,1,9682.07,0.15,8229.76,8520.22,-290.46,Mobile Wallet,Mobile App,1,5
+ORD-10622,2025-06-28,Giza,Electronics,Smartwatch,2,3512.77,0.0,7025.54,6182.48,843.06,InstaPay,Facebook,1,5
+ORD-10923,2025-06-28,Alexandria,Electronics,Smartwatch,2,3192.67,0.1,5746.81,5619.1,127.71,InstaPay,Instagram,2,5
+ORD-11337,2025-06-28,Alexandria,Fashion,Jeans,2,979.49,0.1,1763.08,1273.34,489.74,Credit Card,Mobile App,6,4
+ORD-10078,2025-07-01,Alexandria,Electronics,Power Bank,1,632.94,0.1,569.65,556.99,12.66,Credit Card,Facebook,7,4
+ORD-10315,2025-07-01,Alexandria,Books,Notebook Pack,1,113.22,0.0,113.22,84.91,28.31,Cash on Delivery,Mobile App,6,2
+ORD-10199,2025-07-02,Cairo,Fashion,Jeans,1,920.28,0.0,920.28,598.18,322.1,Mobile Wallet,Instagram,3,3
+ORD-10045,2025-07-02,Giza,Fashion,Sneakers,1,1770.6,0.1,1593.54,1150.89,442.65,Cash on Delivery,Mobile App,3,5
+ORD-11461,2025-07-02,Alexandria,Books,Notebook Pack,1,112.67,0.0,112.67,84.5,28.17,Credit Card,Instagram,7,4
+ORD-10056,2025-07-03,Alexandria,Books,Novel,1,180.17,0.0,180.17,135.13,45.04,Mobile Wallet,Website,5,5
+ORD-10879,2025-07-03,Cairo,Books,Notebook Pack,2,127.99,0.1,230.38,191.98,38.4,InstaPay,Website,1,4
+ORD-10677,2025-07-03,Mansoura,Beauty,Skincare Set,1,1013.44,0.0,1013.44,608.06,405.38,Cash on Delivery,Website,6,4
+ORD-10816,2025-07-03,Alexandria,Fashion,Hoodie,1,1096.76,0.0,1096.76,712.89,383.87,Cash on Delivery,Mobile App,2,5
+ORD-10433,2025-07-03,Cairo,Books,Textbook,1,461.82,0.0,461.82,346.37,115.45,Credit Card,Website,1,5
+ORD-10695,2025-07-04,Mansoura,Home,Bed Sheets,4,736.25,0.0,2945.0,2297.1,647.9,InstaPay,Website,4,4
+ORD-11016,2025-07-04,Tanta,Beauty,Makeup Kit,4,687.09,0.0,2748.36,1649.02,1099.34,Cash on Delivery,Mobile App,2,4
+ORD-11485,2025-07-04,Giza,Books,Textbook,1,445.81,0.15,378.94,334.36,44.58,Cash on Delivery,Website,2,4
+ORD-11385,2025-07-04,Cairo,Fashion,Sneakers,2,1816.86,0.0,3633.72,2361.92,1271.8,Cash on Delivery,Mobile App,3,2
+ORD-10708,2025-07-04,Giza,Beauty,Makeup Kit,2,665.91,0.0,1331.82,799.09,532.73,Credit Card,Website,1,4
+ORD-10224,2025-07-04,Giza,Books,Notebook Pack,4,129.66,0.05,492.71,388.98,103.73,Cash on Delivery,Instagram,3,5
+ORD-11105,2025-07-04,Port Said,Beauty,Hair Dryer,4,1299.55,0.0,5198.2,3118.92,2079.28,Credit Card,Facebook,3,4
+ORD-11009,2025-07-05,Tanta,Beauty,Perfume,2,1518.23,0.15,2580.99,1821.88,759.11,Mobile Wallet,Website,2,5
+ORD-10693,2025-07-06,Cairo,Electronics,Headphones,2,1196.57,0.0,2393.14,2105.96,287.18,Cash on Delivery,Mobile App,3,5
+ORD-11339,2025-07-07,Mansoura,Home,Blender,1,1584.01,0.2,1267.21,1235.53,31.68,Cash on Delivery,Instagram,3,4
+ORD-11262,2025-07-07,Giza,Fashion,Sneakers,2,1895.01,0.15,3221.52,2463.51,758.01,InstaPay,Mobile App,3,4
+ORD-11113,2025-07-07,Cairo,Electronics,Headphones,1,1247.37,0.0,1247.37,1097.69,149.68,Cash on Delivery,Website,3,4
+ORD-10481,2025-07-08,Port Said,Fashion,T-Shirt,2,355.59,0.15,604.5,462.27,142.23,Credit Card,Mobile App,4,4
+ORD-10074,2025-07-08,Giza,Fashion,T-Shirt,1,323.93,0.15,275.34,210.55,64.79,Mobile Wallet,Mobile App,1,3
+ORD-10029,2025-07-08,Giza,Beauty,Hair Dryer,1,1247.64,0.15,1060.49,748.58,311.91,Cash on Delivery,Mobile App,1,4
+ORD-11363,2025-07-09,Mansoura,Fashion,Jeans,1,832.22,0.0,832.22,540.94,291.28,Credit Card,Website,4,4
+ORD-11099,2025-07-09,Mansoura,Books,Novel,1,194.27,0.05,184.56,145.7,38.86,Credit Card,Mobile App,7,5
+ORD-10266,2025-07-09,Mansoura,Home,Coffee Maker,1,2542.59,0.0,2542.59,1983.22,559.37,InstaPay,Facebook,6,3
+ORD-11186,2025-07-09,Mansoura,Fashion,Jeans,1,837.34,0.15,711.74,544.27,167.47,Credit Card,Website,2,4
+ORD-10712,2025-07-09,Port Said,Fashion,Jeans,3,983.97,0.05,2804.31,1918.74,885.57,Cash on Delivery,Website,3,5
+ORD-10494,2025-07-10,Giza,Electronics,Headphones,1,1240.69,0.0,1240.69,1091.81,148.88,InstaPay,Facebook,2,3
+ORD-10630,2025-07-10,Port Said,Electronics,Headphones,1,1266.91,0.0,1266.91,1114.88,152.03,Cash on Delivery,Website,5,5
+ORD-11131,2025-07-10,Alexandria,Books,Self-Help Book,2,227.68,0.0,455.36,341.52,113.84,Cash on Delivery,Mobile App,3,4
+ORD-11348,2025-07-10,Cairo,Beauty,Skincare Set,4,1002.1,0.0,4008.4,2405.04,1603.36,Cash on Delivery,Website,1,4
+ORD-11155,2025-07-10,Giza,Books,Novel,3,172.23,0.0,516.69,387.52,129.17,Cash on Delivery,Mobile App,3,4
+ORD-10083,2025-07-11,Asyut,Beauty,Hair Dryer,1,1409.16,0.05,1338.7,845.5,493.2,Cash on Delivery,Mobile App,5,4
+ORD-10937,2025-07-11,Port Said,Home,Desk Lamp,1,432.41,0.05,410.79,337.28,73.51,Cash on Delivery,Mobile App,6,5
+ORD-10404,2025-07-11,Cairo,Electronics,Smartwatch,4,3324.04,0.05,12631.35,11700.62,930.73,Cash on Delivery,Mobile App,2,5
+ORD-10410,2025-07-11,Alexandria,Home,Bed Sheets,1,756.69,0.1,681.02,590.22,90.8,Credit Card,Facebook,2,4
+ORD-10968,2025-07-11,Giza,Fashion,Sneakers,3,1930.43,0.15,4922.6,3764.34,1158.26,Credit Card,Mobile App,1,5
+ORD-10415,2025-07-11,Cairo,Books,Notebook Pack,4,110.6,0.1,398.16,331.8,66.36,Credit Card,Website,3,4
+ORD-10713,2025-07-11,Alexandria,Beauty,Skincare Set,1,1016.22,0.05,965.41,609.73,355.68,Cash on Delivery,Mobile App,4,4
+ORD-11488,2025-07-12,Alexandria,Electronics,Smartwatch,2,3143.62,0.1,5658.52,5532.77,125.75,InstaPay,Mobile App,3,5
+ORD-11278,2025-07-12,Giza,Books,Novel,2,178.87,0.15,304.08,268.31,35.77,Cash on Delivery,Mobile App,2,4
+ORD-10765,2025-07-12,Cairo,Electronics,Power Bank,1,689.03,0.1,620.13,606.35,13.78,Cash on Delivery,Instagram,2,5
+ORD-11408,2025-07-12,Giza,Fashion,Hoodie,2,1109.21,0.15,1885.66,1441.97,443.69,Credit Card,Mobile App,2,3
+ORD-11469,2025-07-12,Giza,Home,Blender,2,1439.76,0.15,2447.59,2246.03,201.56,Cash on Delivery,Mobile App,3,5
+ORD-10079,2025-07-12,Cairo,Fashion,Sneakers,3,1684.77,0.2,4043.45,3285.3,758.15,Credit Card,Instagram,2,4
+ORD-11220,2025-07-13,Cairo,Electronics,Headphones,1,1184.83,0.1,1066.35,1042.65,23.7,Credit Card,Facebook,1,4
+ORD-10596,2025-07-13,Alexandria,Electronics,Smartphone,1,9865.09,0.0,9865.09,8681.28,1183.81,Cash on Delivery,Facebook,7,4
+ORD-10061,2025-07-15,Cairo,Electronics,Power Bank,1,603.75,0.0,603.75,531.3,72.45,Cash on Delivery,Mobile App,1,5
+ORD-10261,2025-07-15,Giza,Electronics,Headphones,2,1142.36,0.1,2056.25,2010.55,45.7,InstaPay,Website,3,4
+ORD-11292,2025-07-15,Asyut,Fashion,Jeans,2,908.1,0.0,1816.2,1180.53,635.67,Cash on Delivery,Website,7,3
+ORD-10383,2025-07-15,Port Said,Beauty,Perfume,2,1415.41,0.0,2830.82,1698.49,1132.33,Cash on Delivery,Website,3,3
+ORD-11137,2025-07-16,Cairo,Books,Textbook,1,478.08,0.2,382.46,358.56,23.9,Cash on Delivery,Mobile App,1,3
+ORD-10426,2025-07-16,Alexandria,Fashion,Jeans,1,876.94,0.1,789.25,570.01,219.24,Cash on Delivery,Mobile App,7,3
+ORD-11380,2025-07-16,Giza,Electronics,Smartwatch,1,2895.07,0.15,2460.81,2547.66,-86.85,Cash on Delivery,Facebook,2,4
+ORD-11313,2025-07-16,Giza,Books,Self-Help Book,2,209.22,0.1,376.6,313.83,62.77,Credit Card,Website,1,5
+ORD-10064,2025-07-17,Alexandria,Electronics,Headphones,2,1121.58,0.0,2243.16,1973.98,269.18,Cash on Delivery,Mobile App,7,3
+ORD-10106,2025-07-18,Giza,Fashion,Hoodie,1,1168.77,0.1,1051.89,759.7,292.19,Mobile Wallet,Instagram,3,3
+ORD-10511,2025-07-19,Port Said,Beauty,Hair Dryer,1,1222.26,0.15,1038.92,733.36,305.56,Credit Card,Facebook,5,4
+ORD-11497,2025-07-19,Cairo,Electronics,Power Bank,1,602.82,0.1,542.54,530.48,12.06,InstaPay,Instagram,3,4
+ORD-11489,2025-07-19,Tanta,Beauty,Skincare Set,1,974.97,0.0,974.97,584.98,389.99,Cash on Delivery,Instagram,2,3
+ORD-10492,2025-07-19,Asyut,Fashion,T-Shirt,1,383.22,0.0,383.22,249.09,134.13,Credit Card,Mobile App,4,4
+ORD-11393,2025-07-19,Giza,Home,Desk Lamp,3,488.41,0.2,1172.18,1142.88,29.3,Credit Card,Instagram,3,5
+ORD-10252,2025-07-20,Cairo,Electronics,Power Bank,4,662.14,0.0,2648.56,2330.73,317.83,Mobile Wallet,Mobile App,2,4
+ORD-10718,2025-07-21,Cairo,Fashion,T-Shirt,3,366.01,0.2,878.42,713.72,164.7,Mobile Wallet,Instagram,3,5
+ORD-10829,2025-07-21,Mansoura,Home,Bed Sheets,4,805.61,0.2,2577.95,2513.5,64.45,Cash on Delivery,Mobile App,7,4
+ORD-10314,2025-07-21,Giza,Electronics,Smartphone,1,9852.18,0.05,9359.57,8669.92,689.65,Mobile Wallet,Website,3,5
+ORD-10809,2025-07-22,Cairo,Beauty,Perfume,4,1324.58,0.05,5033.4,3178.99,1854.41,Credit Card,Mobile App,3,4
+ORD-10300,2025-07-22,Giza,Electronics,Headphones,1,1189.56,0.0,1189.56,1046.81,142.75,Credit Card,Instagram,3,4
+ORD-10827,2025-07-22,Cairo,Electronics,Smartphone,1,8695.19,0.05,8260.43,7651.77,608.66,Cash on Delivery,Mobile App,3,3
+ORD-11464,2025-07-22,Cairo,Home,Blender,2,1583.01,0.15,2691.12,2469.5,221.62,Credit Card,Facebook,3,5
+ORD-10602,2025-07-22,Giza,Fashion,Jeans,2,821.92,0.2,1315.07,1068.5,246.57,Mobile Wallet,Mobile App,2,5
+ORD-11139,2025-07-23,Cairo,Beauty,Makeup Kit,2,680.28,0.0,1360.56,816.34,544.22,Credit Card,Instagram,2,5
+ORD-11258,2025-07-23,Giza,Electronics,Power Bank,3,678.63,0.0,2035.89,1791.58,244.31,Cash on Delivery,Mobile App,2,4
+ORD-10609,2025-07-23,Cairo,Home,Desk Lamp,3,408.98,0.05,1165.59,957.01,208.58,Mobile Wallet,Website,3,4
+ORD-10012,2025-07-24,Tanta,Home,Coffee Maker,1,2667.21,0.1,2400.49,2080.42,320.07,Cash on Delivery,Mobile App,2,4
+ORD-10395,2025-07-25,Giza,Fashion,T-Shirt,1,368.41,0.0,368.41,239.47,128.94,Cash on Delivery,Facebook,3,4
+ORD-10751,2025-07-25,Cairo,Fashion,Hoodie,1,1016.13,0.0,1016.13,660.48,355.65,InstaPay,Instagram,1,4
+ORD-11435,2025-07-25,Alexandria,Beauty,Hair Dryer,2,1262.11,0.15,2145.59,1514.53,631.06,InstaPay,Website,2,4
+ORD-10642,2025-07-25,Tanta,Fashion,Hoodie,4,1081.73,0.05,4110.57,2812.5,1298.07,Credit Card,Website,6,4
+ORD-10108,2025-07-25,Giza,Beauty,Makeup Kit,3,684.77,0.1,1848.88,1232.59,616.29,Mobile Wallet,Instagram,3,4
+ORD-10197,2025-07-25,Alexandria,Beauty,Skincare Set,1,1041.79,0.0,1041.79,625.07,416.72,Cash on Delivery,Mobile App,5,4
+ORD-10907,2025-07-26,Cairo,Books,Textbook,2,430.96,0.1,775.73,646.44,129.29,Credit Card,Website,1,5
+ORD-10050,2025-07-26,Tanta,Home,Blender,4,1501.8,0.0,6007.2,4685.62,1321.58,Credit Card,Instagram,5,4
+ORD-10293,2025-07-26,Asyut,Beauty,Skincare Set,1,932.69,0.2,746.15,559.61,186.54,Cash on Delivery,Mobile App,3,5
+ORD-10542,2025-07-26,Tanta,Home,Coffee Maker,3,2756.27,0.2,6615.05,6449.67,165.38,Credit Card,Instagram,7,5
+ORD-10269,2025-07-26,Cairo,Electronics,Smartphone,4,9439.97,0.1,33983.89,33228.69,755.2,Credit Card,Facebook,2,4
+ORD-10838,2025-07-27,Mansoura,Fashion,Jeans,2,860.56,0.15,1462.95,1118.73,344.22,Cash on Delivery,Instagram,4,5
+ORD-10408,2025-07-27,Giza,Electronics,Smartwatch,3,3157.59,0.0,9472.77,8336.04,1136.73,Mobile Wallet,Mobile App,3,5
+ORD-11269,2025-07-27,Alexandria,Books,Textbook,1,443.53,0.0,443.53,332.65,110.88,Cash on Delivery,Instagram,2,4
+ORD-10100,2025-07-27,Alexandria,Electronics,Smartphone,3,8771.27,0.0,26313.81,23156.15,3157.66,Cash on Delivery,Facebook,5,5
+ORD-10975,2025-07-27,Cairo,Electronics,Headphones,3,1175.24,0.1,3173.15,3102.63,70.52,Cash on Delivery,Mobile App,3,5
+ORD-11444,2025-07-27,Cairo,Beauty,Perfume,1,1536.38,0.1,1382.74,921.83,460.91,Credit Card,Instagram,1,4
+ORD-11357,2025-07-27,Alexandria,Home,Coffee Maker,4,2421.57,0.0,9686.28,7555.3,2130.98,Mobile Wallet,Mobile App,5,4
+ORD-10632,2025-07-27,Mansoura,Electronics,Power Bank,1,633.15,0.15,538.18,557.17,-18.99,Credit Card,Website,3,5
+ORD-10485,2025-07-27,Mansoura,Books,Novel,1,177.3,0.1,159.57,132.98,26.59,Credit Card,Instagram,6,4
+ORD-11409,2025-07-28,Cairo,Books,Novel,1,193.9,0.05,184.2,145.43,38.77,Credit Card,Instagram,1,5
+ORD-10892,2025-07-28,Alexandria,Home,Blender,1,1519.41,0.1,1367.47,1185.14,182.33,Credit Card,Instagram,4,5
+ORD-11369,2025-07-28,Asyut,Fashion,Jeans,2,867.97,0.15,1475.55,1128.36,347.19,Cash on Delivery,Instagram,2,3
+ORD-10579,2025-08-01,Cairo,Beauty,Makeup Kit,1,715.1,0.15,607.84,429.06,178.78,Credit Card,Website,3,4
+ORD-10811,2025-08-01,Alexandria,Electronics,Smartphone,1,9733.72,0.05,9247.03,8565.67,681.36,Cash on Delivery,Mobile App,3,5
+ORD-10730,2025-08-01,Cairo,Fashion,Hoodie,2,1207.17,0.2,1931.47,1569.32,362.15,Mobile Wallet,Website,1,4
+ORD-11216,2025-08-02,Alexandria,Electronics,Power Bank,4,706.83,0.15,2403.22,2488.04,-84.82,Credit Card,Website,7,5
+ORD-10526,2025-08-02,Cairo,Home,Blender,4,1505.76,0.0,6023.04,4697.97,1325.07,Credit Card,Website,2,3
+ORD-10709,2025-08-02,Cairo,Home,Bed Sheets,1,812.72,0.0,812.72,633.92,178.8,Credit Card,Mobile App,1,5
+ORD-10857,2025-08-02,Tanta,Fashion,T-Shirt,1,317.02,0.0,317.02,206.06,110.96,Credit Card,Facebook,2,5
+ORD-10035,2025-08-02,Alexandria,Books,Notebook Pack,1,119.4,0.0,119.4,89.55,29.85,Cash on Delivery,Mobile App,7,4
+ORD-10549,2025-08-03,Cairo,Fashion,Sneakers,1,1726.18,0.1,1553.56,1122.02,431.54,Cash on Delivery,Mobile App,1,5
+ORD-10497,2025-08-03,Cairo,Beauty,Skincare Set,1,925.28,0.05,879.02,555.17,323.85,Credit Card,Mobile App,2,5
+ORD-10437,2025-08-03,Cairo,Beauty,Makeup Kit,4,654.43,0.2,2094.18,1570.63,523.55,Cash on Delivery,Instagram,3,5
+ORD-11445,2025-08-04,Cairo,Books,Textbook,1,473.35,0.2,378.68,355.01,23.67,Credit Card,Instagram,3,4
+ORD-10022,2025-08-04,Port Said,Fashion,Sneakers,2,1752.4,0.2,2803.84,2278.12,525.72,Cash on Delivery,Mobile App,5,4
+ORD-11199,2025-08-04,Cairo,Fashion,Jeans,1,976.8,0.05,927.96,634.92,293.04,Mobile Wallet,Mobile App,1,4
+ORD-11286,2025-08-04,Cairo,Fashion,T-Shirt,3,322.86,0.0,968.58,629.58,339.0,Mobile Wallet,Website,3,5
+ORD-10815,2025-08-04,Giza,Fashion,Sneakers,2,1761.5,0.15,2994.55,2289.95,704.6,Credit Card,Website,1,5
+ORD-11237,2025-08-05,Cairo,Home,Coffee Maker,1,2689.85,0.2,2151.88,2098.08,53.8,Mobile Wallet,Facebook,2,4
+ORD-10243,2025-08-05,Cairo,Electronics,Smartwatch,4,3503.68,0.05,13313.98,12332.95,981.03,Mobile Wallet,Mobile App,3,5
+ORD-10553,2025-08-05,Cairo,Beauty,Skincare Set,1,881.17,0.1,793.05,528.7,264.35,Credit Card,Website,1,5
+ORD-10423,2025-08-05,Giza,Electronics,Smartwatch,1,3260.84,0.0,3260.84,2869.54,391.3,Cash on Delivery,Website,3,4
+ORD-10203,2025-08-05,Cairo,Home,Bed Sheets,1,736.99,0.2,589.59,574.85,14.74,Cash on Delivery,Mobile App,3,4
+ORD-10675,2025-08-06,Giza,Fashion,Sneakers,3,1804.28,0.0,5412.84,3518.35,1894.49,Cash on Delivery,Mobile App,3,4
+ORD-11111,2025-08-06,Mansoura,Electronics,Smartphone,1,10353.97,0.0,10353.97,9111.49,1242.48,InstaPay,Instagram,7,4
+ORD-10771,2025-08-06,Cairo,Beauty,Skincare Set,3,992.76,0.1,2680.45,1786.97,893.48,Credit Card,Website,2,4
+ORD-11265,2025-08-06,Cairo,Fashion,Hoodie,2,1098.18,0.2,1757.09,1427.63,329.46,Credit Card,Website,2,4
+ORD-10194,2025-08-07,Cairo,Beauty,Perfume,4,1361.65,0.05,5174.27,3267.96,1906.31,InstaPay,Website,2,4
+ORD-10624,2025-08-07,Port Said,Home,Desk Lamp,1,490.2,0.15,416.67,382.36,34.31,Credit Card,Instagram,5,3
+ORD-10573,2025-08-07,Port Said,Beauty,Hair Dryer,4,1389.25,0.1,5001.3,3334.2,1667.1,Cash on Delivery,Mobile App,5,5
+ORD-11264,2025-08-07,Alexandria,Electronics,Smartphone,1,10287.61,0.15,8744.47,9053.1,-308.63,Cash on Delivery,Instagram,7,5
+ORD-10664,2025-08-07,Cairo,Electronics,Power Bank,1,655.09,0.05,622.34,576.48,45.86,Credit Card,Instagram,1,5
+ORD-11086,2025-08-08,Port Said,Books,Notebook Pack,2,121.67,0.0,243.34,182.5,60.84,InstaPay,Mobile App,4,4
+ORD-11388,2025-08-08,Giza,Beauty,Makeup Kit,2,722.26,0.15,1227.84,866.71,361.13,Credit Card,Website,3,5
+ORD-10801,2025-08-08,Giza,Books,Self-Help Book,2,205.35,0.15,349.09,308.02,41.07,Cash on Delivery,Instagram,3,5
+ORD-11072,2025-08-09,Giza,Fashion,T-Shirt,1,358.26,0.1,322.43,232.87,89.56,Mobile Wallet,Mobile App,2,5
+ORD-10170,2025-08-09,Alexandria,Books,Textbook,4,467.24,0.2,1495.17,1401.72,93.45,Cash on Delivery,Facebook,4,4
+ORD-10691,2025-08-09,Cairo,Electronics,Smartphone,2,9804.91,0.15,16668.35,17256.64,-588.29,Cash on Delivery,Mobile App,2,5
+ORD-10629,2025-08-10,Cairo,Fashion,Hoodie,2,1208.06,0.15,2053.7,1570.48,483.22,Mobile Wallet,Facebook,2,4
+ORD-10797,2025-08-10,Cairo,Home,Blender,1,1395.2,0.0,1395.2,1088.26,306.94,Cash on Delivery,Website,3,5
+ORD-10940,2025-08-11,Giza,Books,Self-Help Book,1,215.6,0.0,215.6,161.7,53.9,Credit Card,Mobile App,1,5
+ORD-11376,2025-08-11,Cairo,Beauty,Hair Dryer,2,1361.75,0.0,2723.5,1634.1,1089.4,Cash on Delivery,Mobile App,3,4
+ORD-10555,2025-08-11,Alexandria,Electronics,Power Bank,1,695.23,0.2,556.18,611.8,-55.62,InstaPay,Website,4,4
+ORD-10372,2025-08-11,Giza,Home,Bed Sheets,1,746.99,0.0,746.99,582.65,164.34,Credit Card,Facebook,1,5
+ORD-10989,2025-08-11,Port Said,Beauty,Perfume,2,1269.22,0.05,2411.52,1523.06,888.46,Cash on Delivery,Mobile App,4,4
+ORD-11064,2025-08-11,Port Said,Fashion,Jeans,1,940.08,0.1,846.07,611.05,235.02,Cash on Delivery,Website,2,4
+ORD-10292,2025-08-11,Alexandria,Fashion,T-Shirt,1,332.73,0.0,332.73,216.27,116.46,Cash on Delivery,Facebook,6,4
+ORD-11493,2025-08-11,Cairo,Home,Bed Sheets,4,852.3,0.0,3409.2,2659.18,750.02,Mobile Wallet,Website,3,4
+ORD-11056,2025-08-11,Cairo,Electronics,Smartwatch,2,3322.0,0.2,5315.2,5846.72,-531.52,Cash on Delivery,Mobile App,1,4
+ORD-11420,2025-08-11,Cairo,Fashion,Jeans,1,918.14,0.0,918.14,596.79,321.35,Mobile Wallet,Mobile App,2,5
+ORD-10185,2025-08-12,Cairo,Electronics,Headphones,3,1253.78,0.1,3385.21,3309.98,75.23,Cash on Delivery,Facebook,2,4
+ORD-10769,2025-08-12,Giza,Beauty,Hair Dryer,1,1267.95,0.15,1077.76,760.77,316.99,Cash on Delivery,Mobile App,1,5
+ORD-11062,2025-08-12,Cairo,Home,Desk Lamp,3,461.96,0.0,1385.88,1080.99,304.89,Cash on Delivery,Website,3,4
+ORD-10615,2025-08-12,Mansoura,Electronics,Headphones,1,1287.99,0.1,1159.19,1133.43,25.76,Credit Card,Instagram,5,5
+ORD-11047,2025-08-12,Cairo,Fashion,Sneakers,4,1822.19,0.0,7288.76,4737.69,2551.07,Credit Card,Facebook,3,4
+ORD-11447,2025-08-12,Tanta,Fashion,Hoodie,2,1117.05,0.15,1898.98,1452.16,446.82,Cash on Delivery,Website,7,4
+ORD-10432,2025-08-13,Alexandria,Books,Textbook,2,454.26,0.0,908.52,681.39,227.13,Cash on Delivery,Mobile App,6,5
+ORD-11038,2025-08-13,Tanta,Electronics,Smartwatch,1,3143.94,0.0,3143.94,2766.67,377.27,Credit Card,Instagram,3,4
+ORD-11166,2025-08-13,Asyut,Beauty,Makeup Kit,4,662.28,0.1,2384.21,1589.47,794.74,InstaPay,Website,6,3
+ORD-10073,2025-08-13,Port Said,Home,Bed Sheets,3,792.41,0.1,2139.51,1854.24,285.27,Cash on Delivery,Instagram,3,5
+ORD-10382,2025-08-13,Tanta,Home,Desk Lamp,4,470.02,0.0,1880.08,1466.46,413.62,Mobile Wallet,Mobile App,4,4
+ORD-10114,2025-08-13,Alexandria,Home,Bed Sheets,1,838.18,0.15,712.45,653.78,58.67,Cash on Delivery,Website,3,3
+ORD-10418,2025-08-14,Cairo,Fashion,Hoodie,2,1190.67,0.2,1905.07,1547.87,357.2,Cash on Delivery,Mobile App,1,4
+ORD-10957,2025-08-14,Tanta,Fashion,T-Shirt,1,336.69,0.15,286.19,218.85,67.34,Mobile Wallet,Mobile App,7,5
+ORD-10715,2025-08-14,Giza,Electronics,Headphones,2,1281.3,0.15,2178.21,2255.09,-76.88,InstaPay,Mobile App,2,4
+ORD-11045,2025-08-14,Mansoura,Fashion,Sneakers,4,1792.56,0.2,5736.19,4660.66,1075.53,Credit Card,Facebook,6,5
+ORD-10956,2025-08-14,Alexandria,Books,Textbook,2,452.07,0.1,813.73,678.11,135.62,Cash on Delivery,Mobile App,2,4
+ORD-10242,2025-08-14,Cairo,Beauty,Hair Dryer,3,1223.48,0.2,2936.35,2202.26,734.09,Cash on Delivery,Facebook,1,3
+ORD-10149,2025-08-15,Cairo,Beauty,Perfume,4,1455.7,0.0,5822.8,3493.68,2329.12,Cash on Delivery,Website,1,5
+ORD-11302,2025-08-15,Alexandria,Electronics,Smartphone,3,9997.45,0.15,25493.5,26393.27,-899.77,Mobile Wallet,Mobile App,5,5
+ORD-10311,2025-08-17,Cairo,Fashion,Jeans,1,948.9,0.05,901.45,616.78,284.67,Mobile Wallet,Website,1,5
+ORD-10279,2025-08-18,Asyut,Fashion,Hoodie,1,1095.0,0.0,1095.0,711.75,383.25,Credit Card,Mobile App,6,4
+ORD-10488,2025-08-18,Alexandria,Electronics,Smartphone,1,9040.24,0.1,8136.22,7955.41,180.81,Cash on Delivery,Mobile App,2,4
+ORD-10568,2025-08-18,Giza,Electronics,Power Bank,2,614.82,0.0,1229.64,1082.08,147.56,Cash on Delivery,Instagram,3,4
+ORD-10528,2025-08-18,Alexandria,Electronics,Smartwatch,1,3120.16,0.05,2964.15,2745.74,218.41,InstaPay,Mobile App,2,5
+ORD-11063,2025-08-18,Mansoura,Fashion,Sneakers,1,1753.29,0.0,1753.29,1139.64,613.65,Cash on Delivery,Website,2,4
+ORD-10428,2025-08-18,Tanta,Beauty,Perfume,2,1324.48,0.05,2516.51,1589.38,927.13,Credit Card,Website,4,4
+ORD-10787,2025-08-18,Mansoura,Books,Novel,2,166.89,0.1,300.4,250.33,50.07,Cash on Delivery,Facebook,7,4
+ORD-10165,2025-08-19,Alexandria,Home,Desk Lamp,1,493.0,0.0,493.0,384.54,108.46,Cash on Delivery,Mobile App,7,5
+ORD-11251,2025-08-19,Cairo,Fashion,Sneakers,1,1793.53,0.1,1614.18,1165.79,448.39,Mobile Wallet,Website,2,4
+ORD-10833,2025-08-19,Cairo,Beauty,Perfume,2,1280.95,0.2,2049.52,1537.14,512.38,Cash on Delivery,Instagram,2,4
+ORD-10187,2025-08-20,Giza,Electronics,Smartphone,3,10049.8,0.05,28641.93,26531.47,2110.46,Credit Card,Mobile App,3,4
+ORD-10930,2025-08-20,Port Said,Home,Coffee Maker,1,2593.3,0.0,2593.3,2022.77,570.53,Mobile Wallet,Facebook,3,5
+ORD-10400,2025-08-20,Cairo,Fashion,Sneakers,1,1666.23,0.0,1666.23,1083.05,583.18,Credit Card,Instagram,1,4
+ORD-10980,2025-08-20,Cairo,Fashion,Jeans,4,920.12,0.2,2944.38,2392.31,552.07,Mobile Wallet,Mobile App,3,5
+ORD-10384,2025-08-20,Port Said,Home,Desk Lamp,1,491.07,0.2,392.86,383.03,9.83,Mobile Wallet,Mobile App,3,4
+ORD-10046,2025-08-21,Mansoura,Beauty,Skincare Set,2,983.42,0.0,1966.84,1180.1,786.74,Mobile Wallet,Instagram,7,4
+ORD-10009,2025-08-21,Asyut,Fashion,T-Shirt,1,355.72,0.0,355.72,231.22,124.5,Cash on Delivery,Facebook,2,4
+ORD-10222,2025-08-21,Alexandria,Fashion,Hoodie,1,1073.7,0.1,966.33,697.91,268.42,Cash on Delivery,Website,4,4
+ORD-10755,2025-08-21,Cairo,Beauty,Perfume,2,1425.32,0.0,2850.64,1710.38,1140.26,Cash on Delivery,Website,1,4
+ORD-10402,2025-08-21,Alexandria,Beauty,Hair Dryer,1,1324.9,0.15,1126.16,794.94,331.22,Credit Card,Instagram,5,4
+ORD-10378,2025-08-21,Tanta,Fashion,Hoodie,3,1133.4,0.1,3060.18,2210.13,850.05,Cash on Delivery,Instagram,7,2
+ORD-10096,2025-08-21,Cairo,Electronics,Smartwatch,1,2924.94,0.05,2778.69,2573.95,204.74,InstaPay,Website,1,4
+ORD-11173,2025-08-22,Cairo,Beauty,Perfume,2,1300.8,0.0,2601.6,1560.96,1040.64,Cash on Delivery,Instagram,3,3
+ORD-10118,2025-08-22,Giza,Home,Bed Sheets,1,859.94,0.1,773.95,670.75,103.2,Credit Card,Website,1,4
+ORD-11394,2025-08-23,Tanta,Beauty,Hair Dryer,4,1245.51,0.05,4732.94,2989.22,1743.72,Credit Card,Mobile App,2,4
+ORD-10567,2025-08-23,Cairo,Fashion,Jeans,1,903.09,0.15,767.63,587.01,180.62,Cash on Delivery,Mobile App,2,5
+ORD-11022,2025-08-23,Alexandria,Fashion,Sneakers,2,1813.43,0.0,3626.86,2357.46,1269.4,Cash on Delivery,Instagram,3,3
+ORD-10278,2025-08-23,Cairo,Fashion,T-Shirt,4,330.55,0.2,1057.76,859.43,198.33,Cash on Delivery,Instagram,3,4
+ORD-10834,2025-08-23,Cairo,Beauty,Hair Dryer,1,1236.79,0.0,1236.79,742.07,494.72,Mobile Wallet,Instagram,1,4
+ORD-10719,2025-08-23,Cairo,Fashion,Sneakers,1,1732.83,0.0,1732.83,1126.34,606.49,Cash on Delivery,Website,3,4
+ORD-10110,2025-08-24,Asyut,Beauty,Skincare Set,1,948.96,0.0,948.96,569.38,379.58,Cash on Delivery,Mobile App,7,3
+ORD-10861,2025-08-24,Mansoura,Home,Blender,2,1500.39,0.0,3000.78,2340.61,660.17,Cash on Delivery,Facebook,4,5
+ORD-10403,2025-08-24,Giza,Fashion,T-Shirt,1,364.03,0.1,327.63,236.62,91.01,Cash on Delivery,Instagram,3,5
+ORD-10296,2025-08-24,Alexandria,Home,Coffee Maker,2,2764.92,0.2,4423.87,4313.28,110.59,Cash on Delivery,Mobile App,5,4
+ORD-11433,2025-08-24,Cairo,Electronics,Headphones,1,1176.04,0.0,1176.04,1034.92,141.12,Cash on Delivery,Instagram,2,4
+ORD-10284,2025-08-24,Asyut,Home,Blender,4,1485.71,0.0,5942.84,4635.42,1307.42,Cash on Delivery,Mobile App,7,4
+ORD-10065,2025-08-24,Cairo,Fashion,Sneakers,3,1765.46,0.2,4237.1,3442.65,794.45,Credit Card,Instagram,2,4
+ORD-10099,2025-08-24,Port Said,Beauty,Makeup Kit,1,684.43,0.15,581.77,410.66,171.11,Credit Card,Mobile App,5,4
+ORD-11379,2025-08-24,Mansoura,Fashion,T-Shirt,3,340.23,0.0,1020.69,663.45,357.24,Cash on Delivery,Facebook,7,3
+ORD-11246,2025-08-25,Asyut,Electronics,Smartphone,1,9610.05,0.0,9610.05,8456.84,1153.21,Mobile Wallet,Facebook,7,5
+ORD-10344,2025-08-25,Cairo,Electronics,Power Bank,1,660.26,0.0,660.26,581.03,79.23,Cash on Delivery,Instagram,2,5
+ORD-10554,2025-08-25,Alexandria,Home,Bed Sheets,1,764.68,0.0,764.68,596.45,168.23,Mobile Wallet,Website,2,5
+ORD-10088,2025-08-25,Alexandria,Fashion,Sneakers,3,1635.9,0.05,4662.32,3190.01,1472.31,InstaPay,Instagram,2,4
+ORD-10904,2025-08-25,Giza,Fashion,Hoodie,2,1190.15,0.2,1904.24,1547.2,357.04,Credit Card,Mobile App,3,5
+ORD-10445,2025-08-25,Giza,Home,Bed Sheets,3,734.79,0.1,1983.93,1719.41,264.52,Cash on Delivery,Facebook,2,4
+ORD-10303,2025-08-26,Mansoura,Books,Notebook Pack,2,110.56,0.0,221.12,165.84,55.28,Credit Card,Instagram,3,4
+ORD-10116,2025-08-26,Cairo,Electronics,Headphones,1,1314.42,0.05,1248.7,1156.69,92.01,Cash on Delivery,Instagram,1,5
+ORD-10969,2025-08-26,Giza,Electronics,Power Bank,3,711.36,0.15,1813.97,1877.99,-64.02,Credit Card,Mobile App,3,5
+ORD-10124,2025-08-26,Giza,Fashion,Jeans,1,862.06,0.2,689.65,560.34,129.31,InstaPay,Website,3,5
+ORD-10202,2025-08-27,Port Said,Books,Novel,2,177.39,0.2,283.82,266.08,17.74,Credit Card,Facebook,2,5
+ORD-10262,2025-08-28,Alexandria,Electronics,Power Bank,1,701.51,0.2,561.21,617.33,-56.12,Cash on Delivery,Instagram,6,4
+ORD-11425,2025-08-28,Alexandria,Beauty,Makeup Kit,1,698.5,0.1,628.65,419.1,209.55,Cash on Delivery,Mobile App,5,3
+ORD-11090,2025-08-28,Cairo,Fashion,Hoodie,3,1104.92,0.1,2983.28,2154.59,828.69,Credit Card,Website,1,4
+ORD-11026,2025-08-28,Cairo,Beauty,Perfume,2,1408.53,0.0,2817.06,1690.24,1126.82,Credit Card,Mobile App,1,4
+ORD-10790,2025-08-28,Giza,Books,Self-Help Book,3,218.37,0.05,622.35,491.33,131.02,InstaPay,Website,1,4
+ORD-11143,2025-09-01,Cairo,Electronics,Smartwatch,3,3498.08,0.1,9444.82,9234.93,209.89,Mobile Wallet,Mobile App,2,4
+ORD-10647,2025-09-01,Mansoura,Home,Coffee Maker,2,2652.69,0.05,5040.11,4138.2,901.91,Cash on Delivery,Website,4,5
+ORD-10412,2025-09-01,Tanta,Fashion,Sneakers,2,1815.07,0.05,3448.63,2359.59,1089.04,Mobile Wallet,Mobile App,4,3
+ORD-10245,2025-09-01,Cairo,Fashion,Jeans,4,951.01,0.0,3804.04,2472.63,1331.41,Credit Card,Facebook,1,5
+ORD-10318,2025-09-02,Giza,Electronics,Smartwatch,2,3014.36,0.0,6028.72,5305.27,723.45,Cash on Delivery,Mobile App,3,5
+ORD-10564,2025-09-02,Cairo,Electronics,Headphones,1,1304.26,0.0,1304.26,1147.75,156.51,Mobile Wallet,Mobile App,1,4
+ORD-10517,2025-09-02,Cairo,Home,Blender,1,1572.37,0.0,1572.37,1226.45,345.92,Cash on Delivery,Facebook,3,4
+ORD-10810,2025-09-02,Cairo,Electronics,Headphones,1,1250.5,0.0,1250.5,1100.44,150.06,Cash on Delivery,Instagram,2,5
+ORD-10958,2025-09-03,Alexandria,Electronics,Smartwatch,1,3319.54,0.1,2987.59,2921.2,66.39,Credit Card,Mobile App,5,5
+ORD-10736,2025-09-03,Port Said,Electronics,Headphones,2,1190.18,0.15,2023.31,2094.72,-71.41,Credit Card,Mobile App,3,4
+ORD-11288,2025-09-03,Mansoura,Beauty,Makeup Kit,3,635.13,0.0,1905.39,1143.23,762.16,Credit Card,Website,7,4
+ORD-10207,2025-09-03,Cairo,Home,Desk Lamp,4,483.64,0.15,1644.38,1508.96,135.42,Credit Card,Website,3,4
+ORD-10544,2025-09-04,Cairo,Electronics,Smartwatch,4,3123.38,0.1,11244.17,10994.3,249.87,Credit Card,Facebook,3,5
+ORD-11231,2025-09-04,Cairo,Beauty,Hair Dryer,3,1277.38,0.0,3832.14,2299.28,1532.86,Credit Card,Instagram,3,5
+ORD-10499,2025-09-05,Port Said,Beauty,Perfume,1,1476.93,0.15,1255.39,886.16,369.23,Credit Card,Mobile App,4,4
+ORD-11279,2025-09-05,Port Said,Beauty,Makeup Kit,1,763.74,0.05,725.55,458.24,267.31,Mobile Wallet,Instagram,7,5
+ORD-11364,2025-09-05,Giza,Beauty,Makeup Kit,2,752.9,0.0,1505.8,903.48,602.32,Cash on Delivery,Website,2,4
+ORD-10655,2025-09-06,Mansoura,Home,Blender,4,1507.25,0.0,6029.0,4702.62,1326.38,Cash on Delivery,Website,7,5
+ORD-11437,2025-09-07,Cairo,Beauty,Skincare Set,1,966.56,0.15,821.58,579.94,241.64,InstaPay,Mobile App,1,4
+ORD-11424,2025-09-07,Tanta,Electronics,Smartwatch,1,3516.38,0.2,2813.1,3094.41,-281.31,Credit Card,Website,2,5
+ORD-11118,2025-09-08,Alexandria,Home,Blender,2,1371.96,0.0,2743.92,2140.26,603.66,Cash on Delivery,Website,7,4
+ORD-11174,2025-09-08,Cairo,Beauty,Makeup Kit,1,721.26,0.15,613.07,432.76,180.31,Credit Card,Mobile App,3,5
+ORD-10232,2025-09-08,Giza,Beauty,Perfume,2,1290.4,0.0,2580.8,1548.48,1032.32,Credit Card,Instagram,2,3
+ORD-10853,2025-09-08,Cairo,Fashion,Sneakers,2,1673.16,0.0,3346.32,2175.11,1171.21,Cash on Delivery,Mobile App,2,4
+ORD-11353,2025-09-09,Mansoura,Fashion,T-Shirt,1,366.69,0.0,366.69,238.35,128.34,Credit Card,Instagram,2,4
+ORD-10156,2025-09-09,Giza,Electronics,Headphones,4,1140.19,0.0,4560.76,4013.47,547.29,Cash on Delivery,Mobile App,3,4
+ORD-11281,2025-09-09,Giza,Electronics,Headphones,1,1112.83,0.15,945.91,979.29,-33.38,Mobile Wallet,Facebook,2,4
+ORD-11219,2025-09-09,Port Said,Beauty,Makeup Kit,4,762.51,0.1,2745.04,1830.02,915.02,Credit Card,Mobile App,6,4
+ORD-11299,2025-09-09,Giza,Beauty,Perfume,3,1299.47,0.15,3313.65,2339.05,974.6,Cash on Delivery,Facebook,2,5
+ORD-10701,2025-09-10,Mansoura,Electronics,Smartphone,1,8815.65,0.05,8374.87,7757.77,617.1,Mobile Wallet,Mobile App,4,4
+ORD-10098,2025-09-10,Tanta,Electronics,Power Bank,2,628.15,0.0,1256.3,1105.54,150.76,Credit Card,Website,4,4
+ORD-10896,2025-09-11,Cairo,Home,Desk Lamp,1,476.69,0.0,476.69,371.82,104.87,Cash on Delivery,Mobile App,2,4
+ORD-11391,2025-09-11,Cairo,Beauty,Perfume,3,1516.95,0.05,4323.31,2730.51,1592.8,Cash on Delivery,Website,2,4
+ORD-11041,2025-09-12,Asyut,Fashion,T-Shirt,2,341.6,0.2,546.56,444.08,102.48,Credit Card,Mobile App,4,3
+ORD-11315,2025-09-12,Cairo,Books,Textbook,1,467.54,0.2,374.03,350.66,23.37,Cash on Delivery,Instagram,3,4
+ORD-10817,2025-09-12,Tanta,Fashion,Hoodie,1,998.29,0.0,998.29,648.89,349.4,Mobile Wallet,Website,3,4
+ORD-11206,2025-09-13,Giza,Electronics,Power Bank,1,685.62,0.0,685.62,603.35,82.27,Mobile Wallet,Instagram,2,5
+ORD-11268,2025-09-13,Cairo,Fashion,Hoodie,2,1134.12,0.0,2268.24,1474.36,793.88,Cash on Delivery,Mobile App,3,5
+ORD-11374,2025-09-13,Cairo,Electronics,Power Bank,4,614.87,0.0,2459.48,2164.34,295.14,Cash on Delivery,Mobile App,1,4
+ORD-10936,2025-09-13,Cairo,Books,Notebook Pack,2,129.52,0.1,233.14,194.28,38.86,Mobile Wallet,Instagram,2,5
+ORD-10900,2025-09-13,Giza,Electronics,Smartwatch,1,3514.04,0.1,3162.64,3092.36,70.28,Credit Card,Mobile App,2,4
+ORD-10734,2025-09-14,Alexandria,Fashion,Hoodie,3,1038.58,0.2,2492.59,2025.23,467.36,Mobile Wallet,Website,4,3
+ORD-10964,2025-09-14,Cairo,Home,Bed Sheets,1,782.48,0.05,743.36,610.33,133.03,Mobile Wallet,Mobile App,3,5
+ORD-10144,2025-09-14,Cairo,Electronics,Headphones,1,1168.69,0.2,934.95,1028.45,-93.5,Credit Card,Mobile App,2,5
+ORD-11240,2025-09-14,Mansoura,Electronics,Smartphone,1,9133.55,0.2,7306.84,8037.52,-730.68,Mobile Wallet,Mobile App,4,5
+ORD-11441,2025-09-14,Cairo,Electronics,Power Bank,1,615.88,0.2,492.7,541.97,-49.27,Credit Card,Instagram,3,4
+ORD-10663,2025-09-15,Alexandria,Electronics,Power Bank,1,609.81,0.0,609.81,536.63,73.18,Cash on Delivery,Website,6,5
+ORD-10962,2025-09-15,Port Said,Home,Blender,1,1361.97,0.0,1361.97,1062.34,299.63,Cash on Delivery,Facebook,6,4
+ORD-10884,2025-09-15,Alexandria,Beauty,Hair Dryer,2,1183.49,0.0,2366.98,1420.19,946.79,Credit Card,Mobile App,4,4
+ORD-10802,2025-09-15,Alexandria,Fashion,Sneakers,1,1808.11,0.0,1808.11,1175.27,632.84,Mobile Wallet,Website,6,3
+ORD-10917,2025-09-15,Cairo,Electronics,Headphones,2,1168.98,0.05,2221.06,2057.4,163.66,Cash on Delivery,Mobile App,2,4
+ORD-10080,2025-09-15,Alexandria,Electronics,Headphones,2,1207.66,0.0,2415.32,2125.48,289.84,Cash on Delivery,Mobile App,6,4
+ORD-10933,2025-09-15,Cairo,Fashion,Sneakers,1,1687.36,0.0,1687.36,1096.78,590.58,Cash on Delivery,Instagram,3,5
+ORD-10558,2025-09-15,Cairo,Books,Notebook Pack,1,118.2,0.0,118.2,88.65,29.55,Cash on Delivery,Facebook,3,4
+ORD-11312,2025-09-16,Alexandria,Beauty,Perfume,3,1476.67,0.0,4430.01,2658.01,1772.0,Mobile Wallet,Website,2,5
+ORD-10439,2025-09-16,Giza,Fashion,T-Shirt,1,319.33,0.0,319.33,207.56,111.77,Cash on Delivery,Mobile App,2,5
+ORD-10851,2025-09-16,Alexandria,Home,Desk Lamp,3,460.48,0.05,1312.37,1077.52,234.85,Mobile Wallet,Website,6,4
+ORD-11284,2025-09-16,Asyut,Home,Bed Sheets,1,796.92,0.1,717.23,621.6,95.63,Cash on Delivery,Facebook,5,4
+ORD-10844,2025-09-17,Port Said,Fashion,Sneakers,1,1646.0,0.15,1399.1,1069.9,329.2,Mobile Wallet,Website,6,5
+ORD-11419,2025-09-17,Cairo,Beauty,Skincare Set,2,1041.75,0.0,2083.5,1250.1,833.4,Credit Card,Facebook,2,5
+ORD-11074,2025-09-18,Cairo,Beauty,Hair Dryer,3,1286.34,0.05,3666.07,2315.41,1350.66,Cash on Delivery,Facebook,3,5
+ORD-10998,2025-09-18,Mansoura,Books,Novel,4,196.25,0.05,745.75,588.75,157.0,Cash on Delivery,Facebook,7,4
+ORD-11232,2025-09-18,Giza,Beauty,Makeup Kit,3,711.29,0.05,2027.18,1280.32,746.86,Credit Card,Facebook,1,3
+ORD-10071,2025-09-18,Alexandria,Electronics,Smartphone,1,9103.52,0.0,9103.52,8011.1,1092.42,Cash on Delivery,Instagram,5,3
+ORD-10982,2025-09-18,Alexandria,Fashion,Hoodie,2,1129.03,0.0,2258.06,1467.74,790.32,Mobile Wallet,Instagram,6,3
+ORD-10086,2025-09-19,Cairo,Fashion,Hoodie,2,1168.67,0.1,2103.61,1519.27,584.34,Cash on Delivery,Instagram,3,4
+ORD-10698,2025-09-19,Cairo,Fashion,Sneakers,1,1872.96,0.0,1872.96,1217.42,655.54,Cash on Delivery,Facebook,1,4
+ORD-11370,2025-09-19,Giza,Books,Self-Help Book,4,212.31,0.0,849.24,636.93,212.31,Cash on Delivery,Facebook,3,4
+ORD-10353,2025-09-20,Giza,Electronics,Smartphone,2,9929.3,0.05,18865.67,17475.57,1390.1,Cash on Delivery,Facebook,3,5
+ORD-10345,2025-09-20,Tanta,Electronics,Headphones,3,1243.1,0.2,2983.44,3281.78,-298.34,Cash on Delivery,Website,6,3
+ORD-10584,2025-09-20,Giza,Home,Coffee Maker,1,2420.07,0.1,2178.06,1887.65,290.41,Mobile Wallet,Facebook,3,5
+ORD-10766,2025-09-20,Mansoura,Fashion,T-Shirt,1,327.62,0.05,311.24,212.95,98.29,Credit Card,Website,7,3
+ORD-10688,2025-09-21,Port Said,Books,Notebook Pack,1,127.75,0.1,114.98,95.81,19.17,Mobile Wallet,Instagram,5,4
+ORD-10591,2025-09-21,Mansoura,Electronics,Smartwatch,1,3294.42,0.05,3129.7,2899.09,230.61,Cash on Delivery,Facebook,7,4
+ORD-10239,2025-09-22,Mansoura,Home,Desk Lamp,1,465.61,0.2,372.49,363.18,9.31,Credit Card,Mobile App,3,5
+ORD-10776,2025-09-22,Alexandria,Electronics,Smartwatch,2,3425.6,0.1,6166.08,6029.06,137.02,Credit Card,Instagram,4,4
+ORD-11227,2025-09-23,Cairo,Beauty,Hair Dryer,3,1207.37,0.0,3622.11,2173.27,1448.84,Credit Card,Mobile App,1,4
+ORD-11404,2025-09-23,Mansoura,Electronics,Headphones,1,1291.45,0.0,1291.45,1136.48,154.97,Credit Card,Facebook,3,3
+ORD-10822,2025-09-23,Mansoura,Fashion,Jeans,3,897.67,0.1,2423.71,1750.46,673.25,Cash on Delivery,Mobile App,2,5
+ORD-10386,2025-09-23,Tanta,Fashion,T-Shirt,1,348.01,0.1,313.21,226.21,87.0,Cash on Delivery,Website,4,3
+ORD-11049,2025-09-24,Giza,Beauty,Hair Dryer,2,1410.93,0.15,2398.58,1693.12,705.46,Cash on Delivery,Website,3,5
+ORD-10173,2025-09-24,Alexandria,Fashion,T-Shirt,2,321.22,0.1,578.2,417.59,160.61,Mobile Wallet,Mobile App,2,4
+ORD-10586,2025-09-24,Cairo,Home,Blender,2,1416.07,0.1,2548.93,2209.07,339.86,Cash on Delivery,Website,2,4
+ORD-10681,2025-09-24,Cairo,Beauty,Skincare Set,1,985.94,0.1,887.35,591.56,295.79,InstaPay,Instagram,3,4
+ORD-10575,2025-09-24,Cairo,Home,Blender,1,1494.45,0.15,1270.28,1165.67,104.61,InstaPay,Mobile App,1,5
+ORD-10634,2025-09-24,Tanta,Beauty,Hair Dryer,2,1367.42,0.15,2324.61,1640.9,683.71,Cash on Delivery,Mobile App,5,4
+ORD-11412,2025-09-24,Cairo,Electronics,Smartphone,1,9279.88,0.2,7423.9,8166.29,-742.39,Cash on Delivery,Mobile App,1,4
+ORD-10627,2025-09-24,Alexandria,Beauty,Perfume,1,1466.02,0.0,1466.02,879.61,586.41,Cash on Delivery,Mobile App,2,5
+ORD-10339,2025-09-25,Alexandria,Fashion,Hoodie,1,1021.54,0.15,868.31,664.0,204.31,InstaPay,Website,6,5
+ORD-11158,2025-09-25,Alexandria,Beauty,Hair Dryer,4,1282.59,0.05,4873.84,3078.22,1795.62,Mobile Wallet,Website,5,3
+ORD-11109,2025-09-25,Alexandria,Beauty,Skincare Set,1,1043.08,0.0,1043.08,625.85,417.23,Credit Card,Mobile App,5,5
+ORD-10183,2025-09-25,Giza,Electronics,Smartphone,1,9600.18,0.15,8160.15,8448.16,-288.01,Cash on Delivery,Mobile App,3,4
+ORD-11194,2025-09-25,Cairo,Books,Self-Help Book,1,222.63,0.0,222.63,166.97,55.66,Mobile Wallet,Facebook,1,2
+ORD-11291,2025-09-26,Cairo,Fashion,Jeans,2,925.18,0.0,1850.36,1202.73,647.63,Cash on Delivery,Instagram,2,5
+ORD-11103,2025-09-26,Tanta,Fashion,T-Shirt,3,335.25,0.15,854.89,653.74,201.15,Cash on Delivery,Instagram,3,4
+ORD-11050,2025-09-26,Cairo,Books,Self-Help Book,3,220.59,0.15,562.5,496.33,66.17,Cash on Delivery,Facebook,1,5
+ORD-10532,2025-09-27,Cairo,Home,Desk Lamp,3,469.72,0.1,1268.24,1099.14,169.1,Cash on Delivery,Instagram,2,4
+ORD-10650,2025-09-28,Cairo,Fashion,Jeans,2,812.61,0.0,1625.22,1056.39,568.83,InstaPay,Mobile App,3,4
+ORD-11282,2025-09-28,Tanta,Beauty,Perfume,3,1287.42,0.1,3476.03,2317.36,1158.67,Cash on Delivery,Mobile App,2,4
+ORD-10921,2025-10-01,Cairo,Electronics,Headphones,4,1144.15,0.1,4118.94,4027.41,91.53,Credit Card,Instagram,2,4
+ORD-10122,2025-10-01,Giza,Fashion,Jeans,2,925.97,0.0,1851.94,1203.76,648.18,Cash on Delivery,Instagram,1,5
+ORD-10430,2025-10-01,Alexandria,Books,Novel,1,172.21,0.1,154.99,129.16,25.83,Cash on Delivery,Website,5,4
+ORD-11119,2025-10-01,Alexandria,Beauty,Skincare Set,2,880.67,0.1,1585.21,1056.8,528.41,Mobile Wallet,Instagram,7,3
+ORD-10717,2025-10-01,Cairo,Books,Textbook,2,477.03,0.0,954.06,715.54,238.52,Cash on Delivery,Mobile App,1,4
+ORD-10316,2025-10-01,Cairo,Books,Notebook Pack,1,126.15,0.05,119.84,94.61,25.23,Cash on Delivery,Mobile App,1,4
+ORD-11495,2025-10-02,Giza,Beauty,Perfume,4,1525.05,0.0,6100.2,3660.12,2440.08,Cash on Delivery,Mobile App,2,3
+ORD-10906,2025-10-02,Alexandria,Beauty,Perfume,2,1308.79,0.0,2617.58,1570.55,1047.03,Cash on Delivery,Mobile App,6,4
+ORD-11367,2025-10-02,Alexandria,Beauty,Makeup Kit,1,736.52,0.15,626.04,441.91,184.13,Cash on Delivery,Facebook,3,5
+ORD-10391,2025-10-02,Tanta,Beauty,Skincare Set,3,978.51,0.0,2935.53,1761.32,1174.21,Cash on Delivery,Facebook,2,4
+ORD-10140,2025-10-02,Cairo,Electronics,Power Bank,1,659.74,0.15,560.78,580.57,-19.79,InstaPay,Mobile App,3,4
+ORD-10674,2025-10-02,Cairo,Beauty,Hair Dryer,4,1195.2,0.0,4780.8,2868.48,1912.32,Credit Card,Facebook,3,4
+ORD-10260,2025-10-02,Asyut,Books,Novel,4,194.65,0.15,661.81,583.95,77.86,Credit Card,Mobile App,6,4
+ORD-11295,2025-10-02,Cairo,Home,Desk Lamp,3,480.13,0.0,1440.39,1123.5,316.89,Mobile Wallet,Mobile App,2,4
+ORD-10350,2025-10-02,Alexandria,Fashion,Sneakers,2,1908.26,0.0,3816.52,2480.74,1335.78,Credit Card,Mobile App,6,4
+ORD-11260,2025-10-03,Tanta,Fashion,Hoodie,1,1090.03,0.1,981.03,708.52,272.51,InstaPay,Mobile App,2,4
+ORD-10612,2025-10-03,Alexandria,Fashion,Hoodie,1,1079.22,0.0,1079.22,701.49,377.73,Cash on Delivery,Mobile App,7,4
+ORD-11214,2025-10-04,Port Said,Electronics,Smartphone,1,9482.39,0.05,9008.27,8344.5,663.77,Credit Card,Website,6,5
+ORD-10757,2025-10-04,Cairo,Electronics,Power Bank,2,630.77,0.05,1198.46,1110.16,88.3,Cash on Delivery,Website,1,4
+ORD-11287,2025-10-04,Cairo,Home,Bed Sheets,1,761.69,0.0,761.69,594.12,167.57,Credit Card,Website,1,5
+ORD-11448,2025-10-04,Cairo,Beauty,Makeup Kit,1,702.48,0.15,597.11,421.49,175.62,Credit Card,Website,2,3
+ORD-10972,2025-10-04,Tanta,Fashion,Sneakers,1,1700.44,0.05,1615.42,1105.29,510.13,Cash on Delivery,Instagram,5,5
+ORD-11129,2025-10-05,Port Said,Home,Desk Lamp,1,419.64,0.0,419.64,327.32,92.32,Mobile Wallet,Website,5,4
+ORD-11438,2025-10-05,Giza,Fashion,T-Shirt,1,353.71,0.05,336.02,229.91,106.11,Credit Card,Instagram,1,4
+ORD-10235,2025-10-05,Cairo,Home,Bed Sheets,1,781.34,0.2,625.07,609.45,15.62,Credit Card,Website,1,5
+ORD-10111,2025-10-05,Cairo,Home,Bed Sheets,2,738.88,0.0,1477.76,1152.65,325.11,Credit Card,Mobile App,3,5
+ORD-10881,2025-10-05,Giza,Beauty,Perfume,2,1510.03,0.05,2869.06,1812.04,1057.02,Cash on Delivery,Instagram,2,4
+ORD-11481,2025-10-06,Cairo,Home,Desk Lamp,4,490.34,0.0,1961.36,1529.86,431.5,Mobile Wallet,Instagram,2,5
+ORD-10819,2025-10-06,Giza,Electronics,Headphones,2,1252.37,0.1,2254.27,2204.17,50.1,Cash on Delivery,Instagram,3,4
+ORD-11144,2025-10-06,Asyut,Fashion,Hoodie,2,1072.85,0.05,2038.41,1394.7,643.71,Cash on Delivery,Mobile App,4,5
+ORD-11310,2025-10-07,Giza,Books,Self-Help Book,3,239.05,0.05,681.29,537.86,143.43,Credit Card,Mobile App,1,4
+ORD-10885,2025-10-07,Giza,Beauty,Makeup Kit,2,676.34,0.15,1149.78,811.61,338.17,Cash on Delivery,Website,1,4
+ORD-10731,2025-10-07,Cairo,Home,Blender,3,1426.76,0.2,3424.22,3338.62,85.6,Cash on Delivery,Instagram,2,4
+ORD-10291,2025-10-07,Alexandria,Beauty,Makeup Kit,1,733.34,0.0,733.34,440.0,293.34,Mobile Wallet,Website,5,4
+ORD-11354,2025-10-08,Mansoura,Fashion,T-Shirt,1,332.92,0.05,316.27,216.4,99.87,Credit Card,Instagram,7,4
+ORD-10909,2025-10-08,Cairo,Fashion,Sneakers,1,1854.41,0.0,1854.41,1205.37,649.04,Cash on Delivery,Instagram,2,3
+ORD-10155,2025-10-08,Cairo,Electronics,Power Bank,2,681.98,0.1,1227.56,1200.28,27.28,InstaPay,Website,3,5
+ORD-11193,2025-10-09,Asyut,Fashion,Hoodie,2,1122.94,0.0,2245.88,1459.82,786.06,Cash on Delivery,Instagram,2,5
+ORD-10163,2025-10-09,Giza,Books,Notebook Pack,2,116.07,0.0,232.14,174.1,58.04,Mobile Wallet,Mobile App,3,5
+ORD-10104,2025-10-09,Cairo,Fashion,Hoodie,2,1208.84,0.1,2175.91,1571.49,604.42,Mobile Wallet,Facebook,1,3
+ORD-11152,2025-10-09,Alexandria,Beauty,Hair Dryer,3,1287.07,0.15,3282.03,2316.73,965.3,Cash on Delivery,Mobile App,2,5
+ORD-10749,2025-10-09,Cairo,Beauty,Hair Dryer,2,1299.98,0.15,2209.97,1559.98,649.99,Cash on Delivery,Mobile App,3,4
+ORD-11270,2025-10-09,Giza,Electronics,Smartphone,2,8747.96,0.2,13996.74,15396.41,-1399.67,Cash on Delivery,Facebook,1,4
+ORD-10039,2025-10-09,Cairo,Beauty,Perfume,2,1282.44,0.1,2308.39,1538.93,769.46,Cash on Delivery,Instagram,1,4
+ORD-10172,2025-10-10,Cairo,Fashion,Hoodie,3,1060.28,0.05,3021.8,2067.55,954.25,Cash on Delivery,Mobile App,2,3
+ORD-10995,2025-10-10,Alexandria,Fashion,T-Shirt,1,342.28,0.1,308.05,222.48,85.57,Credit Card,Mobile App,2,4
+ORD-10742,2025-10-10,Giza,Fashion,Jeans,1,950.11,0.1,855.1,617.57,237.53,Cash on Delivery,Facebook,3,5
+ORD-10180,2025-10-10,Cairo,Electronics,Smartphone,1,9610.41,0.0,9610.41,8457.16,1153.25,InstaPay,Instagram,2,3
+ORD-11426,2025-10-10,Port Said,Fashion,Sneakers,2,1903.49,0.2,3045.58,2474.54,571.04,Cash on Delivery,Mobile App,5,3
+ORD-11272,2025-10-10,Cairo,Fashion,Hoodie,1,998.78,0.0,998.78,649.21,349.57,Credit Card,Facebook,1,5
+ORD-11366,2025-10-10,Asyut,Beauty,Makeup Kit,2,692.08,0.0,1384.16,830.5,553.66,Cash on Delivery,Mobile App,5,3
+ORD-10737,2025-10-10,Asyut,Home,Desk Lamp,1,487.38,0.1,438.64,380.16,58.48,Credit Card,Mobile App,7,4
+ORD-10440,2025-10-11,Cairo,Fashion,Jeans,1,822.22,0.05,781.11,534.44,246.67,Cash on Delivery,Mobile App,1,5
+ORD-11335,2025-10-11,Giza,Home,Bed Sheets,1,807.52,0.15,686.39,629.87,56.52,Credit Card,Website,2,5
+ORD-10351,2025-10-11,Alexandria,Home,Desk Lamp,1,448.97,0.0,448.97,350.2,98.77,Mobile Wallet,Mobile App,7,4
+ORD-10804,2025-10-11,Cairo,Electronics,Power Bank,4,651.28,0.2,2084.1,2292.51,-208.41,Cash on Delivery,Website,2,4
+ORD-10672,2025-10-12,Alexandria,Fashion,Sneakers,1,1662.15,0.0,1662.15,1080.4,581.75,InstaPay,Website,6,3
+ORD-11092,2025-10-12,Cairo,Fashion,T-Shirt,4,378.58,0.15,1287.17,984.31,302.86,InstaPay,Mobile App,2,5
+ORD-10910,2025-10-12,Cairo,Beauty,Skincare Set,1,1035.51,0.2,828.41,621.31,207.1,InstaPay,Facebook,2,4
+ORD-10374,2025-10-12,Giza,Books,Self-Help Book,4,199.17,0.0,796.68,597.51,199.17,InstaPay,Facebook,3,4
+ORD-10773,2025-10-13,Alexandria,Home,Bed Sheets,2,839.13,0.1,1510.43,1309.04,201.39,Mobile Wallet,Facebook,5,5
+ORD-10793,2025-10-13,Cairo,Beauty,Perfume,4,1273.65,0.0,5094.6,3056.76,2037.84,Credit Card,Instagram,1,5
+ORD-11458,2025-10-13,Giza,Beauty,Makeup Kit,2,717.91,0.0,1435.82,861.49,574.33,Credit Card,Facebook,3,4
+ORD-10876,2025-10-13,Cairo,Beauty,Perfume,1,1497.02,0.0,1497.02,898.21,598.81,Credit Card,Instagram,1,5
+ORD-10654,2025-10-13,Asyut,Fashion,Hoodie,2,991.24,0.15,1685.11,1288.61,396.5,Mobile Wallet,Website,2,4
+ORD-11484,2025-10-13,Cairo,Books,Notebook Pack,1,118.25,0.15,100.51,88.69,11.82,Cash on Delivery,Website,3,5
+ORD-10758,2025-10-14,Cairo,Beauty,Hair Dryer,1,1257.04,0.0,1257.04,754.22,502.82,Credit Card,Facebook,3,5
+ORD-10414,2025-10-14,Asyut,Home,Blender,1,1577.81,0.1,1420.03,1230.69,189.34,Cash on Delivery,Mobile App,6,4
+ORD-11172,2025-10-14,Alexandria,Home,Bed Sheets,2,831.98,0.0,1663.96,1297.89,366.07,Credit Card,Facebook,6,5
+ORD-11341,2025-10-14,Giza,Home,Desk Lamp,1,492.9,0.0,492.9,384.46,108.44,Cash on Delivery,Instagram,3,5
+ORD-10230,2025-10-14,Alexandria,Fashion,Jeans,3,896.34,0.0,2689.02,1747.86,941.16,Mobile Wallet,Mobile App,7,5
+ORD-11296,2025-10-15,Giza,Electronics,Power Bank,2,585.25,0.0,1170.5,1030.04,140.46,InstaPay,Mobile App,2,3
+ORD-11407,2025-10-15,Cairo,Home,Desk Lamp,4,412.85,0.0,1651.4,1288.09,363.31,Credit Card,Facebook,3,3
+ORD-10001,2025-10-15,Port Said,Electronics,Smartwatch,3,2948.53,0.1,7961.03,7784.12,176.91,Mobile Wallet,Website,6,4
+ORD-10298,2025-10-15,Cairo,Fashion,Jeans,1,878.72,0.0,878.72,571.17,307.55,Mobile Wallet,Mobile App,3,5
+ORD-10152,2025-10-15,Cairo,Fashion,Sneakers,1,1676.53,0.1,1508.88,1089.74,419.14,InstaPay,Mobile App,2,4
+ORD-10246,2025-10-15,Giza,Home,Coffee Maker,1,2598.06,0.1,2338.25,2026.49,311.76,Cash on Delivery,Instagram,1,3
+ORD-10496,2025-10-15,Cairo,Fashion,Sneakers,1,1708.39,0.0,1708.39,1110.45,597.94,Mobile Wallet,Website,2,4
+ORD-11309,2025-10-16,Asyut,Books,Novel,1,197.55,0.05,187.67,148.16,39.51,Cash on Delivery,Instagram,4,4
+ORD-10475,2025-10-16,Mansoura,Home,Desk Lamp,3,425.9,0.0,1277.7,996.61,281.09,Mobile Wallet,Website,4,4
+ORD-10646,2025-10-16,Asyut,Beauty,Hair Dryer,4,1324.42,0.2,4238.14,3178.61,1059.53,Credit Card,Instagram,4,4
+ORD-10616,2025-10-16,Port Said,Electronics,Headphones,1,1133.12,0.0,1133.12,997.15,135.97,InstaPay,Website,3,5
+ORD-10791,2025-10-17,Cairo,Books,Self-Help Book,1,210.69,0.0,210.69,158.02,52.67,Cash on Delivery,Mobile App,2,4
+ORD-10687,2025-10-17,Alexandria,Books,Notebook Pack,1,125.87,0.05,119.58,94.4,25.18,Cash on Delivery,Instagram,3,5
+ORD-10274,2025-10-17,Cairo,Fashion,Jeans,4,940.63,0.2,3010.02,2445.64,564.38,Cash on Delivery,Mobile App,1,4
+ORD-10835,2025-10-17,Cairo,Electronics,Smartphone,2,8804.32,0.0,17608.64,15495.6,2113.04,InstaPay,Website,2,4
+ORD-11432,2025-10-17,Port Said,Beauty,Hair Dryer,1,1219.04,0.05,1158.09,731.42,426.67,Cash on Delivery,Mobile App,6,4
+ORD-10548,2025-10-17,Tanta,Fashion,Jeans,4,863.57,0.2,2763.42,2245.28,518.14,Mobile Wallet,Mobile App,4,5
+ORD-10750,2025-10-18,Alexandria,Fashion,T-Shirt,2,321.4,0.15,546.38,417.82,128.56,Cash on Delivery,Instagram,7,4
+ORD-10680,2025-10-18,Asyut,Electronics,Smartphone,4,10403.07,0.2,33289.82,36618.81,-3328.99,Cash on Delivery,Instagram,4,4
+ORD-10772,2025-10-18,Tanta,Fashion,Jeans,1,969.38,0.1,872.44,630.1,242.34,Cash on Delivery,Mobile App,4,3
+ORD-10614,2025-10-18,Cairo,Books,Textbook,2,409.36,0.05,777.78,614.04,163.74,Mobile Wallet,Mobile App,1,4
+ORD-10598,2025-10-18,Mansoura,Electronics,Smartwatch,1,3335.02,0.2,2668.02,2934.82,-266.8,Cash on Delivery,Instagram,4,4
+ORD-10360,2025-10-18,Mansoura,Beauty,Perfume,4,1305.41,0.05,4960.56,3132.98,1827.58,InstaPay,Mobile App,2,4
+ORD-10002,2025-10-18,Giza,Home,Blender,1,1593.95,0.15,1354.86,1243.28,111.58,Mobile Wallet,Instagram,1,5
+ORD-10015,2025-10-18,Giza,Electronics,Headphones,4,1215.4,0.0,4861.6,4278.21,583.39,Credit Card,Website,3,5
+ORD-10036,2025-10-18,Alexandria,Beauty,Makeup Kit,3,681.61,0.1,1840.35,1226.9,613.45,Credit Card,Website,5,4
+ORD-10295,2025-10-18,Alexandria,Fashion,Sneakers,1,1851.76,0.15,1574.0,1203.64,370.36,Cash on Delivery,Mobile App,4,5
+ORD-10158,2025-10-18,Cairo,Electronics,Smartphone,1,10043.25,0.15,8536.76,8838.06,-301.3,Cash on Delivery,Mobile App,1,3
+ORD-10407,2025-10-19,Tanta,Electronics,Smartphone,1,10007.77,0.2,8006.22,8806.84,-800.62,Cash on Delivery,Facebook,6,4
+ORD-10922,2025-10-19,Giza,Beauty,Hair Dryer,1,1416.15,0.0,1416.15,849.69,566.46,Mobile Wallet,Facebook,2,5
+ORD-10270,2025-10-19,Giza,Fashion,Sneakers,2,1903.77,0.1,3426.79,2474.9,951.89,Cash on Delivery,Mobile App,2,4
+ORD-10287,2025-10-19,Port Said,Electronics,Headphones,4,1316.2,0.15,4475.08,4633.02,-157.94,Mobile Wallet,Mobile App,5,5
+ORD-10539,2025-10-19,Giza,Fashion,Sneakers,2,1869.48,0.2,2991.17,2430.32,560.85,Cash on Delivery,Instagram,3,5
+ORD-11414,2025-10-20,Giza,Electronics,Power Bank,2,597.32,0.1,1075.18,1051.28,23.9,Credit Card,Website,3,4
+ORD-10031,2025-10-20,Cairo,Beauty,Makeup Kit,2,649.39,0.0,1298.78,779.27,519.51,InstaPay,Website,1,4
+ORD-11015,2025-10-21,Mansoura,Beauty,Makeup Kit,4,669.08,0.0,2676.32,1605.79,1070.53,Mobile Wallet,Facebook,7,3
+ORD-10017,2025-10-21,Cairo,Home,Coffee Maker,1,2464.52,0.0,2464.52,1922.33,542.19,Credit Card,Mobile App,3,4
+ORD-10506,2025-10-22,Alexandria,Fashion,Sneakers,1,1870.85,0.0,1870.85,1216.05,654.8,Credit Card,Mobile App,2,4
+ORD-10060,2025-10-22,Giza,Fashion,Jeans,1,825.28,0.05,784.02,536.43,247.59,InstaPay,Website,3,4
+ORD-11187,2025-10-22,Alexandria,Fashion,Sneakers,2,1954.76,0.1,3518.57,2541.19,977.38,Credit Card,Instagram,3,5
+ORD-10451,2025-10-22,Mansoura,Home,Blender,1,1572.23,0.2,1257.78,1226.34,31.44,InstaPay,Instagram,2,5
+ORD-10800,2025-10-22,Giza,Electronics,Power Bank,2,673.16,0.0,1346.32,1184.76,161.56,Cash on Delivery,Mobile App,3,4
+ORD-10082,2025-10-22,Alexandria,Home,Desk Lamp,1,437.42,0.2,349.94,341.19,8.75,InstaPay,Mobile App,7,5
+ORD-10523,2025-10-22,Giza,Beauty,Makeup Kit,1,714.39,0.0,714.39,428.63,285.76,Cash on Delivery,Mobile App,1,4
+ORD-11021,2025-10-22,Mansoura,Electronics,Smartphone,1,8844.87,0.15,7518.14,7783.49,-265.35,Mobile Wallet,Mobile App,4,4
+ORD-11095,2025-10-23,Alexandria,Home,Desk Lamp,3,438.75,0.05,1250.44,1026.67,223.77,InstaPay,Mobile App,4,4
+ORD-11014,2025-10-23,Cairo,Books,Textbook,1,467.71,0.0,467.71,350.78,116.93,InstaPay,Instagram,2,5
+ORD-10011,2025-10-23,Giza,Home,Coffee Maker,1,2646.98,0.1,2382.28,2064.64,317.64,Mobile Wallet,Facebook,3,3
+ORD-10795,2025-10-23,Asyut,Fashion,Hoodie,4,1086.29,0.0,4345.16,2824.35,1520.81,Credit Card,Mobile App,4,5
+ORD-10704,2025-10-23,Alexandria,Electronics,Headphones,1,1281.58,0.05,1217.5,1127.79,89.71,Credit Card,Facebook,5,4
+ORD-11120,2025-10-23,Port Said,Books,Novel,3,196.36,0.15,500.72,441.81,58.91,Cash on Delivery,Mobile App,4,4
+ORD-11076,2025-10-23,Cairo,Beauty,Makeup Kit,1,642.49,0.0,642.49,385.49,257.0,Mobile Wallet,Facebook,2,5
+ORD-11455,2025-10-24,Asyut,Books,Novel,2,170.75,0.1,307.35,256.12,51.23,Mobile Wallet,Facebook,3,3
+ORD-10283,2025-10-24,Alexandria,Home,Coffee Maker,2,2558.5,0.15,4349.45,3991.26,358.19,Cash on Delivery,Website,6,3
+ORD-10219,2025-10-25,Tanta,Fashion,Jeans,2,933.09,0.2,1492.94,1213.02,279.92,Credit Card,Instagram,4,4
+ORD-10831,2025-10-25,Cairo,Electronics,Smartwatch,1,2981.46,0.15,2534.24,2623.68,-89.44,Cash on Delivery,Facebook,3,5
+ORD-10363,2025-10-25,Cairo,Fashion,Sneakers,2,1774.01,0.15,3015.82,2306.21,709.61,Cash on Delivery,Instagram,3,4
+ORD-11423,2025-10-26,Port Said,Home,Bed Sheets,3,854.39,0.2,2050.54,1999.27,51.27,Credit Card,Website,6,2
+ORD-11073,2025-10-26,Giza,Electronics,Power Bank,3,688.27,0.0,2064.81,1817.03,247.78,Mobile Wallet,Website,1,5
+ORD-11017,2025-10-26,Giza,Beauty,Makeup Kit,1,686.32,0.0,686.32,411.79,274.53,Cash on Delivery,Website,2,4
+ORD-10592,2025-10-26,Alexandria,Books,Novel,1,171.39,0.0,171.39,128.54,42.85,Cash on Delivery,Facebook,7,4
+ORD-11421,2025-10-26,Cairo,Fashion,Sneakers,4,1774.05,0.0,7096.2,4612.53,2483.67,Cash on Delivery,Instagram,2,4
+ORD-11365,2025-10-26,Giza,Fashion,Hoodie,2,1069.9,0.2,1711.84,1390.87,320.97,Cash on Delivery,Instagram,2,5
+ORD-10406,2025-10-26,Cairo,Home,Blender,1,1599.07,0.0,1599.07,1247.27,351.8,Mobile Wallet,Mobile App,3,5
+ORD-10010,2025-10-27,Alexandria,Books,Textbook,1,490.62,0.0,490.62,367.97,122.65,InstaPay,Mobile App,5,5
+ORD-10916,2025-10-27,Giza,Fashion,Jeans,2,975.63,0.2,1561.01,1268.32,292.69,Mobile Wallet,Facebook,1,4
+ORD-10145,2025-10-27,Asyut,Electronics,Smartwatch,3,3161.64,0.0,9484.92,8346.73,1138.19,Cash on Delivery,Mobile App,6,2
+ORD-10388,2025-10-27,Cairo,Fashion,Sneakers,2,1648.51,0.15,2802.47,2143.06,659.41,InstaPay,Instagram,2,3
+ORD-11478,2025-10-28,Alexandria,Fashion,Sneakers,3,1783.74,0.0,5351.22,3478.29,1872.93,Credit Card,Website,2,5
+ORD-11141,2025-10-28,Cairo,Home,Desk Lamp,4,468.61,0.0,1874.44,1462.06,412.38,Credit Card,Website,3,3
+ORD-10535,2025-10-28,Port Said,Beauty,Hair Dryer,4,1404.97,0.05,5338.89,3371.93,1966.96,Mobile Wallet,Mobile App,3,4
+ORD-10221,2025-10-28,Asyut,Electronics,Smartwatch,1,2981.48,0.0,2981.48,2623.7,357.78,Cash on Delivery,Instagram,6,4
+ORD-10450,2025-10-28,Cairo,Home,Bed Sheets,3,821.14,0.0,2463.42,1921.47,541.95,Credit Card,Website,1,4
+ORD-10877,2025-11-01,Giza,Fashion,Jeans,4,945.86,0.0,3783.44,2459.24,1324.2,Mobile Wallet,Mobile App,3,5
+ORD-10799,2025-11-01,Giza,Beauty,Skincare Set,1,947.86,0.0,947.86,568.72,379.14,Cash on Delivery,Instagram,2,5
+ORD-11169,2025-11-01,Mansoura,Books,Novel,1,183.26,0.0,183.26,137.44,45.82,Mobile Wallet,Website,7,4
+ORD-11034,2025-11-01,Cairo,Fashion,Sneakers,4,1812.4,0.1,6524.64,4712.24,1812.4,Mobile Wallet,Mobile App,2,4
+ORD-11325,2025-11-01,Giza,Fashion,Jeans,2,883.12,0.0,1766.24,1148.06,618.18,Cash on Delivery,Instagram,3,4
+ORD-10396,2025-11-01,Cairo,Beauty,Makeup Kit,2,696.74,0.1,1254.13,836.09,418.04,Credit Card,Mobile App,2,5
+ORD-10323,2025-11-01,Cairo,Fashion,Jeans,1,829.07,0.15,704.71,538.9,165.81,Cash on Delivery,Facebook,2,5
+ORD-10006,2025-11-01,Alexandria,Electronics,Headphones,1,1222.14,0.05,1161.03,1075.48,85.55,InstaPay,Website,6,3
+ORD-11082,2025-11-01,Alexandria,Books,Notebook Pack,1,128.96,0.1,116.06,96.72,19.34,Cash on Delivery,Website,6,3
+ORD-10764,2025-11-01,Alexandria,Electronics,Smartphone,2,8698.31,0.2,13917.3,15309.03,-1391.73,Cash on Delivery,Instagram,7,4
+ORD-10119,2025-11-02,Alexandria,Beauty,Hair Dryer,2,1196.52,0.1,2153.74,1435.82,717.92,Mobile Wallet,Website,4,5
+ORD-11108,2025-11-02,Giza,Home,Bed Sheets,4,859.72,0.2,2751.1,2682.33,68.77,Credit Card,Mobile App,1,4
+ORD-10824,2025-11-02,Cairo,Books,Self-Help Book,4,198.76,0.15,675.78,596.28,79.5,Credit Card,Website,3,4
+ORD-10154,2025-11-02,Asyut,Home,Blender,2,1515.67,0.0,3031.34,2364.45,666.89,Mobile Wallet,Facebook,3,3
+ORD-10348,2025-11-02,Giza,Fashion,Sneakers,1,1728.38,0.2,1382.7,1123.45,259.25,Cash on Delivery,Mobile App,3,3
+ORD-11112,2025-11-02,Cairo,Fashion,Jeans,3,924.59,0.1,2496.39,1802.95,693.44,Credit Card,Mobile App,3,3
+ORD-10882,2025-11-02,Cairo,Electronics,Smartphone,3,8945.03,0.05,25493.34,23614.88,1878.46,Cash on Delivery,Mobile App,2,3
+ORD-10620,2025-11-02,Cairo,Beauty,Hair Dryer,4,1197.34,0.2,3831.49,2873.62,957.87,Cash on Delivery,Facebook,2,5
+ORD-10938,2025-11-02,Cairo,Electronics,Smartwatch,1,3493.25,0.05,3318.59,3074.06,244.53,Credit Card,Instagram,1,5
+ORD-10398,2025-11-03,Giza,Books,Novel,2,179.52,0.2,287.23,269.28,17.95,InstaPay,Website,3,5
+ORD-11043,2025-11-03,Giza,Beauty,Perfume,1,1317.64,0.0,1317.64,790.58,527.06,Credit Card,Website,3,4
+ORD-11200,2025-11-03,Giza,Electronics,Smartphone,2,9911.86,0.0,19823.72,17444.87,2378.85,Credit Card,Mobile App,2,3
+ORD-11343,2025-11-03,Cairo,Books,Novel,1,181.37,0.0,181.37,136.03,45.34,Cash on Delivery,Website,2,4
+ORD-11349,2025-11-03,Cairo,Home,Desk Lamp,1,434.88,0.2,347.9,339.21,8.69,Cash on Delivery,Mobile App,3,4
+ORD-11417,2025-11-04,Cairo,Electronics,Smartphone,2,8664.69,0.0,17329.38,15249.85,2079.53,Credit Card,Instagram,1,4
+ORD-10941,2025-11-04,Giza,Beauty,Hair Dryer,3,1264.47,0.0,3793.41,2276.05,1517.36,Cash on Delivery,Mobile App,1,4
+ORD-10966,2025-11-04,Alexandria,Books,Textbook,1,428.64,0.05,407.21,321.48,85.73,Cash on Delivery,Mobile App,3,4
+ORD-11261,2025-11-05,Cairo,Beauty,Skincare Set,4,903.59,0.0,3614.36,2168.62,1445.74,Credit Card,Instagram,2,4
+ORD-11449,2025-11-05,Cairo,Fashion,Hoodie,1,1172.66,0.1,1055.39,762.23,293.16,Credit Card,Mobile App,1,5
+ORD-10370,2025-11-05,Giza,Electronics,Power Bank,1,609.77,0.0,609.77,536.6,73.17,Mobile Wallet,Website,1,4
+ORD-11223,2025-11-05,Cairo,Fashion,Jeans,1,864.42,0.15,734.76,561.87,172.89,Credit Card,Website,3,5
+ORD-10385,2025-11-06,Alexandria,Beauty,Perfume,1,1340.99,0.15,1139.84,804.59,335.25,Cash on Delivery,Website,2,4
+ORD-10020,2025-11-06,Alexandria,Electronics,Smartwatch,2,3065.22,0.05,5823.92,5394.79,429.13,Cash on Delivery,Website,7,5
+ORD-11411,2025-11-06,Mansoura,Beauty,Makeup Kit,1,766.31,0.1,689.68,459.79,229.89,Mobile Wallet,Facebook,2,4
+ORD-10472,2025-11-06,Alexandria,Beauty,Hair Dryer,1,1217.5,0.0,1217.5,730.5,487.0,Cash on Delivery,Facebook,4,3
+ORD-10179,2025-11-06,Tanta,Electronics,Smartphone,1,9891.01,0.2,7912.81,8704.09,-791.28,Credit Card,Instagram,7,5
+ORD-11030,2025-11-06,Tanta,Electronics,Smartphone,1,9037.33,0.0,9037.33,7952.85,1084.48,Cash on Delivery,Website,7,3
+ORD-10023,2025-11-06,Cairo,Fashion,Sneakers,2,1749.68,0.0,3499.36,2274.58,1224.78,Credit Card,Mobile App,2,3
+ORD-10058,2025-11-07,Tanta,Beauty,Perfume,3,1273.93,0.1,3439.61,2293.07,1146.54,Cash on Delivery,Mobile App,6,4
+ORD-10908,2025-11-07,Alexandria,Home,Bed Sheets,4,746.84,0.0,2987.36,2330.14,657.22,Mobile Wallet,Instagram,6,3
+ORD-10670,2025-11-07,Cairo,Home,Blender,4,1562.21,0.0,6248.84,4874.1,1374.74,Cash on Delivery,Website,3,4
+ORD-10461,2025-11-07,Cairo,Books,Self-Help Book,1,226.64,0.1,203.98,169.98,34.0,InstaPay,Facebook,3,5
+ORD-10205,2025-11-07,Alexandria,Electronics,Smartwatch,4,3295.26,0.1,11862.94,11599.32,263.62,Cash on Delivery,Website,5,4
+ORD-10312,2025-11-07,Asyut,Fashion,Hoodie,2,1116.15,0.0,2232.3,1451.0,781.3,Credit Card,Mobile App,3,4
+ORD-11318,2025-11-07,Port Said,Fashion,Jeans,1,980.36,0.0,980.36,637.23,343.13,Cash on Delivery,Website,7,4
+ORD-10076,2025-11-07,Cairo,Books,Self-Help Book,3,208.41,0.15,531.45,468.92,62.53,Cash on Delivery,Website,3,5
+ORD-11249,2025-11-08,Tanta,Fashion,Hoodie,2,1190.14,0.15,2023.24,1547.18,476.06,Cash on Delivery,Website,3,5
+ORD-10927,2025-11-08,Cairo,Fashion,T-Shirt,2,376.62,0.0,753.24,489.61,263.63,InstaPay,Website,3,5
+ORD-10943,2025-11-08,Cairo,Home,Blender,1,1356.12,0.15,1152.7,1057.77,94.93,Credit Card,Mobile App,2,4
+ORD-10898,2025-11-08,Alexandria,Electronics,Smartwatch,3,3107.57,0.0,9322.71,8203.98,1118.73,Credit Card,Website,2,4
+ORD-10840,2025-11-08,Asyut,Fashion,Sneakers,1,1712.61,0.05,1626.98,1113.2,513.78,Cash on Delivery,Website,4,4
+ORD-10789,2025-11-08,Alexandria,Beauty,Makeup Kit,1,636.01,0.0,636.01,381.61,254.4,Credit Card,Mobile App,7,4
+ORD-10479,2025-11-08,Tanta,Electronics,Power Bank,1,707.55,0.05,672.17,622.64,49.53,InstaPay,Mobile App,3,4
+ORD-11255,2025-11-08,Cairo,Electronics,Smartphone,1,8952.24,0.1,8057.02,7877.97,179.05,Credit Card,Instagram,1,5
+ORD-10984,2025-11-09,Cairo,Fashion,T-Shirt,3,352.28,0.0,1056.84,686.95,369.89,Cash on Delivery,Mobile App,3,4
+ORD-10913,2025-11-09,Alexandria,Electronics,Smartwatch,1,3089.49,0.05,2935.02,2718.75,216.27,Credit Card,Facebook,4,3
+ORD-10473,2025-11-09,Alexandria,Books,Textbook,3,445.11,0.1,1201.8,1001.5,200.3,Cash on Delivery,Website,2,5
+ORD-10333,2025-11-09,Alexandria,Home,Blender,2,1372.32,0.2,2195.71,2140.82,54.89,Credit Card,Website,3,5
+ORD-10041,2025-11-09,Cairo,Electronics,Smartphone,1,9059.11,0.15,7700.24,7972.02,-271.78,InstaPay,Mobile App,3,3
+ORD-11477,2025-11-09,Alexandria,Home,Blender,2,1386.63,0.0,2773.26,2163.14,610.12,Cash on Delivery,Website,6,4
+ORD-10452,2025-11-09,Giza,Fashion,Sneakers,3,1838.17,0.05,5238.78,3584.43,1654.35,InstaPay,Mobile App,3,4
+ORD-10574,2025-11-09,Cairo,Electronics,Smartphone,1,10313.96,0.0,10313.96,9076.28,1237.68,Cash on Delivery,Website,1,5
+ORD-10422,2025-11-09,Cairo,Beauty,Skincare Set,1,1028.37,0.0,1028.37,617.02,411.35,Cash on Delivery,Mobile App,1,4
+ORD-10571,2025-11-09,Asyut,Fashion,Hoodie,2,1164.59,0.0,2329.18,1513.97,815.21,Cash on Delivery,Instagram,7,3
+ORD-11238,2025-11-09,Alexandria,Beauty,Makeup Kit,1,730.85,0.05,694.31,438.51,255.8,Cash on Delivery,Mobile App,5,4
+ORD-11245,2025-11-10,Cairo,Electronics,Power Bank,1,604.47,0.15,513.8,531.93,-18.13,Credit Card,Mobile App,3,3
+ORD-10556,2025-11-10,Tanta,Beauty,Perfume,1,1388.16,0.1,1249.34,832.9,416.44,Credit Card,Mobile App,2,3
+ORD-10148,2025-11-10,Tanta,Electronics,Headphones,2,1313.04,0.2,2100.86,2310.95,-210.09,Cash on Delivery,Mobile App,5,4
+ORD-10639,2025-11-10,Tanta,Fashion,Jeans,2,839.8,0.15,1427.66,1091.74,335.92,Cash on Delivery,Mobile App,6,4
+ORD-10928,2025-11-10,Tanta,Fashion,Sneakers,2,1799.42,0.0,3598.84,2339.25,1259.59,Cash on Delivery,Website,5,4
+ORD-10883,2025-11-10,Giza,Home,Bed Sheets,1,732.07,0.1,658.86,571.01,87.85,Cash on Delivery,Mobile App,1,5
+ORD-10878,2025-11-10,Giza,Beauty,Skincare Set,4,993.76,0.15,3378.78,2385.02,993.76,Credit Card,Mobile App,3,5
+ORD-11476,2025-11-10,Port Said,Home,Bed Sheets,1,859.59,0.2,687.67,670.48,17.19,Mobile Wallet,Mobile App,7,4
+ORD-10297,2025-11-10,Giza,Fashion,Jeans,3,936.92,0.0,2810.76,1826.99,983.77,InstaPay,Mobile App,1,4
+ORD-11179,2025-11-10,Alexandria,Fashion,Jeans,1,988.47,0.0,988.47,642.51,345.96,Credit Card,Website,2,4
+ORD-10825,2025-11-11,Cairo,Fashion,Hoodie,3,1017.77,0.0,3053.31,1984.65,1068.66,Mobile Wallet,Instagram,1,5
+ORD-11003,2025-11-11,Cairo,Home,Blender,2,1381.89,0.2,2211.02,2155.75,55.27,Credit Card,Mobile App,2,4
+ORD-10034,2025-11-11,Giza,Electronics,Smartphone,2,9502.34,0.15,16153.98,16724.12,-570.14,Credit Card,Website,2,4
+ORD-10823,2025-11-11,Giza,Electronics,Power Bank,1,711.07,0.1,639.96,625.74,14.22,Cash on Delivery,Instagram,2,4
+ORD-10821,2025-11-11,Cairo,Fashion,Hoodie,2,1137.21,0.05,2160.7,1478.37,682.33,Credit Card,Mobile App,2,4
+ORD-10689,2025-11-11,Alexandria,Fashion,Hoodie,4,1101.68,0.05,4186.38,2864.37,1322.01,Credit Card,Website,4,4
+ORD-11402,2025-11-11,Mansoura,Electronics,Smartphone,2,8788.1,0.15,14939.77,15467.06,-527.29,Mobile Wallet,Mobile App,5,4
+ORD-10454,2025-11-11,Cairo,Home,Desk Lamp,1,462.69,0.2,370.15,360.9,9.25,Cash on Delivery,Mobile App,3,4
+ORD-10509,2025-11-11,Cairo,Home,Desk Lamp,2,459.03,0.0,918.06,716.09,201.97,Credit Card,Mobile App,1,4
+ORD-10420,2025-11-12,Giza,Home,Bed Sheets,2,820.02,0.0,1640.04,1279.23,360.81,Mobile Wallet,Mobile App,3,4
+ORD-11242,2025-11-12,Mansoura,Beauty,Skincare Set,1,904.64,0.15,768.94,542.78,226.16,InstaPay,Website,3,5
+ORD-11336,2025-11-12,Asyut,Beauty,Skincare Set,2,902.93,0.2,1444.69,1083.52,361.17,Cash on Delivery,Website,5,4
+ORD-10419,2025-11-12,Cairo,Books,Textbook,1,436.31,0.2,349.05,327.23,21.82,Cash on Delivery,Website,1,4
+ORD-10330,2025-11-12,Giza,Beauty,Makeup Kit,4,677.96,0.1,2440.66,1627.1,813.56,Mobile Wallet,Website,1,4
+ORD-11471,2025-11-12,Giza,Home,Bed Sheets,1,788.33,0.0,788.33,614.9,173.43,Credit Card,Website,1,4
+ORD-10126,2025-11-12,Giza,Books,Notebook Pack,3,124.19,0.1,335.31,279.43,55.88,Cash on Delivery,Facebook,1,4
+ORD-10247,2025-11-12,Mansoura,Fashion,Jeans,4,859.85,0.0,3439.4,2235.61,1203.79,Cash on Delivery,Mobile App,3,4
+ORD-10460,2025-11-12,Alexandria,Beauty,Perfume,4,1270.47,0.0,5081.88,3049.13,2032.75,Mobile Wallet,Facebook,3,5
+ORD-11298,2025-11-12,Mansoura,Beauty,Hair Dryer,1,1324.56,0.0,1324.56,794.74,529.82,Cash on Delivery,Mobile App,5,3
+ORD-10157,2025-11-13,Giza,Home,Blender,3,1557.31,0.2,3737.54,3644.11,93.43,InstaPay,Instagram,2,3
+ORD-11031,2025-11-13,Asyut,Fashion,Hoodie,1,1043.73,0.2,834.98,678.42,156.56,Credit Card,Mobile App,7,3
+ORD-11061,2025-11-13,Mansoura,Fashion,Hoodie,1,991.81,0.0,991.81,644.68,347.13,Cash on Delivery,Website,2,4
+ORD-10855,2025-11-13,Alexandria,Fashion,Hoodie,1,1194.28,0.0,1194.28,776.28,418.0,Mobile Wallet,Facebook,2,4
+ORD-10983,2025-11-13,Giza,Home,Desk Lamp,2,466.69,0.05,886.71,728.04,158.67,Cash on Delivery,Mobile App,2,5
+ORD-10714,2025-11-13,Cairo,Fashion,Jeans,4,846.68,0.15,2878.71,2201.37,677.34,Mobile Wallet,Website,3,4
+ORD-10777,2025-11-14,Giza,Beauty,Skincare Set,3,996.32,0.2,2391.17,1793.38,597.79,Mobile Wallet,Facebook,1,5
+ORD-11101,2025-11-14,Giza,Electronics,Headphones,1,1271.04,0.1,1143.94,1118.52,25.42,Cash on Delivery,Mobile App,2,5
+ORD-10597,2025-11-14,Cairo,Beauty,Skincare Set,2,884.75,0.0,1769.5,1061.7,707.8,Cash on Delivery,Facebook,1,5
+ORD-10633,2025-11-14,Port Said,Home,Bed Sheets,3,758.45,0.15,1934.05,1774.77,159.28,Credit Card,Mobile App,4,4
+ORD-10700,2025-11-14,Giza,Fashion,Sneakers,3,1839.59,0.2,4415.02,3587.2,827.82,Cash on Delivery,Facebook,3,3
+ORD-11204,2025-11-14,Cairo,Beauty,Hair Dryer,1,1259.34,0.0,1259.34,755.6,503.74,Mobile Wallet,Website,2,3
+ORD-10320,2025-11-14,Cairo,Beauty,Hair Dryer,1,1352.24,0.15,1149.4,811.34,338.06,Credit Card,Instagram,2,5
+ORD-11293,2025-11-14,Alexandria,Fashion,Jeans,3,960.31,0.05,2736.88,1872.6,864.28,InstaPay,Mobile App,7,4
+ORD-10705,2025-11-15,Cairo,Fashion,Hoodie,2,1206.65,0.0,2413.3,1568.65,844.65,Credit Card,Mobile App,2,4
+ORD-10960,2025-11-15,Cairo,Books,Novel,4,180.05,0.2,576.16,540.15,36.01,Credit Card,Facebook,2,5
+ORD-10138,2025-11-15,Alexandria,Fashion,T-Shirt,1,329.82,0.0,329.82,214.38,115.44,Cash on Delivery,Website,5,4
+ORD-10887,2025-11-15,Cairo,Home,Desk Lamp,4,426.88,0.1,1536.77,1331.87,204.9,Cash on Delivery,Mobile App,1,5
+ORD-10484,2025-11-15,Cairo,Fashion,Hoodie,1,1144.33,0.05,1087.11,743.81,343.3,Cash on Delivery,Mobile App,2,3
+ORD-10514,2025-11-15,Alexandria,Beauty,Hair Dryer,1,1237.68,0.2,990.14,742.61,247.53,Mobile Wallet,Facebook,7,4
+ORD-10954,2025-11-15,Giza,Beauty,Perfume,1,1474.88,0.15,1253.65,884.93,368.72,Cash on Delivery,Mobile App,2,5
+ORD-11371,2025-11-15,Cairo,Home,Bed Sheets,4,872.02,0.0,3488.08,2720.7,767.38,Credit Card,Mobile App,2,3
+ORD-11182,2025-11-15,Alexandria,Fashion,Hoodie,2,1132.77,0.05,2152.26,1472.6,679.66,InstaPay,Website,6,4
+ORD-11362,2025-11-16,Port Said,Fashion,Jeans,2,959.86,0.0,1919.72,1247.82,671.9,Cash on Delivery,Website,5,5
+ORD-11107,2025-11-16,Alexandria,Home,Coffee Maker,3,2567.04,0.1,6931.01,6006.87,924.14,Credit Card,Website,7,5
+ORD-11175,2025-11-16,Alexandria,Electronics,Headphones,2,1113.87,0.05,2116.35,1960.41,155.94,Credit Card,Instagram,3,4
+ORD-10820,2025-11-16,Giza,Books,Self-Help Book,3,228.72,0.0,686.16,514.62,171.54,Cash on Delivery,Website,2,4
+ORD-10870,2025-11-16,Cairo,Beauty,Perfume,2,1435.66,0.0,2871.32,1722.79,1148.53,Mobile Wallet,Instagram,1,5
+ORD-10188,2025-11-17,Cairo,Home,Desk Lamp,1,485.74,0.0,485.74,378.88,106.86,Credit Card,Instagram,1,5
+ORD-10738,2025-11-17,Alexandria,Fashion,Hoodie,1,1059.15,0.15,900.28,688.45,211.83,Cash on Delivery,Mobile App,3,4
+ORD-10189,2025-11-17,Mansoura,Home,Bed Sheets,2,843.73,0.0,1687.46,1316.22,371.24,Credit Card,Instagram,2,4
+ORD-11301,2025-11-17,Mansoura,Electronics,Power Bank,1,712.02,0.15,605.22,626.58,-21.36,Cash on Delivery,Mobile App,5,4
+ORD-10697,2025-11-17,Giza,Beauty,Makeup Kit,2,695.84,0.15,1182.93,835.01,347.92,Mobile Wallet,Website,2,4
+ORD-10084,2025-11-17,Cairo,Home,Desk Lamp,1,430.66,0.0,430.66,335.91,94.75,InstaPay,Instagram,1,4
+ORD-10653,2025-11-17,Cairo,Beauty,Makeup Kit,3,630.61,0.0,1891.83,1135.1,756.73,Cash on Delivery,Instagram,2,4
+ORD-10589,2025-11-17,Giza,Electronics,Power Bank,4,635.19,0.2,2032.61,2235.87,-203.26,Cash on Delivery,Mobile App,3,4
+ORD-10746,2025-11-17,Asyut,Beauty,Makeup Kit,1,673.38,0.1,606.04,404.03,202.01,Cash on Delivery,Mobile App,5,4
+ORD-10894,2025-11-17,Cairo,Fashion,Sneakers,1,1727.95,0.0,1727.95,1123.17,604.78,Cash on Delivery,Facebook,1,4
+ORD-10971,2025-11-17,Alexandria,Beauty,Hair Dryer,1,1187.35,0.0,1187.35,712.41,474.94,Credit Card,Mobile App,7,3
+ORD-10628,2025-11-17,Port Said,Fashion,Hoodie,4,1073.48,0.2,3435.14,2791.05,644.09,Cash on Delivery,Website,2,5
+ORD-10469,2025-11-18,Mansoura,Fashion,Hoodie,4,1051.08,0.1,3783.89,2732.81,1051.08,Credit Card,Mobile App,3,3
+ORD-10572,2025-11-18,Port Said,Books,Textbook,2,452.75,0.0,905.5,679.12,226.38,Credit Card,Mobile App,6,4
+ORD-10019,2025-11-18,Cairo,Electronics,Power Bank,1,602.03,0.2,481.62,529.79,-48.17,Credit Card,Website,3,5
+ORD-10854,2025-11-18,Giza,Electronics,Smartwatch,1,3131.98,0.0,3131.98,2756.14,375.84,Mobile Wallet,Mobile App,2,4
+ORD-10127,2025-11-19,Alexandria,Fashion,Hoodie,2,1031.51,0.15,1753.57,1340.96,412.61,Credit Card,Instagram,7,3
+ORD-11091,2025-11-19,Alexandria,Beauty,Skincare Set,2,941.54,0.0,1883.08,1129.85,753.23,Credit Card,Mobile App,4,4
+ORD-10619,2025-11-19,Alexandria,Beauty,Hair Dryer,2,1427.81,0.2,2284.5,1713.37,571.13,Credit Card,Mobile App,3,5
+ORD-11068,2025-11-19,Asyut,Fashion,T-Shirt,3,347.32,0.2,833.57,677.27,156.3,Mobile Wallet,Website,4,3
+ORD-10806,2025-11-19,Alexandria,Home,Coffee Maker,2,2673.27,0.2,4277.23,4170.3,106.93,Credit Card,Website,2,4
+ORD-11311,2025-11-19,Alexandria,Home,Coffee Maker,2,2526.12,0.0,5052.24,3940.75,1111.49,InstaPay,Website,7,4
+ORD-11378,2025-11-20,Cairo,Beauty,Makeup Kit,4,707.28,0.1,2546.21,1697.47,848.74,Mobile Wallet,Mobile App,2,4
+ORD-10358,2025-11-20,Cairo,Electronics,Headphones,4,1286.78,0.0,5147.12,4529.47,617.65,Credit Card,Mobile App,1,4
+ORD-10658,2025-11-20,Giza,Electronics,Smartphone,1,9840.29,0.15,8364.25,8659.46,-295.21,Cash on Delivery,Facebook,3,4
+ORD-10307,2025-11-20,Giza,Books,Novel,1,174.24,0.15,148.1,130.68,17.42,Credit Card,Instagram,2,4
+ORD-10425,2025-11-21,Giza,Fashion,Jeans,3,959.63,0.0,2878.89,1871.28,1007.61,Cash on Delivery,Mobile App,3,5
+ORD-10727,2025-11-21,Cairo,Fashion,Jeans,2,882.43,0.15,1500.13,1147.16,352.97,Cash on Delivery,Facebook,2,4
+ORD-11130,2025-11-21,Cairo,Books,Notebook Pack,1,118.67,0.05,112.74,89.0,23.74,Cash on Delivery,Website,3,4
+ORD-10803,2025-11-21,Giza,Electronics,Smartphone,1,9733.35,0.15,8273.35,8565.35,-292.0,Cash on Delivery,Mobile App,2,5
+ORD-11162,2025-11-21,Cairo,Beauty,Skincare Set,2,1003.54,0.0,2007.08,1204.25,802.83,Cash on Delivery,Mobile App,1,5
+ORD-10545,2025-11-21,Mansoura,Fashion,Jeans,2,919.99,0.1,1655.98,1195.99,459.99,Credit Card,Instagram,7,5
+ORD-11381,2025-11-21,Alexandria,Electronics,Headphones,4,1312.08,0.0,5248.32,4618.52,629.8,Cash on Delivery,Website,3,5
+ORD-10897,2025-11-22,Cairo,Electronics,Smartphone,1,10395.46,0.05,9875.69,9148.0,727.69,Cash on Delivery,Mobile App,1,3
+ORD-10151,2025-11-22,Cairo,Fashion,Hoodie,1,1024.62,0.0,1024.62,666.0,358.62,Credit Card,Mobile App,1,4
+ORD-10832,2025-11-22,Alexandria,Fashion,T-Shirt,1,334.27,0.2,267.42,217.28,50.14,Credit Card,Website,4,4
+ORD-10760,2025-11-22,Cairo,Electronics,Smartphone,4,9413.6,0.05,35771.68,33135.87,2635.81,Cash on Delivery,Mobile App,1,5
+ORD-10759,2025-11-22,Cairo,Home,Bed Sheets,1,858.51,0.2,686.81,669.64,17.17,Cash on Delivery,Instagram,2,4
+ORD-10866,2025-11-22,Cairo,Fashion,Sneakers,2,1717.67,0.1,3091.81,2232.97,858.84,Credit Card,Mobile App,1,5
+ORD-11399,2025-11-22,Alexandria,Beauty,Skincare Set,1,981.15,0.1,883.03,588.69,294.34,Cash on Delivery,Mobile App,6,3
+ORD-11008,2025-11-23,Giza,Electronics,Smartwatch,3,3413.06,0.2,8191.34,9010.48,-819.14,InstaPay,Website,3,4
+ORD-10289,2025-11-23,Mansoura,Beauty,Hair Dryer,2,1292.81,0.2,2068.5,1551.37,517.13,Credit Card,Mobile App,3,4
+ORD-10301,2025-11-23,Alexandria,Books,Self-Help Book,1,206.49,0.1,185.84,154.87,30.97,InstaPay,Facebook,2,4
+ORD-11396,2025-11-23,Alexandria,Home,Blender,1,1393.85,0.0,1393.85,1087.2,306.65,Cash on Delivery,Instagram,3,5
+ORD-10595,2025-11-23,Cairo,Electronics,Headphones,1,1086.51,0.15,923.53,956.13,-32.6,Credit Card,Website,2,4
+ORD-10551,2025-11-24,Asyut,Fashion,Hoodie,1,1193.44,0.0,1193.44,775.74,417.7,Mobile Wallet,Mobile App,4,4
+ORD-10166,2025-11-24,Tanta,Books,Notebook Pack,2,126.78,0.15,215.53,190.17,25.36,Cash on Delivery,Mobile App,6,4
+ORD-10875,2025-11-24,Giza,Beauty,Skincare Set,1,894.56,0.0,894.56,536.74,357.82,Mobile Wallet,Instagram,2,5
+ORD-10259,2025-11-24,Alexandria,Electronics,Power Bank,2,654.38,0.1,1177.88,1151.71,26.17,Credit Card,Instagram,5,4
+ORD-10826,2025-11-25,Cairo,Electronics,Smartphone,3,10175.73,0.0,30527.19,26863.93,3663.26,Credit Card,Mobile App,2,3
+ORD-11094,2025-11-25,Cairo,Fashion,Jeans,3,869.67,0.2,2087.21,1695.86,391.35,Mobile Wallet,Instagram,2,5
+ORD-10491,2025-11-25,Giza,Fashion,Sneakers,2,1753.29,0.2,2805.26,2279.28,525.98,Credit Card,Mobile App,3,5
+ORD-10115,2025-11-25,Cairo,Books,Novel,2,179.05,0.0,358.1,268.58,89.52,Credit Card,Instagram,1,3
+ORD-10421,2025-11-26,Alexandria,Books,Notebook Pack,1,124.3,0.2,99.44,93.22,6.22,InstaPay,Mobile App,5,4
+ORD-11042,2025-11-26,Mansoura,Fashion,Sneakers,1,1649.56,0.15,1402.13,1072.21,329.92,Cash on Delivery,Website,4,5
+ORD-11294,2025-11-26,Cairo,Books,Self-Help Book,1,234.38,0.0,234.38,175.78,58.6,Cash on Delivery,Mobile App,2,5
+ORD-10487,2025-11-26,Giza,Fashion,Jeans,1,853.72,0.05,811.03,554.92,256.11,Mobile Wallet,Mobile App,3,3
+ORD-11054,2025-11-26,Cairo,Electronics,Power Bank,2,699.23,0.2,1118.77,1230.64,-111.87,InstaPay,Mobile App,1,4
+ORD-10929,2025-11-26,Cairo,Beauty,Skincare Set,2,1031.5,0.2,1650.4,1237.8,412.6,Credit Card,Website,2,4
+ORD-10249,2025-11-27,Alexandria,Fashion,T-Shirt,4,372.2,0.0,1488.8,967.72,521.08,InstaPay,Mobile App,5,5
+ORD-10394,2025-11-27,Asyut,Beauty,Makeup Kit,4,632.74,0.0,2530.96,1518.58,1012.38,InstaPay,Mobile App,6,3
+ORD-11316,2025-11-27,Cairo,Fashion,Hoodie,1,1120.67,0.0,1120.67,728.44,392.23,Cash on Delivery,Website,3,4
+ORD-11065,2025-11-27,Cairo,Fashion,T-Shirt,1,366.34,0.2,293.07,238.12,54.95,Cash on Delivery,Mobile App,3,4
+ORD-10540,2025-11-27,Cairo,Beauty,Hair Dryer,1,1247.54,0.0,1247.54,748.52,499.02,Cash on Delivery,Mobile App,3,3
+ORD-10160,2025-11-27,Cairo,Beauty,Makeup Kit,2,645.41,0.0,1290.82,774.49,516.33,Cash on Delivery,Mobile App,1,5
+ORD-10228,2025-11-28,Alexandria,Home,Bed Sheets,1,730.31,0.05,693.79,569.64,124.15,Cash on Delivery,Mobile App,6,5
+ORD-10942,2025-11-28,Giza,Beauty,Perfume,2,1528.46,0.1,2751.23,1834.15,917.08,Mobile Wallet,Facebook,3,3
+ORD-10744,2025-11-28,Alexandria,Electronics,Smartphone,1,10106.39,0.15,8590.43,8893.62,-303.19,Cash on Delivery,Mobile App,5,4
+ORD-11104,2025-11-28,Alexandria,Books,Novel,2,170.53,0.05,324.01,255.8,68.21,Cash on Delivery,Website,5,4
+ORD-11024,2025-11-28,Tanta,Fashion,Sneakers,1,1770.66,0.05,1682.13,1150.93,531.2,Cash on Delivery,Facebook,4,3
+ORD-10409,2025-11-28,Cairo,Beauty,Skincare Set,2,1019.89,0.0,2039.78,1223.87,815.91,Credit Card,Instagram,2,4
+ORD-11236,2025-11-28,Giza,Electronics,Headphones,3,1085.92,0.15,2769.1,2866.83,-97.73,Mobile Wallet,Mobile App,2,4
+ORD-10067,2025-12-01,Giza,Beauty,Makeup Kit,4,676.75,0.0,2707.0,1624.2,1082.8,Credit Card,Mobile App,1,4
+ORD-10340,2025-12-01,Giza,Books,Self-Help Book,1,223.16,0.0,223.16,167.37,55.79,Cash on Delivery,Website,3,4
+ORD-10069,2025-12-01,Giza,Books,Textbook,2,441.6,0.2,706.56,662.4,44.16,Cash on Delivery,Mobile App,3,4
+ORD-10092,2025-12-01,Giza,Fashion,Hoodie,1,1057.08,0.0,1057.08,687.1,369.98,Cash on Delivery,Mobile App,2,4
+ORD-10471,2025-12-01,Cairo,Electronics,Smartwatch,1,3446.34,0.0,3446.34,3032.78,413.56,Mobile Wallet,Mobile App,3,5
+ORD-11234,2025-12-02,Cairo,Home,Blender,4,1441.33,0.0,5765.32,4496.95,1268.37,InstaPay,Website,3,4
+ORD-10338,2025-12-02,Asyut,Home,Blender,1,1555.59,0.1,1400.03,1213.36,186.67,Cash on Delivery,Website,3,4
+ORD-10865,2025-12-02,Cairo,Fashion,Sneakers,2,1975.09,0.05,3752.67,2567.62,1185.05,Cash on Delivery,Mobile App,2,3
+ORD-10644,2025-12-02,Giza,Electronics,Power Bank,2,689.6,0.15,1172.32,1213.7,-41.38,Cash on Delivery,Facebook,3,4
+ORD-11019,2025-12-03,Tanta,Fashion,Jeans,4,956.29,0.1,3442.64,2486.35,956.29,Mobile Wallet,Website,2,5
+ORD-10918,2025-12-03,Cairo,Electronics,Power Bank,1,693.36,0.0,693.36,610.16,83.2,Credit Card,Website,1,3
+ORD-10683,2025-12-03,Giza,Home,Bed Sheets,2,828.04,0.1,1490.47,1291.74,198.73,Mobile Wallet,Website,3,5
+ORD-10162,2025-12-03,Mansoura,Fashion,T-Shirt,2,342.2,0.0,684.4,444.86,239.54,Cash on Delivery,Instagram,7,4
+ORD-11327,2025-12-03,Cairo,Beauty,Skincare Set,2,857.85,0.05,1629.91,1029.42,600.49,Credit Card,Website,3,4
+ORD-10447,2025-12-03,Cairo,Electronics,Power Bank,1,708.64,0.1,637.78,623.6,14.18,Credit Card,Facebook,1,4
+ORD-11352,2025-12-04,Alexandria,Home,Blender,2,1470.47,0.0,2940.94,2293.93,647.01,Cash on Delivery,Facebook,2,5
+ORD-10728,2025-12-04,Giza,Electronics,Smartphone,1,8705.31,0.05,8270.04,7660.67,609.37,Credit Card,Mobile App,3,5
+ORD-10508,2025-12-04,Giza,Fashion,T-Shirt,3,353.13,0.0,1059.39,688.6,370.79,Credit Card,Mobile App,1,5
+ORD-10095,2025-12-04,Tanta,Home,Blender,3,1366.13,0.1,3688.55,3196.74,491.81,InstaPay,Facebook,6,4
+ORD-10186,2025-12-05,Giza,Home,Desk Lamp,1,418.85,0.0,418.85,326.7,92.15,Cash on Delivery,Mobile App,3,5
+ORD-10290,2025-12-05,Alexandria,Electronics,Smartwatch,1,3434.03,0.15,2918.93,3021.95,-103.02,InstaPay,Mobile App,7,4
+ORD-11358,2025-12-05,Mansoura,Fashion,Jeans,3,917.49,0.0,2752.47,1789.11,963.36,InstaPay,Mobile App,6,5
+ORD-10753,2025-12-05,Cairo,Electronics,Headphones,2,1286.97,0.0,2573.94,2265.07,308.87,Cash on Delivery,Mobile App,2,5
+ORD-10623,2025-12-05,Alexandria,Fashion,T-Shirt,1,360.22,0.2,288.18,234.14,54.04,InstaPay,Mobile App,7,3
+ORD-11350,2025-12-05,Cairo,Books,Textbook,2,478.51,0.0,957.02,717.76,239.26,Cash on Delivery,Instagram,3,5
+ORD-10483,2025-12-05,Alexandria,Beauty,Perfume,3,1342.08,0.0,4026.24,2415.74,1610.5,Cash on Delivery,Website,2,5
+ORD-10237,2025-12-05,Mansoura,Books,Textbook,4,471.68,0.1,1698.05,1415.04,283.01,Mobile Wallet,Mobile App,2,4
+ORD-10442,2025-12-06,Alexandria,Home,Coffee Maker,1,2535.34,0.0,2535.34,1977.57,557.77,Cash on Delivery,Instagram,6,4
+ORD-11263,2025-12-06,Cairo,Home,Bed Sheets,4,741.21,0.0,2964.84,2312.58,652.26,Mobile Wallet,Instagram,1,4
+ORD-10324,2025-12-06,Giza,Books,Novel,1,174.18,0.1,156.76,130.63,26.13,Mobile Wallet,Mobile App,3,4
+ORD-11167,2025-12-06,Port Said,Electronics,Headphones,1,1287.47,0.1,1158.72,1132.97,25.75,Mobile Wallet,Instagram,2,3
+ORD-10436,2025-12-07,Giza,Electronics,Power Bank,1,632.68,0.15,537.78,556.76,-18.98,Cash on Delivery,Instagram,3,5
+ORD-10470,2025-12-07,Asyut,Home,Bed Sheets,1,830.87,0.2,664.7,648.08,16.62,Cash on Delivery,Instagram,2,5
+ORD-10392,2025-12-07,Alexandria,Fashion,T-Shirt,2,359.93,0.0,719.86,467.91,251.95,Cash on Delivery,Mobile App,5,4
+ORD-10510,2025-12-07,Giza,Electronics,Smartphone,1,9511.52,0.15,8084.79,8370.14,-285.35,Cash on Delivery,Website,1,4
+ORD-10682,2025-12-08,Alexandria,Home,Blender,1,1581.04,0.0,1581.04,1233.21,347.83,Cash on Delivery,Website,6,4
+ORD-11181,2025-12-08,Cairo,Home,Desk Lamp,4,441.51,0.1,1589.44,1377.51,211.93,Cash on Delivery,Instagram,3,4
+ORD-10305,2025-12-08,Giza,Home,Desk Lamp,1,461.45,0.0,461.45,359.93,101.52,Cash on Delivery,Mobile App,2,5
+ORD-10711,2025-12-08,Tanta,Fashion,Hoodie,1,1171.91,0.0,1171.91,761.74,410.17,Cash on Delivery,Website,5,4
+ORD-10520,2025-12-08,Giza,Beauty,Skincare Set,3,888.91,0.0,2666.73,1600.04,1066.69,Mobile Wallet,Instagram,2,4
+ORD-10265,2025-12-08,Cairo,Beauty,Hair Dryer,2,1376.76,0.1,2478.17,1652.11,826.06,Cash on Delivery,Instagram,1,4
+ORD-10668,2025-12-08,Port Said,Home,Desk Lamp,2,477.04,0.05,906.38,744.18,162.2,Mobile Wallet,Instagram,7,4
+ORD-10346,2025-12-09,Alexandria,Books,Notebook Pack,3,121.88,0.0,365.64,274.23,91.41,Cash on Delivery,Website,6,3
+ORD-10309,2025-12-09,Alexandria,Fashion,Hoodie,1,1191.32,0.05,1131.75,774.36,357.39,Cash on Delivery,Mobile App,6,3
+ORD-11032,2025-12-09,Alexandria,Books,Novel,4,164.81,0.15,560.35,494.43,65.92,Cash on Delivery,Mobile App,6,5
+ORD-10068,2025-12-09,Giza,Fashion,Sneakers,1,1786.86,0.2,1429.49,1161.46,268.03,Credit Card,Mobile App,3,5
+ORD-11048,2025-12-09,Giza,Electronics,Power Bank,2,586.15,0.0,1172.3,1031.62,140.68,Cash on Delivery,Mobile App,1,4
+ORD-11257,2025-12-09,Cairo,Home,Blender,1,1433.33,0.2,1146.66,1118.0,28.66,Credit Card,Website,1,5
+ORD-10569,2025-12-09,Cairo,Beauty,Perfume,1,1511.3,0.0,1511.3,906.78,604.52,Credit Card,Website,3,5
+ORD-10486,2025-12-09,Giza,Books,Novel,2,190.89,0.2,305.42,286.33,19.09,InstaPay,Mobile App,1,3
+ORD-11344,2025-12-09,Cairo,Fashion,Jeans,4,811.35,0.2,2596.32,2109.51,486.81,Mobile Wallet,Website,2,5
+ORD-10599,2025-12-09,Alexandria,Beauty,Skincare Set,4,980.24,0.2,3136.77,2352.58,784.19,Credit Card,Mobile App,6,4
+ORD-10505,2025-12-09,Port Said,Beauty,Perfume,3,1349.06,0.0,4047.18,2428.31,1618.87,Mobile Wallet,Mobile App,7,4
+ORD-10657,2025-12-09,Giza,Books,Novel,2,195.68,0.0,391.36,293.52,97.84,Cash on Delivery,Mobile App,3,5
+ORD-10953,2025-12-09,Cairo,Electronics,Smartphone,2,8989.46,0.15,15282.08,15821.45,-539.37,Credit Card,Mobile App,3,5
+ORD-10895,2025-12-09,Cairo,Electronics,Smartwatch,2,3371.51,0.0,6743.02,5933.86,809.16,Cash on Delivery,Mobile App,1,3
+ORD-11361,2025-12-09,Giza,Electronics,Smartwatch,3,2883.53,0.0,8650.59,7612.52,1038.07,Mobile Wallet,Instagram,3,3
+ORD-10559,2025-12-10,Giza,Home,Desk Lamp,2,420.85,0.05,799.62,656.53,143.09,Cash on Delivery,Website,1,4
+ORD-10608,2025-12-10,Giza,Books,Novel,3,189.09,0.05,538.91,425.45,113.46,Cash on Delivery,Mobile App,3,4
+ORD-10530,2025-12-10,Giza,Home,Bed Sheets,1,720.29,0.0,720.29,561.83,158.46,Mobile Wallet,Website,1,4
+ORD-11267,2025-12-11,Cairo,Fashion,Sneakers,4,1869.02,0.05,7102.28,4859.45,2242.83,Mobile Wallet,Instagram,2,3
+ORD-11304,2025-12-11,Cairo,Electronics,Headphones,1,1313.88,0.0,1313.88,1156.21,157.67,Credit Card,Mobile App,1,5
+ORD-10209,2025-12-11,Giza,Fashion,Hoodie,3,1036.06,0.05,2952.77,2020.32,932.45,Cash on Delivery,Mobile App,1,4
+ORD-10161,2025-12-11,Alexandria,Fashion,Hoodie,2,1091.88,0.0,2183.76,1419.44,764.32,Credit Card,Website,2,5
+ORD-10830,2025-12-11,Cairo,Beauty,Skincare Set,1,948.44,0.05,901.02,569.06,331.96,Cash on Delivery,Mobile App,1,5
+ORD-10889,2025-12-12,Tanta,Home,Blender,2,1489.66,0.0,2979.32,2323.87,655.45,Cash on Delivery,Website,7,5
+ORD-10702,2025-12-12,Cairo,Electronics,Smartphone,3,9902.16,0.15,25250.51,26141.7,-891.19,Credit Card,Mobile App,2,4
+ORD-11000,2025-12-12,Giza,Fashion,Hoodie,4,1103.49,0.05,4193.26,2869.07,1324.19,Credit Card,Mobile App,1,4
+ORD-10389,2025-12-12,Cairo,Electronics,Smartwatch,1,3049.6,0.0,3049.6,2683.65,365.95,Credit Card,Mobile App,2,4
+ORD-10168,2025-12-13,Cairo,Beauty,Hair Dryer,2,1270.62,0.2,2032.99,1524.74,508.25,Mobile Wallet,Website,3,3
+ORD-10661,2025-12-13,Alexandria,Fashion,Sneakers,3,1652.87,0.2,3966.89,3223.1,743.79,Cash on Delivery,Facebook,5,4
+ORD-10538,2025-12-13,Cairo,Electronics,Smartwatch,2,3036.18,0.0,6072.36,5343.68,728.68,InstaPay,Mobile App,2,4
+ORD-10645,2025-12-13,Cairo,Fashion,Jeans,1,967.32,0.2,773.86,628.76,145.1,Credit Card,Facebook,2,3
+ORD-10945,2025-12-13,Mansoura,Books,Notebook Pack,1,121.31,0.1,109.18,90.98,18.2,InstaPay,Facebook,3,5
+ORD-10294,2025-12-13,Giza,Electronics,Power Bank,3,679.91,0.05,1937.74,1794.96,142.78,Credit Card,Mobile App,1,4
+ORD-11150,2025-12-13,Cairo,Fashion,Jeans,2,903.15,0.0,1806.3,1174.1,632.2,Mobile Wallet,Facebook,2,3
+ORD-10007,2025-12-13,Tanta,Books,Novel,1,169.34,0.0,169.34,127.0,42.34,Cash on Delivery,Mobile App,2,5
+ORD-10869,2025-12-13,Tanta,Fashion,T-Shirt,3,332.66,0.05,948.08,648.69,299.39,Cash on Delivery,Website,5,3
+ORD-10335,2025-12-13,Cairo,Home,Blender,1,1610.36,0.0,1610.36,1256.08,354.28,Credit Card,Instagram,2,5
+ORD-10446,2025-12-13,Cairo,Fashion,Hoodie,4,1058.99,0.0,4235.96,2753.37,1482.59,Credit Card,Website,2,5
+ORD-11122,2025-12-13,Cairo,Books,Novel,3,174.92,0.15,446.05,393.57,52.48,Cash on Delivery,Facebook,1,5
+ORD-11331,2025-12-13,Port Said,Beauty,Perfume,3,1504.74,0.15,3837.09,2708.53,1128.56,Cash on Delivery,Website,7,2
+ORD-10132,2025-12-13,Alexandria,Fashion,Sneakers,2,1714.52,0.1,3086.14,2228.88,857.26,Cash on Delivery,Website,3,4
+ORD-11185,2025-12-14,Giza,Home,Desk Lamp,4,471.65,0.15,1603.61,1471.55,132.06,Cash on Delivery,Mobile App,2,4
+ORD-10225,2025-12-14,Tanta,Home,Blender,1,1604.54,0.05,1524.31,1251.54,272.77,Mobile Wallet,Website,2,4
+ORD-10911,2025-12-14,Mansoura,Electronics,Smartphone,2,10154.94,0.15,17263.4,17872.69,-609.29,Cash on Delivery,Mobile App,5,4
+ORD-10541,2025-12-14,Cairo,Fashion,Sneakers,4,1756.09,0.05,6673.14,4565.83,2107.31,Mobile Wallet,Instagram,1,4
+ORD-10978,2025-12-14,Giza,Beauty,Hair Dryer,1,1198.79,0.0,1198.79,719.27,479.52,Mobile Wallet,Mobile App,2,4
+ORD-10507,2025-12-14,Port Said,Beauty,Perfume,3,1260.46,0.0,3781.38,2268.83,1512.55,Cash on Delivery,Website,7,3
+ORD-11140,2025-12-14,Mansoura,Electronics,Smartphone,1,8831.07,0.15,7506.41,7771.34,-264.93,Cash on Delivery,Website,6,4
+ORD-11051,2025-12-15,Alexandria,Home,Coffee Maker,1,2475.18,0.15,2103.9,1930.64,173.26,Mobile Wallet,Mobile App,4,3
+ORD-10828,2025-12-15,Cairo,Home,Blender,3,1536.95,0.0,4610.85,3596.46,1014.39,Mobile Wallet,Website,1,4
+ORD-10223,2025-12-15,Asyut,Beauty,Skincare Set,4,903.55,0.0,3614.2,2168.52,1445.68,Cash on Delivery,Mobile App,4,5
+ORD-11046,2025-12-15,Cairo,Home,Blender,1,1607.31,0.15,1366.21,1253.7,112.51,Mobile Wallet,Instagram,3,4
+ORD-10206,2025-12-15,Alexandria,Fashion,Hoodie,1,1137.32,0.0,1137.32,739.26,398.06,Credit Card,Instagram,3,4
+ORD-10977,2025-12-15,Cairo,Books,Self-Help Book,2,218.28,0.0,436.56,327.42,109.14,Cash on Delivery,Instagram,1,5
+ORD-11102,2025-12-16,Port Said,Beauty,Hair Dryer,3,1422.28,0.1,3840.16,2560.1,1280.06,Mobile Wallet,Website,6,4
+ORD-11147,2025-12-16,Mansoura,Electronics,Smartwatch,1,3021.49,0.05,2870.42,2658.91,211.51,Cash on Delivery,Facebook,5,5
+ORD-10033,2025-12-16,Cairo,Beauty,Hair Dryer,1,1232.61,0.2,986.09,739.57,246.52,Cash on Delivery,Website,3,5
+ORD-10167,2025-12-16,Mansoura,Fashion,Hoodie,2,1125.83,0.0,2251.66,1463.58,788.08,Mobile Wallet,Mobile App,7,5
+ORD-10464,2025-12-16,Asyut,Fashion,Jeans,1,977.4,0.0,977.4,635.31,342.09,Cash on Delivery,Instagram,5,5
+ORD-10044,2025-12-17,Giza,Fashion,Hoodie,3,1049.15,0.0,3147.45,2045.84,1101.61,Cash on Delivery,Mobile App,3,4
+ORD-10130,2025-12-17,Giza,Fashion,Sneakers,4,1890.1,0.0,7560.4,4914.26,2646.14,Cash on Delivery,Instagram,3,3
+ORD-10176,2025-12-17,Mansoura,Electronics,Smartphone,1,9040.6,0.0,9040.6,7955.73,1084.87,Cash on Delivery,Instagram,5,5
+ORD-11467,2025-12-17,Cairo,Fashion,Hoodie,4,1149.57,0.1,4138.45,2988.88,1149.57,InstaPay,Website,2,4
+ORD-10150,2025-12-17,Cairo,Home,Desk Lamp,1,473.97,0.0,473.97,369.7,104.27,Cash on Delivery,Mobile App,3,3
+ORD-11128,2025-12-17,Mansoura,Electronics,Headphones,2,1250.83,0.0,2501.66,2201.46,300.2,Cash on Delivery,Mobile App,7,3
+ORD-10498,2025-12-17,Tanta,Beauty,Perfume,3,1456.48,0.0,4369.44,2621.66,1747.78,Cash on Delivery,Instagram,4,4
+ORD-10871,2025-12-18,Giza,Fashion,Hoodie,2,1187.72,0.05,2256.67,1544.04,712.63,Credit Card,Mobile App,1,5
+ORD-10891,2025-12-18,Giza,Home,Bed Sheets,2,807.24,0.0,1614.48,1259.29,355.19,Mobile Wallet,Mobile App,1,4
+ORD-10912,2025-12-18,Alexandria,Fashion,Jeans,1,827.92,0.0,827.92,538.15,289.77,Cash on Delivery,Website,5,3
+ORD-10852,2025-12-18,Cairo,Home,Desk Lamp,1,460.05,0.15,391.04,358.84,32.2,Cash on Delivery,Website,2,5
+ORD-10341,2025-12-18,Port Said,Fashion,Sneakers,2,1620.27,0.2,2592.43,2106.35,486.08,Cash on Delivery,Mobile App,7,3
+ORD-11161,2025-12-18,Giza,Electronics,Smartphone,1,9555.17,0.0,9555.17,8408.55,1146.62,Cash on Delivery,Facebook,2,5
+ORD-10955,2025-12-18,Cairo,Home,Bed Sheets,1,763.27,0.0,763.27,595.35,167.92,InstaPay,Mobile App,2,4
+ORD-11422,2025-12-18,Cairo,Home,Bed Sheets,2,771.7,0.05,1466.23,1203.85,262.38,InstaPay,Instagram,1,4
+ORD-10026,2025-12-19,Giza,Electronics,Power Bank,2,657.62,0.05,1249.48,1157.41,92.07,Cash on Delivery,Instagram,2,5
+ORD-10935,2025-12-19,Tanta,Fashion,Hoodie,2,1004.96,0.2,1607.94,1306.45,301.49,Cash on Delivery,Website,3,4
+ORD-11290,2025-12-19,Giza,Beauty,Perfume,1,1446.67,0.2,1157.34,868.0,289.34,Mobile Wallet,Instagram,2,3
+ORD-10213,2025-12-19,Cairo,Electronics,Headphones,2,1182.24,0.0,2364.48,2080.74,283.74,Cash on Delivery,Mobile App,2,4
+ORD-10094,2025-12-19,Cairo,Home,Blender,1,1638.89,0.0,1638.89,1278.33,360.56,Cash on Delivery,Facebook,2,4
+ORD-11266,2025-12-19,Cairo,Home,Bed Sheets,2,829.49,0.05,1576.03,1294.0,282.03,Credit Card,Website,1,5
+ORD-10613,2025-12-20,Alexandria,Electronics,Smartphone,3,10300.2,0.1,27810.54,27192.53,618.01,Mobile Wallet,Mobile App,3,5
+ORD-11462,2025-12-20,Giza,Electronics,Power Bank,2,614.93,0.0,1229.86,1082.28,147.58,Cash on Delivery,Instagram,1,4
+ORD-10478,2025-12-20,Cairo,Home,Blender,1,1475.55,0.0,1475.55,1150.93,324.62,Cash on Delivery,Website,1,5
+ORD-10987,2025-12-20,Cairo,Electronics,Power Bank,4,629.28,0.0,2517.12,2215.07,302.05,Cash on Delivery,Facebook,3,3
+ORD-10902,2025-12-20,Mansoura,Home,Coffee Maker,4,2811.66,0.1,10121.98,8772.38,1349.6,Credit Card,Facebook,5,4
+ORD-10716,2025-12-20,Port Said,Books,Novel,4,162.12,0.0,648.48,486.36,162.12,Credit Card,Instagram,6,5
+ORD-11386,2025-12-20,Giza,Home,Desk Lamp,2,429.88,0.0,859.76,670.61,189.15,Credit Card,Facebook,1,4
+ORD-11490,2025-12-20,Tanta,Home,Desk Lamp,1,486.01,0.15,413.11,379.09,34.02,Mobile Wallet,Facebook,2,5
+ORD-11075,2025-12-21,Giza,Electronics,Smartphone,1,9339.81,0.0,9339.81,8219.03,1120.78,InstaPay,Facebook,1,4
+ORD-10605,2025-12-21,Tanta,Electronics,Smartwatch,1,3393.23,0.05,3223.57,2986.04,237.53,Cash on Delivery,Facebook,7,5
+ORD-11483,2025-12-21,Alexandria,Home,Coffee Maker,1,2536.46,0.2,2029.17,1978.44,50.73,Mobile Wallet,Mobile App,2,5
+ORD-10959,2025-12-21,Asyut,Beauty,Skincare Set,1,1023.76,0.1,921.38,614.26,307.12,Cash on Delivery,Facebook,4,5
+ORD-10999,2025-12-21,Cairo,Books,Textbook,3,406.21,0.0,1218.63,913.97,304.66,Mobile Wallet,Website,1,5
+ORD-10903,2025-12-21,Asyut,Fashion,Sneakers,2,1909.68,0.0,3819.36,2482.58,1336.78,Cash on Delivery,Mobile App,5,5
+ORD-11211,2025-12-21,Giza,Home,Coffee Maker,3,2370.51,0.0,7111.53,5546.99,1564.54,Credit Card,Website,3,5
+ORD-10699,2025-12-21,Alexandria,Books,Self-Help Book,1,240.49,0.1,216.44,180.37,36.07,Mobile Wallet,Instagram,4,4
+ORD-10377,2025-12-21,Cairo,Beauty,Skincare Set,1,931.13,0.0,931.13,558.68,372.45,Cash on Delivery,Mobile App,3,5
+ORD-10640,2025-12-22,Giza,Beauty,Hair Dryer,4,1211.9,0.05,4605.22,2908.56,1696.66,Cash on Delivery,Facebook,3,5
+ORD-10848,2025-12-22,Tanta,Fashion,Hoodie,3,1174.44,0.05,3347.15,2290.16,1056.99,Cash on Delivery,Website,6,4
+ORD-11342,2025-12-22,Cairo,Home,Bed Sheets,2,794.49,0.15,1350.63,1239.4,111.23,InstaPay,Facebook,3,5
+ORD-10784,2025-12-22,Alexandria,Fashion,T-Shirt,1,343.86,0.0,343.86,223.51,120.35,Mobile Wallet,Facebook,7,4
+ORD-10501,2025-12-22,Tanta,Electronics,Power Bank,4,646.04,0.05,2454.95,2274.06,180.89,InstaPay,Mobile App,3,5
+ORD-11334,2025-12-23,Cairo,Fashion,Jeans,1,977.45,0.2,781.96,635.34,146.62,Mobile Wallet,Facebook,1,5
+ORD-10963,2025-12-23,Giza,Books,Notebook Pack,3,122.06,0.0,366.18,274.63,91.55,Cash on Delivery,Website,3,3
+ORD-10710,2025-12-23,Cairo,Home,Bed Sheets,4,863.28,0.1,3107.81,2693.43,414.38,Mobile Wallet,Mobile App,2,4
+ORD-11439,2025-12-23,Asyut,Electronics,Smartphone,1,9279.78,0.05,8815.79,8166.21,649.58,InstaPay,Mobile App,7,4
+ORD-10482,2025-12-23,Alexandria,Fashion,Jeans,4,918.11,0.0,3672.44,2387.09,1285.35,Cash on Delivery,Mobile App,2,3
+ORD-11115,2025-12-24,Giza,Books,Novel,4,173.76,0.1,625.54,521.28,104.26,Cash on Delivery,Facebook,2,5
+ORD-11491,2025-12-24,Giza,Home,Coffee Maker,1,2626.51,0.1,2363.86,2048.68,315.18,Mobile Wallet,Instagram,1,5
+ORD-11355,2025-12-24,Cairo,Fashion,Sneakers,3,1810.97,0.2,4346.33,3531.39,814.94,Mobile Wallet,Website,1,4
+ORD-10607,2025-12-24,Alexandria,Electronics,Headphones,3,1300.6,0.0,3901.8,3433.58,468.22,Mobile Wallet,Website,6,4
+ORD-10588,2025-12-24,Alexandria,Home,Bed Sheets,1,876.34,0.15,744.89,683.55,61.34,Mobile Wallet,Instagram,4,4
+ORD-11359,2025-12-24,Mansoura,Beauty,Skincare Set,3,1011.22,0.05,2881.98,1820.2,1061.78,Mobile Wallet,Mobile App,3,5
+ORD-11392,2025-12-24,Alexandria,Fashion,Sneakers,4,1800.35,0.0,7201.4,4680.91,2520.49,Mobile Wallet,Mobile App,5,4
+ORD-10214,2025-12-24,Giza,Electronics,Smartphone,1,10206.77,0.1,9186.09,8981.96,204.13,Credit Card,Instagram,3,5
+ORD-10513,2025-12-24,Giza,Books,Novel,2,182.93,0.15,310.98,274.39,36.59,Cash on Delivery,Website,1,3
+ORD-10063,2025-12-25,Cairo,Electronics,Smartphone,2,8758.97,0.2,14014.35,15415.79,-1401.44,Cash on Delivery,Mobile App,3,5
+ORD-11390,2025-12-25,Giza,Fashion,Hoodie,2,1179.71,0.15,2005.51,1533.62,471.89,InstaPay,Mobile App,2,5
+ORD-10196,2025-12-25,Giza,Home,Desk Lamp,4,470.67,0.0,1882.68,1468.49,414.19,Cash on Delivery,Website,3,5
+ORD-10778,2025-12-25,Cairo,Fashion,Sneakers,1,1921.29,0.1,1729.16,1248.84,480.32,Credit Card,Mobile App,1,5
+ORD-11250,2025-12-26,Cairo,Fashion,Sneakers,2,1842.63,0.2,2948.21,2395.42,552.79,Credit Card,Website,3,5
+ORD-11189,2025-12-26,Cairo,Fashion,Sneakers,1,1693.68,0.05,1609.0,1100.89,508.11,Mobile Wallet,Website,3,5
+ORD-10431,2025-12-26,Port Said,Beauty,Skincare Set,1,1033.78,0.0,1033.78,620.27,413.51,Credit Card,Mobile App,5,5
+ORD-10285,2025-12-26,Giza,Beauty,Perfume,2,1325.17,0.15,2252.79,1590.2,662.59,Credit Card,Instagram,2,5
+ORD-11271,2025-12-26,Tanta,Fashion,Sneakers,1,1888.9,0.1,1700.01,1227.79,472.22,InstaPay,Website,5,3
+ORD-11443,2025-12-26,Giza,Books,Novel,2,189.16,0.1,340.49,283.74,56.75,Credit Card,Website,1,5
+ORD-10873,2025-12-26,Asyut,Electronics,Headphones,1,1256.12,0.05,1193.31,1105.39,87.92,Cash on Delivery,Website,3,5
+ORD-10453,2025-12-26,Tanta,Beauty,Makeup Kit,2,719.49,0.1,1295.08,863.39,431.69,Credit Card,Website,4,4
+ORD-10441,2025-12-26,Giza,Books,Textbook,4,447.22,0.15,1520.55,1341.66,178.89,Credit Card,Instagram,3,5
+ORD-11247,2025-12-27,Tanta,Electronics,Headphones,1,1251.35,0.0,1251.35,1101.19,150.16,Cash on Delivery,Mobile App,4,3
+ORD-11213,2025-12-27,Cairo,Beauty,Perfume,3,1450.71,0.0,4352.13,2611.28,1740.85,Cash on Delivery,Website,2,4
+ORD-10856,2025-12-27,Cairo,Fashion,Jeans,2,823.36,0.0,1646.72,1070.37,576.35,InstaPay,Mobile App,1,4
+ORD-10241,2025-12-27,Alexandria,Books,Notebook Pack,4,131.64,0.2,421.25,394.92,26.33,Cash on Delivery,Facebook,5,4
+ORD-10105,2025-12-27,Cairo,Fashion,T-Shirt,2,348.62,0.1,627.52,453.21,174.31,Cash on Delivery,Website,1,4
+ORD-10319,2025-12-27,Tanta,Books,Self-Help Book,1,220.69,0.0,220.69,165.52,55.17,Cash on Delivery,Instagram,6,4
+ORD-10662,2025-12-27,Asyut,Electronics,Power Bank,2,587.74,0.0,1175.48,1034.42,141.06,Mobile Wallet,Website,2,3
+ORD-10054,2025-12-27,Alexandria,Fashion,Hoodie,1,1155.16,0.0,1155.16,750.85,404.31,Mobile Wallet,Website,3,4
+ORD-10961,2025-12-27,Tanta,Books,Notebook Pack,1,130.32,0.0,130.32,97.74,32.58,InstaPay,Instagram,7,4
+ORD-10665,2025-12-27,Alexandria,Electronics,Smartphone,1,9074.07,0.2,7259.26,7985.18,-725.92,Mobile Wallet,Instagram,7,4
+ORD-10901,2025-12-28,Mansoura,Electronics,Headphones,2,1158.24,0.2,1853.18,2038.5,-185.32,Cash on Delivery,Mobile App,7,3
+ORD-10062,2025-12-28,Mansoura,Fashion,Hoodie,1,1078.58,0.0,1078.58,701.08,377.5,Cash on Delivery,Mobile App,4,3
+ORD-10070,2025-12-28,Cairo,Fashion,Jeans,4,988.93,0.2,3164.58,2571.22,593.36,Cash on Delivery,Facebook,3,5
+ORD-10008,2025-12-28,Cairo,Books,Self-Help Book,1,239.04,0.0,239.04,179.28,59.76,Credit Card,Website,1,5
